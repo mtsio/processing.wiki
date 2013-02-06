@@ -1,13 +1,11 @@
-To develop a library for Processing, the LibraryTemplate project provides an Eclipse template.
+To develop a library for Processing, the [Eclipse Library Template](https://github.com/processing/processing-templates/wiki/Eclipse-Library-Template) project provides an Eclipse template.
 
-Please inform us about the existence of your library by posting your contribution in the discourse section under [http://processing.org/discourse/yabb_beta/YaBB.cgi?board=os_libraries_tools Libraries, Tool Development]. Be sure to let us know where we can find the library's web page online.
+Please inform us about the existence of your library by posting your contribution in the discourse section under [Libraries, Tool Development](http://processing.org/discourse/yabb_beta/YaBB.cgi?board=os_libraries_tools). Be sure to let us know where we can find the library's web page online.
 
 Each library contribution should include the following:
-
-    * Documentation. We recommend using Javadoc-style comments in your library code since it is the most common way to document a Java API. You can use Sun's Javadoc tool to create documentation, or any number of other tools that can convert code with Javadoc-style comments into lovely documentation. The documentation should be stored in a folder named "reference", and include an index.html file that is the starting point.
-
-    * Examples. Users tend to learn best from examples, therefore examples are important for a library release. It is highly recommended to support your library with various sample programs to demonstrate the use and potential of the library.
-    * Properties file. To show information about your library from within the PDE, you need to provide a library.properties file. This file contains the full name of your library, a brief summary of its purpose, and other information. [LibraryBasics#Describing_Your_Library_--_library.properties More information on the LibraryBasics wiki.]
+* Documentation. We recommend using Javadoc-style comments in your library code since it is the most common way to document a Java API. You can use Sun's Javadoc tool to create documentation, or any number of other tools that can convert code with Javadoc-style comments into lovely documentation. The documentation should be stored in a folder named "reference", and include an index.html file that is the starting point.
+* Examples. Users tend to learn best from examples, therefore examples are important for a library release. It is highly recommended to support your library with various sample programs to demonstrate the use and potential of the library.
+* Properties file. To show information about your library from within the PDE, you need to provide a `library.properties` file. This file contains the full name of your library, a brief summary of its purpose, and other information. More information on the [[Library Basics]|[Library-Basics#DescribingYourLibrary]] page.
     * Online summary page. A Processing library should have its own web page, stored at a stable URL (or at least as stable as possible), and should include:
          #. A short abstract that describes the purpose of the library.
          #. The library has been successfully tested on which platforms? (OS X, Windows XP and Vista, Linux)
