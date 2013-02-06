@@ -18,6 +18,8 @@ Each library contribution should include the following:
   1. A link to a zip file that includes the library, documentation and examples.
 * Source. We strongly encourage (and will soon require as a stipulation for placement on the site) that the source to your library be included. If you don't want to distribute source, that's perfectly fine, however only libraries that include their code will be promoted at [processing.org/reference/libraries](http://processing.org/reference/libraries). We're giving away all our stuff, and we want others to do so as well because it's good for the community. This also ensures that your library lives on past your own interest in its maintenance.
 
+## Folder Structure
+
 Libraries should be distributed as zipped files, and the distribution should be laid out as follows:
 * `theLibrary/library/theLibrary.jar`
 * `theLibrary/reference`
@@ -29,7 +31,7 @@ The `reference` folder contains the documentation in HTML format as generated fr
 
 Following the folder structure is important because it simplifies documentation, and makes it easier for users to know what to expect. It also means that your reference pages can automatically be added to the Help menu in the PDE, and your library examples will automatically be added to the Examples menu. By placing your library in a `.zip` file and following the structure above, it enables future possibilities for automatic installation and library updates.
 
-_A note for Mac OS X users:_
+### A note for Mac OS X users:
 Be sure to remove `.DS_Store` files created by Mac OS X from the folders before posting. The following command can be executed in `Terminal.app` to delete all `.DS_Store` files (recursively) from a folder:
 ```
 find YourFolderName -name .DS_Store -ls -exec rm {} \; 
