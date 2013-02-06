@@ -16,7 +16,7 @@ If a library works only with a particular release of Processing, then it may mak
 
 ### Build Your Own Library ###
 
-If you are building your own library, the LibraryTemplate will help you to get started developing your library with the [Eclipse IDE](http://eclipse.org). The [[Library Basics|Library-Basics]] section will give you a better understanding of how a library works. If you want to share your library with the processing community, please take a look at the LibraryGuidelines.
+If you are building your own library, the [Eclipse Library Template](https://github.com/processing/processing-templates/wiki/Eclipse-Library-Template) will help you to get started developing your library with the [Eclipse IDE](http://eclipse.org). The [[Library Basics|Library-Basics]] section will give you a better understanding of how a library works. If you want to share your library with the processing community, please take a look at the LibraryGuidelines.
 
 
 ### Another Alternative: Using the code Folder ###
