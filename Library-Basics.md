@@ -288,7 +288,7 @@ Once everything is in place, send your static links to the Processing Librarian:
 
 On our end, we'll only record the location of `awesomelib.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in zip. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your library is being advertised, you should still include the `library.properties` file inside your zip.
 
-### Releasing an update ###
+### Releasing An Update ###
 
 When you want to release a new version of your library, here's what you'll need to do:
 * Option 1: Manual Update
@@ -306,7 +306,7 @@ When you want to release a new version of your library, here's what you'll need 
 
 That's it. The next time the aggregator script runs and your users start the PDE, they'll be notified that updates are available.
 
-## Using Other Java Code As A Library ##
+## Using Other Java Code as a Library ##
 
 So long as the code is inside a package, it can be set up for use as a library. For instance, if you want to make a library called `poo` set up a folder as follows:
 
@@ -410,11 +410,11 @@ public class FancyLibrary {
 }
 ```
 
-## Using built-in functions from processing.core ##
+## Using Built-in Functions From processing.core ##
 
 Many methods in `PApplet` are made static for use by other libraries and code that interfaces with Processing. For instance, `createInput()` requires an applet object, but there's a version of `loadStrings() `that is a static method that can be run on any `InputStream`. See the developer's reference for more information about which methods are available.
 
-## Accessing files from inside a library ##
+## Accessing Files From Inside a Library ##
 
 To open files for use with a library, use the `createInput()` method. This is the most compatible means for loading data, and makes use of many hours of headaches that were the result of attempts to create functions that loaded data across platforms (Mac, Windows, and Linux) and circumstances (applet, application, and other). Similarly, to get an `OutputStream` for writing files, use `createOutput()`.
 
