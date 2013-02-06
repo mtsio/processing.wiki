@@ -205,7 +205,7 @@ When possible, it's better to use folders to determine which files are copied. I
 
 As with the properties in the `export.txt` file, these can be optionally separated to distinguish exports between 32 and 64 bit versions of an operating system. However, only one folder will ever be used at a time for the classpath. This means that if you provide a specific `library/windows64` folder, the `library/windows` folder will not be used when exporting applications for 64 bit Windows.
 
-## Describing Your Library -- library.properties ##
+## <a name='DescribingYourLibrary'/>Describing Your Library -- library.properties</a> ##
 
 Processing 2.0 will support installing libraries from within the PDE. To make the installation of your library as easy as possible, you should add a file named `library.properties` to the base directory of your library. For example, if we were to extract `sonia.zip`, we should see the following file structure:
 
