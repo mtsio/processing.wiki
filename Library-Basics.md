@@ -25,7 +25,7 @@ Usually you'll need to pass "this" to a library's constructor so that the librar
 Using a static initializer such as ```javaYourLibrary.init(this)``` is discouraged because it's not a good way to write OOP code, and makes assumptions about how your library connects to a sketch, and it encourages bad style that implies a single instance of your library. If you need to share information across library instances, use static variables or methods behind the scenes, but don't expose them to the user through the initializer.
 
 
-## Using PConstants ##
+## Using PConstants
 
 If you'd like to use constants such as RGB, use the following:
 
@@ -36,14 +36,14 @@ public class BoringLibrary implements PConstants {
 which will make all the constants available to that class.
 
 
-## Subclassing PGraphics ##
+## Subclassing PGraphics
 
 Release 0148 included many changes to how libraries that implement PGraphics are handled. You can read about the changes in the developer's reference for PGraphics. Libraries that use the old PGraphics constructors will not work with release 0148 or later until these changes have been made to their API.
 
 The changes may be a little confusing at first, but a quick look at the source to other PGraphics implementations, such as PGraphicsOpenGL or PGraphicsPDF should clarify the way the new methods are used.
 
 
-## Library Methods ##
+## Library Methods
 
 ```java
 public void pre()
@@ -104,7 +104,7 @@ To register any of these methods with the parent, call parent.registerMethod("_m
 Note that making these methods "public" is extremely important. When running inside Processing, anything left blank has public added by the preprocessor, meaning "void draw()" actually becomes "public void draw()".
 
 
-### When drawing (or code that manipulates a sketch) can occur ###
+### When drawing (or code that manipulates a sketch) can occur
 
 You can only draw inside of `pre()`, `draw()`, `mouseEvent()`, or `keyEvent()` otherwise you will run into problems. If using OpenGL to render, for instance, you can easily make your machine (or at least the sketch) crash hard if you mess with the drawing surface when you're not supposed to. `pre()` and `draw()` happen while legitimate drawing is taking place, and the mouse/key events happen just before `draw()` events are called, they're queued up by the host applet until it's safe to draw. The exception is when `noLoop()` has been called, and events have to fire immediately (otherwise a sketch wouldn't be able to restart itself on key or mouse input). 
 
@@ -140,7 +140,7 @@ public void mouseEvent(MouseEvent event) {
 Check out the code and API for the processing.event package for more advanced features. And again, as of 2.0b7, these are no longer AWT events, so you cannot use AWT methods on them.
 
 
-## Structure of a Library Folder ##
+## Structure of a Library Folder
 
 The ancient [Sonia library](http://sonia.pitaru.com/) by Amit Pitaru is a fine (if no longer supported) example here. To make a library called sonia, you create a folder called `sonia` and within that, a subfolder named `library`. The `sonia` folder should be placed inside the Processing `libraries` folder, or a user can place it inside their sketchbook folder.
 
@@ -156,7 +156,7 @@ Inside `library`, you'll find `sonia.jar`. Anything that is found inside `librar
 
 If different sets of files should be exported with applets versus applications, you have two options. You can create a file called `export.txt` that specifies files to export for different scenarios, or you can create separate folders for each operating system your library supports and partition the files accordingly.
 
-### Using export.txt ###
+### Using export.txt
 
 Sonia uses an `export.txt` file, which looks like this:
 
@@ -188,7 +188,7 @@ application.windows64=special64stuff.dll
 
 In this example, the PDE on 64 bit Windows would export `special64stuff.dll` in addition to exports listed in `applications.windows`, and for 32 bit Windows, it would only export files from the `application.windows` list.
 
-### Specifying exports using folders alone ###
+### Specifying exports using folders alone
 
 When possible, it's better to use folders to determine which files are copied. In this case, no `export.txt` file is necessary. For instance:
 
@@ -205,7 +205,7 @@ When possible, it's better to use folders to determine which files are copied. I
 
 As with the properties in the `export.txt` file, these can be optionally separated to distinguish exports between 32 and 64 bit versions of an operating system. However, only one folder will ever be used at a time for the classpath. This means that if you provide a specific `library/windows64` folder, the `library/windows` folder will not be used when exporting applications for 64 bit Windows.
 
-## <a name='DescribingYourLibrary'/>Describing Your Library -- library.properties</a> ##
+## <a name='DescribingYourLibrary'/>Describing Your Library -- library.properties</a>
 
 Processing 2.0 will support installing libraries from within the PDE. To make the installation of your library as easy as possible, you should add a file named `library.properties` to the base directory of your library. For example, if we were to extract `sonia.zip`, we should see the following file structure:
 
@@ -265,7 +265,7 @@ version = 22  # This must be parsable as an int
 prettyVersion = 0.98a  # This is treated as a String
 ```
 
-## Advertising Your Library ##
+## Advertising Your Library
 
 Starting with Processing 2.0, libraries that are advertised on [Processing's website](http://processing.org/reference/libraries/) also have the option of being advertised through the PDE. To support this, you'll need to include a `library.properties` file with your library and make a few changes to how it's hosted on your server.
 
@@ -288,7 +288,7 @@ Once everything is in place, send your static links to the Processing Librarian:
 
 On our end, we'll only record the location of `awesomelib.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in zip. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your library is being advertised, you should still include the `library.properties` file inside your zip.
 
-### Releasing An Update ###
+### Releasing An Update
 
 When you want to release a new version of your library, here's what you'll need to do:
 * Option 1: Manual Update
@@ -306,7 +306,7 @@ When you want to release a new version of your library, here's what you'll need 
 
 That's it. The next time the aggregator script runs and your users start the PDE, they'll be notified that updates are available.
 
-## Using Other Java Code as a Library ##
+## Using Other Java Code as a Library
 
 So long as the code is inside a package, it can be set up for use as a library. For instance, if you want to make a library called `poo` set up a folder as follows:
 
@@ -321,7 +321,7 @@ Then, the folder should be placed in the libraries folder inside the user's sket
 While this process may sound a little complicated, the intent is to make it easier for users than a typical Java IDE. A little added complexity for the developers of library code (who will generally be more advanced users) is traded for great simplicity by the users, since Processing is intended to target beginning programmers.
 
 
-## Import Statements and How They Work ##
+## Import Statements and How They Work
 
 If your library is `sonia.jar`, found at `sonia/library/sonia.jar`, all the packages found in `sonia.jar` will be added as imports into the user's sketch when they selected "Import Library".
 
@@ -330,7 +330,7 @@ In the case of Sonia, an additional JAR file can be found in the `sonia/library/
 Bottom line, if you want packages from the other JARs to be loaded by Processing, then you need to put those `.class` files into the main `.jar` file for the library (`sonia/library/sonia.jar` in this case).
 
 
-## Creating .jar Files For Your Library ##
+## Creating .jar Files For Your Library
 
 Since your code is inside a package, you need to make sure that it's inside subfolders in the `.jar` file. It should be noted that JAR files are simply `.zip` files (they can be opened with WinZip or Stuffit) with a "manifest" file.
 
@@ -368,12 +368,12 @@ or with a command line zip utility:
 zip -r core.jar processing
 ```
 
-## The "Import Library" Menu Item ##
+## The "Import Library" Menu Item
 
 All "Import Library" does is add the `import yourlibrary.*`; statement to the top of your sketch. If you've handwritten the import statements, then there's no need to use "Import Library".
 
 
-## Adding Your Own Library Events ##
+## Adding Your Own Library Events
 
 So that your library can notify the host applet that something interesting has happened, this is how you implement an event method in the style of `serialEvent`, `serverEvent`, etc.
 
@@ -410,18 +410,18 @@ public class FancyLibrary {
 }
 ```
 
-## Using Built-in Functions From processing.core ##
+## Using Built-in Functions From processing.core
 
 Many methods in `PApplet` are made static for use by other libraries and code that interfaces with Processing. For instance, `createInput()` requires an applet object, but there's a version of `loadStrings() `that is a static method that can be run on any `InputStream`. See the developer's reference for more information about which methods are available.
 
-## Accessing Files From Inside a Library ##
+## Accessing Files From Inside a Library
 
 To open files for use with a library, use the `createInput()` method. This is the most compatible means for loading data, and makes use of many hours of headaches that were the result of attempts to create functions that loaded data across platforms (Mac, Windows, and Linux) and circumstances (applet, application, and other). Similarly, to get an `OutputStream` for writing files, use `createOutput()`.
 
 The functions `sketchPath()`, `sketchFile()`, `savePath()`, `dataPath()`, and `createPath()` also facilitate reading and writing files relative to the sketch folder. They should be used to ensure that file I/O works consistently between your library and functions like `loadImage()` or `loadStrings()`. Their documentation can be seen as part of the developer's reference for `PApplet`. The variable `sketchPath` is also available for convenience, but in nearly all cases, the `sketchPath()` method is a better (and more compatible) route. The `sketchFile()` method works like `sketchPath()`, except that it wraps the path as a `java.io.File` object instead of the full path as a `String`.
 
 
-## Getting an !UnsupportedClassVersionError? ##
+## Getting an !UnsupportedClassVersionError?
 
 Processing currently uses Java 1.6. If you compile your library code with a later Java release, it may be incompatible with the Java 1.6 class file format, which will give users a message like the following:
 
@@ -438,7 +438,7 @@ javac -source 1.6 -target 1.6 -d . \
     -classpath /path/to/core.jar path/to/java/source/*.java
 ```
 
-## Library Naming Rules ##
+## Library Naming Rules
 
 Libraries, or classes inside them, should not be prefixed with "P" the way that the core Processing classes are (`PImage`, `PGraphics`, etc). It's tempting to prefix everything that way to identify it with Processing, but we'd like to reserve that naming for "official" things that are inside `processing.core` and other associated classes.
 
