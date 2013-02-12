@@ -12,12 +12,15 @@ Each tool contribution should include the following:
   1. Keywords that describe the aim and function of the tool.
   1. Last update. When was the last update of the tool?
   1. A link to a zip file that includes the tool
-Your online summary page can be the URL of the site that hosts your source if that site can accommodate the information above. Documentation for contributed tools outside the previous list is not crucial. However, given we encourage you to release your tools' source (see below), it would make sense that your code is well commented so that it may serve as a reference for aspiring tool developers
-Source. We strongly encourage you to open source your tool. If you don't want to distribute source, that's perfectly fine, however only tools that include their code will be promoted at processing.org/reference/tools. We're giving away all our stuff, and we want others to do so as well because it's good for the community. This also ensures that your tool lives on past your own interest in its maintenance.
+* Source. We strongly encourage you to open source your tool. If you don't want to distribute source, that's perfectly fine, however only tools that include their code will be promoted at [processing.org/reference/tools](http://processing.org/reference/tools). We're giving away all our stuff, and we want others to do so as well because it's good for the community. This also ensures that your tool lives on past your own interest in its maintenance.
+
+Your online summary page can be the URL of the site that hosts your source if that site can accommodate the information above. Documentation for contributed tools outside the previous list is not crucial. However, given we encourage you to release your tools' source (see below), it would make sense that your code is well commented so that it may serve as a reference for aspiring tool developers.
 
 ## Folder Structure
 Tools should be distributed as zipped files, and the distribution should be laid out as follows:
 
-* `MyToolClass/tool/toolclass.jar`
-* `MyToolClass/src/`
-The `tool` folder contains the tool's JAR file (and if necessary, any additional `.jar`, `.dll`, `.so`, or `.jnilib` files). The name of the outermost folder must conform to the name of the class implementing the Tool interface. The name of the jar contained in `tool` does not matter. See the page on [Tool Basics]|[Tool-Basics] for more information.
+* `theTool/tool/theTool.jar`
+* `theTool/src/`
+* `theTool/tool.properties`
+
+The `tool` folder contains the tool's JAR file (and if necessary, any additional `.jar`, `.dll`, `.so`, or `.jnilib` files). The name of the outermost folder must conform to the name of the class implementing the Tool interface. The name of the jar contained in `tool` does not matter. See the page on [[Tool Basics|Tool-Basics]] for more information.
