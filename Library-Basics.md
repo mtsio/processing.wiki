@@ -286,22 +286,22 @@ http://www.example.com/awesomelib.txt (A copy of the library.properties file con
 
 Once everything is in place, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries.
 
-On our end, we'll only record the location of `awesomelib.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in zip. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your library is being advertised, you should still include the `library.properties` file inside your zip.
+On our end, we'll only record the location of `awesomelib.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in `zip`. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your library is not being advertised, you should still include the `library.properties` file inside your zip.
 
 ### Releasing An Update
 
 When you want to release a new version of your library, here's what you'll need to do:
 * Option 1: Manual Update
-  1. Update your library.properties file inside your .zip
-    * Increment the value of "version". This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
-    * Write whatever you want for the new value of "prettyVersion".
+  1. Update your `library.properties` file inside your `.zip`
+    * Increment the value of `version`. This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
+    * Write whatever you want for the new value of `prettyVersion`.
   1. Copy your latest release to the static address you gave us earlier (e.g. http://www.example.com/awesomelib.zip)
-  1. Copy the library.properties file from your latest release to a .txt file hosted at an address by the same name as your .zip, except instead ending in .txt (e.g. http://www.example.com/awesomelib.txt)
-* Option 2: Update using the LibraryTemplate
-  1. Update your build.properties file from the "resources" folder.
-    * Increment the value of "library.version". This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
-    * Write whatever you want for the new value of "library.prettyVersion".
-  1. Recompile the project using the Ant script. This will generate the appropriate files in the "distribution/name-version/download" folder.
+  1. Copy the `library.properties` file from your latest release to a `.txt` file hosted at an address by the same name as your `.zip`, except instead ending in `.txt` (e.g. http://www.example.com/awesomelib.txt)
+* Option 2: Update using the [Eclipse Library Template](https://github.com/processing/processing-templates/wiki/Eclipse-Library-Template)
+  1. Update your `build.properties` file from the `resources` folder.
+    * Increment the value of `library.version`. This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
+    * Write whatever you want for the new value of `library.prettyVersion`.
+  1. Recompile the project using the Ant script. This will generate the appropriate files in the `distribution/name-version/download` folder.
   1. Copy your latest release and properties files to the static address you gave us earlier (e.g. http://www.example.com/awesomelib.zip and http://www.example.com/awesomelib.txt)
 
 That's it. The next time the aggregator script runs and your users start the PDE, they'll be notified that updates are available.
