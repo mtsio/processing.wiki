@@ -22,9 +22,9 @@ Each library contribution should include the following:
 
 Libraries should be distributed as zipped files, and the distribution should be laid out as follows:
 * `theLibrary/library/theLibrary.jar`
-* `theLibrary/reference`
-* `theLibrary/examples`
-* `theLibrary/src`
+* `theLibrary/reference/`
+* `theLibrary/examples/`
+* `theLibrary/src/`
 * `theLibrary/library.properties`
 
 The `reference` folder contains the documentation in HTML format as generated from Javadoc, the `examples` folder contains a set of sketches that help to understand the usage and functionality of the library. The `library` only contains the library's JAR file (and if necessary, any additional `.jar`, `.dll`, `.so`, or `.jnilib` files). Anything that is found inside the `library` folder will be exported with your sketch. The `src` folder contains the source. The name "src" is used because that's the default for Eclipse (and presumably other IDEs).
