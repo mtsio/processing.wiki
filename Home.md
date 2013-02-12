@@ -5,3 +5,5 @@
 [[Library Guidelines|Library-Guidelines]]: Guidelines for developing a Processing library
 
 [[Library Overview|Library-Overview]]: How to create a Processing library
+
+[[Tool Basics|Tool-Basics]]: If I had a hammer, I'd hammer this code
