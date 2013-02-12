@@ -72,13 +72,21 @@ The following classes have been sufficiently documented for use in `Tool` classe
 [`processing.app.Base`](https://github.com/processing/processing/blob/master/app/src/processing/app/Base.java)
 
 The base class for the main Processing application.
+
 [`processing.app.Editor`](https://github.com/processing/processing/blob/master/app/src/processing/app/Editor.java)
+
 Main editor panel for the Processing Development Environment.
+
 [`processing.app.Preferences`](https://github.com/processing/processing/blob/master/app/src/processing/app/Preferences.java)
+
 Storage class for user preferences and environment settings.
+
 [`processing.app.Sketch`](https://github.com/processing/processing/blob/master/app/src/processing/app/Sketch.java)
+
 Stores information about files in the current sketch
+
 [`processing.app.SketchCode`](https://github.com/processing/processing/blob/master/app/src/processing/app/SketchCode.java)
+
 Represents a single tab of a sketch.
 
 For the most part, your code should use the methods provided by the Editor API. Of course, you're welcome to explore the documentation and leverage objects that Editor's methods might return (most notably `JEditTextArea`). Developers should use caution when accessing/manipulating these objects as they might disrupt existing PDE interface elements or features. Contributed tools will be scrutinized to ensure no such issues exist before being included for promotion on the [Processing Tools](http://processing.org/reference/tools) page.
@@ -162,6 +170,7 @@ First, you must include the following attributes in `tool.properties`:
 * `category`
 * `sentence`
 * `version`
+
 You'll also need to provide a static link to the latest version of your tool, and host a copy of your `tool.properties` alongside it. The result on your server should look something like this:
 ```
 http://www.example.com/awesometool.zip/ (The latest version of awesometool)
@@ -171,7 +180,7 @@ Once everything is in place, send your static links to the Processing Librarian:
 
 On our end, we'll only record the location of `awesometool.txt`, and we'll assume that a copy of the tool file is hosted at an address by the same name, except ending in `zip`. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your tool is not being advertised, you should still include the `tool.properties` file inside your zip.
 
-### Releasing an update
+### Releasing An Update
 When you want to release a new version of your tool, here's what you'll need to do:
 
 * Option 1: Manual Update
