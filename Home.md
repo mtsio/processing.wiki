@@ -13,3 +13,5 @@
 [[Tool Guidelines|Tool-Guidelines]]: When hanging out with the band, some things to keep in mind
 
 [[Tool Overview|Tool-Overview]]: Let me introduce you to your new best friend: Tools
+
+[[Video Library|Video-Library]]: Notes on development of the video library
