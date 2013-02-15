@@ -151,7 +151,7 @@ Unfortunately there isn't a way to know if new folders have since been added. Bu
 
 ## Building with Eclipse
 
-_**Disclaimer:** Processing is intended to be built with ant. You should always ensure the code compiles with ant before checking in._
+_**Disclaimer:** Processing is intended to be built with ant. You should always ensure the code compiles with ant before submitting a pull request._
 
 1. Open Eclipse, select File → Import... Expand the “Git” folder, select “Projects from Git”, and hit the Next button.
 
@@ -162,6 +162,8 @@ And then click Next.
 
 4. Select all the projects shown and finish the wizard. 
 
+5. You'll have several errors, because you need to build the projects once with ant (on the command line: cd /path/to/processing/build && ant) so that the “generated” folder is created. After doing that, select the processing-app project in Eclipse and hit F5 to refresh it.
+
 ### Notes
 
   * You'll need to set an ANDROID_LIB classpath variable (Preferences > Java > Build Path > Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
@@ -170,4 +172,4 @@ And then click Next.
 
   * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace.
 
-  * Be sure to set the execution environment to Java 1.6, since that's what's used for ant.
+  * Be sure to the execution environment is set to Java 1.6, since that's what's used for the PDE. There are no plans to move to 1.7 anytime soon.
