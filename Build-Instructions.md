@@ -153,70 +153,21 @@ Unfortunately there isn't a way to know if new folders have since been added. Bu
 
 _**Disclaimer:** Processing is intended to be built with ant. You should always ensure the code compiles with ant before checking in._
 
-1. Download the code from the repository and build the project (more details above):
-```
-svn checkout http://processing.googlecode.com/svn/trunk/processing processing
-ant processing/build/build.xml
-```
-1. Create your Eclipse workspace next to your download:
-```
-svn checkout http://processing.googlecode.com/svn/trunk/processing processing
-```
-    You should now have the following file structure:
-```
-processing/
-workspace/
-```
-1. Next, we're going to trick Eclipse into thinking there are projects in the workspace by creating symbolic links to directories in the processing folder. The process is a little different for each Operating System.
-    * For Windows, run the following from the command prompt. On Vista and Windows 7, you'll need to open the command prompt "as an administrator."
-```
-rem Run these from the directory containing both processing/ and workspace/
+1. Open Eclipse, select File → Import... Expand the “Git” folder, select “Projects from Git”, and hit the Next button.
 
-mklink /D workspace\android ..\processing\android
-mklink /D workspace\processing ..\processing\app
-mklink /D workspace\processing-core ..\processing\core
-mklink /D workspace\processing-dxf ..\processing\java\libraries\dxf
-mklink /D workspace\processing-net ..\processing\java\libraries\net
-mklink /D workspace\processing-opengl ..\processing\java\libraries\opengl
-mklink /D workspace\processing-pdf ..\processing\java\libraries\pdf
-mklink /D workspace\processing-serial ..\processing\java\libraries\serial
-mklink /D workspace\processing-video ..\processing\java\libraries\video
+2. On the “Select Repository Source” screen, choose “URI” and enter https://github.com/processing/processing.git
+And then click Next.
 
-mklink /D processing\app\modes ..\build\windows\work\modes
-mklink /H processing\app\lib\preferences.txt processing\build\windows\work\lib\preferences.txt
-mklink /H processing\app\lib\about.jpg processing\build\windows\work\lib\about.jpg
-mklink /H processing\app\lib\contributions.gif processing\build\windows\work\lib\contributions.gif
-```
-    * For Linux and Mac OS X, run the following from the terminal:
-```
-#!/bin/bash
-# Run these from the directory containing both processing/ and workspace/
+3. Select “Import existing projects” on the “Wizard for project import” page. Hit Next.
 
-ln -s ../processing/android workspace/android
-ln -s ../processing/app workspace/processing
-ln -s ../processing/core workspace/processing-core
-ln -s ../processing/java/libraries/dxf workspace/processing-dxf
-ln -s ../processing/java/libraries/net workspace/processing-net
-ln -s ../processing/java/libraries/opengl workspace/processing-opengl
-ln -s ../processing/java/libraries/pdf workspace/processing-pdf
-ln -s ../processing/java/libraries/serial workspace/processing-serial
-ln -s ../processing/java/libraries/video workspace/processing-video
+4. Select all the projects shown and finish the wizard. 
 
-# For Mac OS X, use:
-ln -s ../build/macosx/work/Processing.app/Contents/Resources/Java/modes/ processing/app/modes
-ln processing/build/macosx/work/Processing.app/Contents/Resources/Java/lib/preferences.txt processing/app/lib/preferences.txt
-ln processing/build/macosx/work/Processing.app/Contents/Resources/Java/lib/contributions.gif processing/app/lib/contributions.gif
-ln processing/build/macosx/work/Processing.app/Contents/Resources/Java/lib/about.jpg processing/app/lib/about.jpg
+### Notes
 
-# For Linux, use:
-ln -s ../build/linux/work/modes processing/app/modes
-ln processing/build/linux/work/lib/preferences.txt processing/app/lib/preferences.txt
-ln processing/build/linux/work/lib/contributions.gif processing/app/lib/contributions.gif
-ln processing/build/linux/work/lib/about.jpg processing/app/lib/about.jpg
-```
-1. Your workspace folder should now be full of symbolic links. Open Eclipse, and use this folder as your workspace. The navigate to "Import Project into Workspace." Select your workspace as the root directory, and select all of the projects that appear. Click Finish.
-1. By this point, you should see all of the projects in Package Explorer. Great. You might also see tons of compilation errors. Don't worry. This is generally because the classpaths need to be slightly different for each system. Use your disgression to fix the build path of each project with compilation errors.
-    * For the "processing" project, you'll probably need to include `jdi.jar`, which is generally in `ECLIPSE_HOME/plugins/org.eclipse.jdt.debug_<some_version>/jdi.jar`.
-    * For Android, you'll need to locate `android.jar`, which is generally in `android-sdk/platforms/android-<some_version>/android.jar`
-1. Once you've fixed the compilation errors, you can run Processing by running `processing.app.Base` as a Java Application.
-1. or bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace, and set the execution environment to Java 1.5, since that's what's used for ant.
+  * You'll need to set an ANDROID_LIB classpath variable (Preferences > Java > Build Path > Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
+
+  * Make sure that you're using a full JDK to build, otherwise you'll get errors about missing com.sun.jdi.* classes. 
+
+  * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace.
+
+  * Be sure to set the execution environment to Java 1.6, since that's what's used for ant.
