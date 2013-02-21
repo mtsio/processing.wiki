@@ -6,6 +6,13 @@ We moved this document over from [Google Code](http://code.google.com/p/processi
 
 The big change is that you'll be cloning the “processing” repo from here on Github, but after that, the Update from 2010 (directly below) should be most of what's needed.
 
+You require the following components (latest versions obviously):
+
+* [JDK 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Apache Ant](http://ant.apache.org/)
+* [git](http://git-scm.com/downloads) (Windows/Mac users may install GitHub for [Windows](http://windows.github.com/)/[Mac](http://mac.github.com/))
+
+
 ## Update February/March 2010
 
 * I'm in the midst of moving the build system over to ant, but haven't yet had time to update this document. For the most part, as long as you have a JDK installed, and Ant installed as well, you should be able to `cd `to `processing/build` and type `ant run` to get things going.
