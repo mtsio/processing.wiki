@@ -94,7 +94,7 @@ Now it’s time to build the beast! cd to the ```processing/build``` folder and 
 It can take a few minutes if you’re building for the first time.
 If you did everything correctly, the Processing window should greet you. Cheers!
 
-##Updating the latest version
+##Updating to the latest version
 
 The main Processing repo gets updated regularly as the team continues development. To add the latest changes to your clone, cd to ```processing``` folder and type:
 
