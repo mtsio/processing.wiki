@@ -37,7 +37,7 @@ Set value as location to the JDK 6 installation folder. For ex, on our system th
 **Set Path**
 
 
-Double click on ```Path``` variable. If a variable named ```Path``` doesn’t exist, create a new one and set its name as ```Path```. Set its value as location to JDK 6’s bin folder. Insert a semi-colon separator too, if multiple paths already exist in the value field. For ex, Add this to the end of value: ```;C:\Program Files\Java\jdk1.6.0_41\bin```
+Double click on ```Path``` variable. If a variable named ```Path``` doesn’t exist, create a new one and set its name as ```Path```. Set its value as location of JDK 6’s bin folder. Insert a semi-colon separator too, if multiple paths already exist in the value field. For ex, Add this to the end of value: ```;C:\Program Files\Java\jdk1.6.0_41\bin```
 
 
 Log out and log back in for changes to take effect.
