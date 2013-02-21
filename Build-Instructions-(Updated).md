@@ -8,7 +8,7 @@ You require the following components (latest versions obviously):
 
 * [JDK 6](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Apache Ant](http://ant.apache.org/)
-* [git](http://git-scm.com/downloads) (Windows/Mac users may install GitHub for [Windows](http://windows.github.com/)/[Mac](http://mac.github.com/))
+* [git](http://git-scm.com/downloads) (Windows/Mac users should install GitHub for [Windows](http://windows.github.com/)/[Mac](http://mac.github.com/))
 
 
 ## Setup Environment Variables
