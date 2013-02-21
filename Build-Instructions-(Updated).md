@@ -87,7 +87,7 @@ The repo is kinda big, nearly 1.5 GB. So go take a break while it downloads. Als
 
 ##Build It
 
-Now it’s time to build the beast! cd to the ```processing/build``` folder and type:
+Now it’s time to build the beast! Open Terminal(git shell for Windows users), cd to the ```processing/build``` folder and type:
 
 ```ant run```
 
