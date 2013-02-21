@@ -102,9 +102,8 @@ The main Processing repo gets updated regularly as the team continues developmen
 
   ```git update```
 
-If after updating you’re getting build errors, from ```processing/build``` folder, type:
+If you’re getting build errors after updating, from ```processing/build``` folder, type:
 
   ```ant clean```
 
 Try building again. You shouldn't see any more errors.
-
