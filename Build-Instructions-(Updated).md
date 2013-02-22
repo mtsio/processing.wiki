@@ -142,4 +142,4 @@ And then click Next.
 
   * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace.
 
-  * Be sure to the execution environment is set to Java 1.6, since that's what's used for the PDE. There are no plans to move to 1.7 anytime soon.
+  * Make sure the execution environment is set to Java 1.6, since that's what's used for the PDE. There are no plans to move to 1.7 anytime soon.
