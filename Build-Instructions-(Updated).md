@@ -93,7 +93,7 @@ Now it’s time to build the beast! Open Terminal(git shell for Windows users), 
 
 ```ant run```
 
-It can take a few minutes if you’re building for the first time.
+It can take a few minutes if you’re building for the first time. You need to be connected to the internet if you're on Windows/Linux.
 If you did everything correctly, the Processing window should greet you. Cheers!
 
 ##Updating to the latest version
