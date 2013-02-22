@@ -12,7 +12,7 @@ You require the following components (latest versions obviously):
 
 
 ## Setup Environment Variables
-
+You need to set `JAVA_HOME` for your environment. `javac`, `java` and `ant` should be on your environment's `Path`.
 The process of setting up environment variables is different for each platform.
 ###Windows
 * Windows XP, right-click My Computer → Properties → Advanced → Environment Variables
