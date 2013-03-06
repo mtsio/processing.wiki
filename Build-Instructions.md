@@ -1,6 +1,6 @@
 If you have questions about the contents of this document, ask them in [the forum](http://forum.processing.org/).
 
-*February 2013:* We moved this document over from [Google Code](http://code.google.com/p/processing/wiki/BuildInstructions). It is probably out of date. See the comments on that page for troubleshooting and solutions. The big change is that you'll be cloning the “processing” repo from here on Github, but after that, the Update from 2010 (directly below) should be most of what's needed.
+_February 2013:_ We moved this document over from [Google Code](http://code.google.com/p/processing/wiki/BuildInstructions). It is probably out of date. See the comments on that page for troubleshooting and solutions. The big change is that you'll be cloning the “processing” repo from here on Github, but after that, the Update from 2010 (directly below) should be most of what's needed.
 
 ## Prerequisites
 
