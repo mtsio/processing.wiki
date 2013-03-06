@@ -1,10 +1,26 @@
 If you have questions about the contents of this document, ask them in [the forum](http://forum.processing.org/).
 
-## Update February 2013
+*February 2013:* We moved this document over from [Google Code](http://code.google.com/p/processing/wiki/BuildInstructions). It is probably out of date. See the comments on that page for troubleshooting and solutions. The big change is that you'll be cloning the “processing” repo from here on Github, but after that, the Update from 2010 (directly below) should be most of what's needed.
 
-We moved this document over from [Google Code](http://code.google.com/p/processing/wiki/BuildInstructions). It is probably out of date. See the comments on that page for troubleshooting and solutions.
+## Prerequisites
 
-The big change is that you'll be cloning the “processing” repo from here on Github, but after that, the Update from 2010 (directly below) should be most of what's needed.
+This document assumes that:
+
+* You have [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads) and [Apache Ant](http://ant.apache.org/) installed
+* `javac`, `java` and `ant` are on your environment's `PATH`
+* You have set your environment's `JAVA_HOME` correctly
+* You have cloned the [processing git repository](http://github.com/processing/processing)
+* You are online when building for Windows/Linux (some assets need to be downloaded during the build process)
+
+## Instructions
+
+You should be able to build Processing from source with a single command: `ant run`. From the repository root:
+
+```
+cd build
+ant run
+```
+
 
 ## Update February/March 2010
 
