@@ -36,4 +36,9 @@ Be sure to remove `.DS_Store` files created by Mac OS X from the folders before 
 ```
 find YourFolderName -name .DS_Store -ls -exec rm {} \; 
 ```
-Be careful to specify your folder name properly. Don't use `/` or something that would cause the very powerful, very efficient `find` command to remove all `.DS_Store` files from your disk. 
+Be careful to specify your folder name properly. Don't use `/` or something that would cause the very powerful, very efficient `find` command to remove all `.DS_Store` files from your disk.
+
+Or create directly a `.zip` file without `.DS_Store` files:
+```
+zip -r theLibrary.zip theLibrary -x "*.DS_Store"
+```
