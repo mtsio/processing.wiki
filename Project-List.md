@@ -27,7 +27,7 @@ Prepare a Debian package for the project. [Issue 114](https://github.com/process
 
 ## Everything Else
 
-This section has beend updated in conjunction with our organization application for Google's 2013 Summer of Code. Get in touch if you have questions.
+This section has been updated in conjunction with our organization application for Google's 2013 Summer of Code. Get in touch if you have questions.
 
 ### Processing Development Environment (PDE)
 
@@ -42,7 +42,7 @@ This section has beend updated in conjunction with our organization application 
 
 ### JavaScript Mode
 
-* Because Processing libraries (core and contributed) are written in Java, they are not available in JavaScript mode. We are looking for help in creating a template for writing "cross-mode" libraries as well as implementing some of our core libraries in JavaScript (namely video.)
+* Because Processing libraries (core and contributed) are written in Java, they are not available in JavaScript mode. We are looking for help in creating a template for writing "cross-mode" libraries as well as implementing some of our core libraries in JavaScript (namely video, which [has been started here](https://github.com/fjenett/processing-video-js)).
 
 ### Bugs
 
