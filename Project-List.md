@@ -19,7 +19,7 @@ In the push for 2.0, there are a number of smaller projects that could be handle
 ### Other Quickies
 
 * A quick change to [clipboard handling](https://github.com/processing/processing/issues/1103) so that HTML text can be pasted with “Copy as HTML” for HTML-aware applications (like the forum). This is a very easy one—just requires a little work and some testing.
-Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
+* Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
 * Look into [Windows file association problems](https://github.com/processing/processing/issues/286) and track down what hooks we need to implement in Java so that we can use [multiple icon sizes](https://github.com/processing/processing/issues/671) for Windows 7 and friends.
 * Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.
 * Implement selectInput(), selectOutput(), selectFolder() on Android ([issue 1151](https://github.com/processing/processing/issues/1151)).
