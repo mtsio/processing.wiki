@@ -44,6 +44,11 @@ This section has been updated in conjunction with our organization application f
 
 * Because Processing libraries (core and contributed) are written in Java, they are not available in JavaScript mode. We are looking for help in creating a template for writing "cross-mode" libraries as well as implementing some of our core libraries in JavaScript (namely video, which [has been started here](https://github.com/fjenett/processing-video-js)).
 
+### Libraries
+
+* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
+* Someday, somewhere, Processing might include classes for user interface elements as a core library.  We're on the lookout for contributions in this direction and are thinking about ways that Java GUI elements could mix with JavaScript ones.
+
 ### Bugs
 
 * Bug Exterminator: The software always has Issues (as documented on the Google Code site) to be dealt with.
