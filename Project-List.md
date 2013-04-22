@@ -4,45 +4,21 @@ For all projects, it's incredibly important that things are kept as simple and u
 
 In addition to this list, we are also tracking specific bugs and enhancements for Processing in the [github issues list](https://github.com/processing/processing/issues?state=open).  In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open).
 
-## Smaller, Isolated Projects and Fixes
+## Welcome GSOC 2013!
 
-In the push for 2.0, there are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. Any help is appreciated!
-
-### Most Important
-
-* The Auto Format needs some love. A motivated person with a couple free hours could take care of a number of issues, including: [placement of else statements](https://github.com/processing/processing/issues/364), [extra indents](https://github.com/processing/processing/issues/1041), [switch blocks](https://github.com/processing/processing/issues/1042), better maintenance of cursor position, and being able to select a portion of code to be formatted. Someday we'll replace the entire editor, and with it, the formatter, but for now these simple fixes would be huge.
-* The serial library needs a friend, especially when it comes to 32- and 64-bit versions for each of the platforms. We also have scattered reports of the library being broken in various configurations (<del>[issue 91](https://github.com/processing/processing/issues/91)</del>, <del>[issue 357](https://github.com/processing/processing/issues/357)</del>, [issue 1374](https://github.com/processing/processing/issues/1374)), but this varies across Windows, Linux, and OS X. Someone to babysit these issues and track them down would be most appreciated. We don't currently have a 64-bit version of the library ([issue 1275](https://github.com/processing/processing/issues/1275)), which is a matter of building the software for the right platforms, and being around to debug it if things go wrong when that's release with the Processing download. (We've added contributed versions in the past, but they were too buggy and we had to revert to the old version since no maintainer was available.)
-* Implement blendMode() for the default (2D) renderer on the desktop (<del>[issue 1423](https://github.com/processing/processing/issues/1423)</del>) and on Android ([issue 1424](https://github.com/processing/processing/issues/1424)). The modes that are available have been implemented already for the OpenGL renderer on both platforms. See the report for <del>[issue 1423](https://github.com/processing/processing/issues/1423)</del> for more information and pointers to sample code to get you started.
-* Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
-* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems realted tetina displays and providing fixes.
-
-### Other Quickies
-
-* A quick change to [clipboard handling](https://github.com/processing/processing/issues/1103) so that HTML text can be pasted with “Copy as HTML” for HTML-aware applications (like the forum). This is a very easy one—just requires a little work and some testing.
-* Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
-* Look into [Windows file association problems](https://github.com/processing/processing/issues/286) and track down what hooks we need to implement in Java so that we can use [multiple icon sizes](https://github.com/processing/processing/issues/671) for Windows 7 and friends.
-* Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.
-* Implement selectInput(), selectOutput(), selectFolder() on Android ([issue 1151](https://github.com/processing/processing/issues/1151)).
-* Implement a command line version of the [Android](https://github.com/processing/processing/issues/1361) and/or JavaScript modes. In 2.0 beta 4, we've added a command line support for Java mode, but it'd be great to have the others as well.
-
-## Everything Else
-
-This section has been updated in conjunction with our organization application for Google's 2013 Summer of Code. Get in touch if you have questions.
-
-### Processing Development Environment (PDE)
-
-* Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.
+Processing is pleased to announce we'll be participating in GSOC 2013.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2013) and [submitting to GSOC](http://www.google-melange.com/gsoc/org/google/gsoc2013/processing).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
 
 ### Processing for Android
 
 * Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
 * Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 
-
 ### JavaScript Mode
 
 * Because Processing libraries (core and contributed) are written in Java, they are not available in JavaScript mode. We are looking for help in creating a template for writing "cross-mode" libraries as well as implementing some of our core libraries in JavaScript (namely video, which [has been started here](https://github.com/fjenett/processing-video-js)).
+
+### Serial
+* The serial library needs a friend, especially when it comes to 32- and 64-bit versions for each of the platforms. We also have scattered reports of the library being broken in various configurations (<del>[issue 91](https://github.com/processing/processing/issues/91)</del>, <del>[issue 357](https://github.com/processing/processing/issues/357)</del>, [issue 1374](https://github.com/processing/processing/issues/1374)), but this varies across Windows, Linux, and OS X. Someone to babysit these issues and track them down would be most appreciated. We don't currently have a 64-bit version of the library ([issue 1275](https://github.com/processing/processing/issues/1275)), which is a matter of building the software for the right platforms, and being around to debug it if things go wrong when that's release with the Processing download. (We've added contributed versions in the past, but they were too buggy and we had to revert to the old version since no maintainer was available.)
 
 ### Libraries
 
@@ -57,10 +33,38 @@ This section has been updated in conjunction with our organization application f
     * Investigate ways of improving playback to allow for smoother scrubbing of a video. The Processing Forum contains some [discussion](http://forum.processing.org/topic/processing-2-0-video-new-api) about this issue.
     * From an [old GSoC 2012 thread](http://forum.processing.org/topic/gsoc-2012-processing-video), we could take the following (relatively) minor tasks: better error handling (showing descriptive warnings when there are no cameras available, or the selected framerate is not supported), clean-up the GStreamer plugins that are bundled with the video library from those that only support esoteric codecs and functionality that are not needed in Processing, and thus making the library smaller.
 
+### Processing Development Environment (PDE)
+
+* Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
+* Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.
+
+
 ### Bugs
 
 * Bug Exterminator: The software always has Issues (as documented on the Google Code site) to be dealt with.
 * Bug Evaluator: Our forum tends to fill up with reports of actual bugs, while the issues database fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
+
+
+## Smaller, Isolated Projects and Fixes
+
+In the push for 2.0, there are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. Any help is appreciated!
+
+### Most Important
+
+* The Auto Format needs some love. A motivated person with a couple free hours could take care of a number of issues, including: [placement of else statements](https://github.com/processing/processing/issues/364), [extra indents](https://github.com/processing/processing/issues/1041), [switch blocks](https://github.com/processing/processing/issues/1042), better maintenance of cursor position, and being able to select a portion of code to be formatted. Someday we'll replace the entire editor, and with it, the formatter, but for now these simple fixes would be huge.
+* Implement blendMode() for the default (2D) renderer on the desktop (<del>[issue 1423](https://github.com/processing/processing/issues/1423)</del>) and on Android ([issue 1424](https://github.com/processing/processing/issues/1424)). The modes that are available have been implemented already for the OpenGL renderer on both platforms. See the report for <del>[issue 1423](https://github.com/processing/processing/issues/1423)</del> for more information and pointers to sample code to get you started.
+* Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
+* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems realted tetina displays and providing fixes.
+
+### Other Quickies
+
+* A quick change to [clipboard handling](https://github.com/processing/processing/issues/1103) so that HTML text can be pasted with “Copy as HTML” for HTML-aware applications (like the forum). This is a very easy one—just requires a little work and some testing.
+* Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
+* Look into [Windows file association problems](https://github.com/processing/processing/issues/286) and track down what hooks we need to implement in Java so that we can use [multiple icon sizes](https://github.com/processing/processing/issues/671) for Windows 7 and friends.
+* Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.
+* Implement selectInput(), selectOutput(), selectFolder() on Android ([issue 1151](https://github.com/processing/processing/issues/1151)).
+* Implement a command line version of the [Android](https://github.com/processing/processing/issues/1361) and/or JavaScript modes. In 2.0 beta 4, we've added a command line support for Java mode, but it'd be great to have the others as well.
+
 
 
 ## Projects in Progress
