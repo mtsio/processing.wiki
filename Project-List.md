@@ -8,6 +8,11 @@ In addition to this list, we are also tracking specific bugs and enhancements fo
 
 Processing is pleased to announce we'll be participating in GSOC 2013.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2013) and [submitting to GSOC](http://www.google-melange.com/gsoc/org/google/gsoc2013/processing).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
 
+### Processing Development Environment (PDE)
+
+* Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
+* Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.
+
 ### Processing for Android
 
 * Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
@@ -32,12 +37,6 @@ Processing is pleased to announce we'll be participating in GSOC 2013.  If you h
     * We'd also like to support for as many capture devices as possible, this requires substantial amount of testing and could lead to write/improve gstreamer plugins for video capture. The wiki entry for the [Video Library](https://github.com/processing/processing/wiki/Video-Library) has some relevant information for capture plugins on OSX, specifically related to the issue of listing available capture devices which might be problematic given some changes in the gstreamer API in the 1.0 release.
     * Investigate ways of improving playback to allow for smoother scrubbing of a video. The Processing Forum contains some [discussion](http://forum.processing.org/topic/processing-2-0-video-new-api) about this issue.
     * From an [old GSoC 2012 thread](http://forum.processing.org/topic/gsoc-2012-processing-video), we could take the following (relatively) minor tasks: better error handling (showing descriptive warnings when there are no cameras available, or the selected framerate is not supported), clean-up the GStreamer plugins that are bundled with the video library from those that only support esoteric codecs and functionality that are not needed in Processing, and thus making the library smaller.
-
-### Processing Development Environment (PDE)
-
-* Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.
-
 
 ### Bugs
 
