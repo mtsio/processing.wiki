@@ -91,7 +91,9 @@ The Cygwin installer is sometimes a little flaky, so it may take more than one t
 Install Apple's Developer Tools (Xcode). You'll also need [Subversion](http://subversion.tigris.org/). Install it from Fink, Darwinports, or [download as a package](http://metissian.com/projects/macosx/subversion/).
 
 #### On Linux
-You're pretty much on your own.. You need a pretty standard development setup along with Subversion.
+You will need to have git installed (either **sudo apt-get install git**, **sudo rpm -i git** for common distros)
+Then use git to clone the repository **git clone https://github.com/processing/processing.git**
+By default this repository gets cloned into **processing** in the current directory. To build you need a full jdk (from Oracle preferred currently jdk1.7.0_21) and ant (currently 1.9.0) convention is to install these in the /opt directory obviously you will need add paths to use the binaries. For debian based distros this can be done using update-alternatives for other distros you could create symbolic links or bash scripts in your local bin folder and/or update your path (.bashrc). However since openjdk1.7+ you may find that your distro provided ant and jdk actually work just as well and it is actually far simpler.
 
 ### Grab the Code
 
