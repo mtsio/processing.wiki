@@ -6,7 +6,11 @@ There are many tales to tell of the quirky and unique beast that is gstreamer, a
 
 ## Build Process
 
-The build process is long and hard. Someday this section might detail the difficult journey.
+The build process is long and hard. Someday this section might detail the difficult journey. However, there is some hope, the official gstreamer SDK: 
+
+http://www.gstreamer.com/
+
+might make this journey easier.
 
 ## Listing Capture Devices
 
