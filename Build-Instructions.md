@@ -93,12 +93,12 @@ Install Apple's Developer Tools (Xcode). You'll also need [Subversion](http://su
 #### On Linux
 You will need to have git installed (either **sudo apt-get install git**, **sudo rpm -i git** for common distros)
 Then use git to clone the repository **git clone https://github.com/processing/processing.git**
-By default this repository gets cloned into **processing** in the current directory. To build you need a full jdk (from Oracle preferred currently jdk1.7.0_21) and ant (currently 1.9.0) convention is to install these in the /opt directory obviously you will need add paths to use the binaries. For debian based distros this can be done using update-alternatives for other distros you could create symbolic links or [bash script](https://gist.github.com/monkstone/5678422) in your local bin folder and/or update your path (.bashrc). However since openjdk1.7+ you may find that your distro provided ant and jdk actually work just as well and it is actually far simpler. To build from a console:- 
+By default this repository gets cloned into **processing** in the current directory. To build you need a full jdk (from Oracle preferred currently jdk1.7.0_21) and ant (currently 1.9.0) convention is to install these in the /opt directory obviously you will need add paths to use the binaries. For debian based distros this can be done using update-alternatives for other distros you could create symbolic links or [bash script](https://gist.github.com/monkstone/5678422) in your local bin folder and/or update your path (.bashrc). However since openjdk1.7+ you may find that your distro provided ant and jdk actually work just as well and it is actually far simpler. To build processing from a console:- 
 <pre><code>
 cd processing/build
 ant clean && ant linux-run
 </code></pre>
-Using clean is highly advisable to remove any crud from previous builds (it doesn't take that long to build anyway). The build gets created in processing/build/linux/work folder, so you create symbolic links to processing/processing-java so you won't need to always call ant. To update to latest version you need to be in the outer processing folder and just 
+Using clean is highly advisable to remove any crud from any previous builds (it doesn't take that long to build anyway). The build gets created in processing/build/linux/work folder, so you can create symbolic links to processing/processing-java so you won't need to always call ant. To update to the latest development version you need to be in the outer processing folder and just 
 <pre><code>
 git pull
 </code></pre>
