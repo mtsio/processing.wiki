@@ -436,8 +436,7 @@ This is because later versions of Java use their own class file format that's no
 When compiling a library, use something like:
 
 ```
-javac -source 1.6 -target 1.6 -d . \ 
-    -classpath /path/to/core.jar path/to/java/source/*.java
+javac -source 1.6 -target 1.6 -d . -classpath /path/to/core.jar path/to/java/source/*.java
 ```
 
 ## Library Naming Rules
