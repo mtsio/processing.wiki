@@ -110,6 +110,8 @@ You can only draw inside of `pre()`, `draw()`, `mouseEvent()`, or `keyEvent()` o
 
 For this reason, you should use `registerMethod("mouseEvent")` and `mouseEvent()` (and same for the keys) to handle your events, rather than your class implementing `MouseListener` from Java's AWT. (In addition, AWT is not available with OpenGL, nor with Android, so your code wouldn't work properly there.) 
 
+Note that method `mouseEvent(MouseEvent event)` has a parameter of type [MouseEvent](http://processing.org/reference/javadoc/core/processing/event/MouseEvent.html) (javadoc link). Because the `MouseEvent` is a subclass of `processing.event.Event` it is independent from Java's AWT.
+
 To figure out what the mouse event is throwing back at you, this would be an example handler:
 
 ```java
