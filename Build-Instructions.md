@@ -102,7 +102,7 @@ Using clean is highly advisable to remove any crud from any previous builds (it 
 <pre><code>
 git pull
 </code></pre>
-to update.
+to update, unless you've been futzing with the processing code / build (in which case you may need to "stash those changes first").
 
 ### Grab the Code
 
