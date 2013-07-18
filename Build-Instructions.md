@@ -4,7 +4,7 @@ If you have questions about the contents of this document, ask them in [the foru
 
 This document assumes that:
 
-* You have [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads) and [Apache Ant](http://ant.apache.org/) installed
+* You have [JDK 1.6 or later](http://www.oracle.com/technetwork/java/javase/downloads) and [Apache Ant](http://ant.apache.org/) installed
 * `javac`, `java` and `ant` are on your environment's `PATH`
 * You have set your environment's `JAVA_HOME` correctly
 * You have cloned the [processing git repository](http://github.com/processing/processing)
