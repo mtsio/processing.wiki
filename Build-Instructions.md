@@ -116,8 +116,9 @@ For Windows users you can use [Git for Windows](http://windows.github.com/).
 For Mac users you can use [Git for Mac](http://mac.github.com/).
 
 Those wedded to mercurial can even get a [Hg-Git mercurial plugin](http://hg-git.github.io/) and:-
+```
 hg clone git://github.com/processing/processing.git
-
+```
 ### Install QuickTime for Java (Windows users only)
 
 You'll also need to install QuickTime for Java. Grab the QuickTime (and iTunes) installer from [here](http://www.apple.com/quicktime/download/) or a version that doesn't include iTunes from [here](http://www.apple.com/quicktime/download/standalone.html). As of QuickTime 7 (iTunes 6), QuickTime for Java is mercifully included by default.
@@ -160,8 +161,13 @@ Each time you make a change, use `make` to build the thing and `run` to get it u
 Each time you want to update to latest version:
 ```
 cd /path/to/processing
-svn update
+git pull
 ```
+Unless you've been messing with the code in which case:-
+```
+git stash
+```
+Will archive your local changes before you update.
 
 If you're getting strange errors when you try to build, especially if new folders have been added to the Processing repository, remove your `work` folder and rebuild. Generally, this is a good idea to do whenever a new release has been made, since that will involve files that may have been changed (or folders that have been moved).
 
