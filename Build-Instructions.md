@@ -108,7 +108,7 @@ to update, unless you've been futzing with the processing code / build (in which
 
 As of 2013, we've moved the repository to Github.
 
-To get the code on unix, type this from a prompt:
+To get the code on unix, type this from a shell prompt:
 ```
 git clone https://github.com/processing/processing.git
 ```
