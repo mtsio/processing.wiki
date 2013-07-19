@@ -106,13 +106,17 @@ to update, unless you've been futzing with the processing code / build (in which
 
 ### Grab the Code
 
-As of June 2010, we've moved the repository to Google Code.
+As of 2013, we've moved the repository to Github.
 
-To get the code, type this from a prompt:
+To get the code on unix, type this from a prompt:
 ```
-svn checkout http://processing.googlecode.com/svn/trunk/ processing-read-only
+git clone https://github.com/processing/processing.git
 ```
-That part may take a while, especially for people outside the US or who have a slow internet connection. (<del>The JRE binaries are stored in SVN so that we can properly test on the exact platform/runtime setup that we'll be releasing.</del> No longer the case.)
+For Windows users you can use [Git for Windows](http://windows.github.com/).
+For Mac users you can use [Git for Mac](http://mac.github.com/).
+
+Those wedded to mercurial can even get a [Hg-Git mercurial plugin](http://hg-git.github.io/) and:-
+hg clone git://github.com/processing/processing.git
 
 ### Install QuickTime for Java (Windows users only)
 
