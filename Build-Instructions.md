@@ -94,14 +94,14 @@ Install Apple's Developer Tools (Xcode). You'll also need [Subversion](http://su
 You will need to have git installed (either **sudo apt-get install git**, **sudo rpm -i git** for common distros)
 Then use git to clone the repository **git clone https://github.com/processing/processing.git**
 By default this repository gets cloned into **processing** in the current directory. To build you need a full jdk (from Oracle preferred currently jdk1.7.0_25) and ant (currently 1.9.1), the convention is to install these in the /opt directory obviously you will need to add paths to use the binaries. For debian based distros this can be done using update-alternatives for other distros you could create symbolic links or [bash script](https://gist.github.com/monkstone/5678422) in your local bin folder and/or update your path (.bashrc). However since openjdk1.7+ you may find that your distro provided ant and jdk actually work just as well and this is actually far simpler. To build processing from a console:- 
-<pre><code>
+```bash
 cd processing/build
 ant clean && ant linux-run
-</code></pre>
+```
 Using clean is highly advisable to remove any crud from any previous builds (it doesn't take that long to build anyway). The build gets created in processing/build/linux/work folder, so you can create symbolic links to processing/processing-java so you won't need to always call ant. To update to the latest development version you need to be in the outer processing folder and just 
-<pre><code>
+```
 git pull
-</code></pre>
+```
 to update, unless you've been futzing with the processing code / build (in which case you may need to "stash those changes first").
 
 ### Grab the Code
@@ -109,14 +109,14 @@ to update, unless you've been futzing with the processing code / build (in which
 As of 2013, we've moved the repository to Github.
 
 To get the code on unix, type this from a shell prompt:
-```
+```bash
 git clone https://github.com/processing/processing.git
 ```
 For Windows users you can use [Git for Windows](http://windows.github.com/).
 For Mac users you can use [Git for Mac](http://mac.github.com/).
 
 Those wedded to mercurial can even get a [Hg-Git mercurial plugin](http://hg-git.github.io/) and:-
-```
+```bash
 hg clone git://github.com/processing/processing.git
 ```
 ### Install QuickTime for Java (Windows users only)
@@ -159,12 +159,12 @@ Each time you make a change, use `make` to build the thing and `run` to get it u
 ## Updating to the Latest Version
 
 Each time you want to update to latest version:
-```
+```bash
 cd /path/to/processing
 git pull
 ```
 Unless you've been messing with the code in which case:-
-```
+```bash
 git stash
 ```
 Will archive your local changes before you update.
