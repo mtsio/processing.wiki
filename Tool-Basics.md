@@ -23,6 +23,8 @@ public class DestructiveTool implements Tool {
 }
 ```
 
+Remember to compile the tool with compliance to java version 1.6 (`javac -source 1.6 -target 1.6`) or your tool will make PDE freeze on startup.
+
 All tools must implement the `Tool` interface from the `processing.core.app.tools` package. It's important to note that in order for an exported tool to appear in the Tools menu, the class implementing `Tool` cannot reside in the default package.
 
 If you're unfamiliar with the concept of interfaces or inheritance in object oriented programming, refer to this Java tutorial. When a class "implements" an interface it allows other code to make assumptions about how that class works. The `Tool` interface prescribes three methods and is defined as follows:
