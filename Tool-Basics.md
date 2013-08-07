@@ -48,10 +48,16 @@ public void init(Editor editor)
 ```
 This method is called when an Editor window first opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. However, its usually a good idea to store the Editor object as a class variable for use in the `run()` method.
 
+At the moment (Processing 2.0.1) it seems that for Contributed tools `init()` is called only when the tool is *first* selected from the menu inside of PDE instance. Note that if user opens second PDE instance (ie: opens second sketch) the tool will NOT be running in that instance. When subsequently user selects the tool from the menu, `init()` will be called for that second instance.
+
+More details on `init()` behaviour can be found in a discussion at https://github.com/processing/processing/issues/1859
+
 ```java
 public void run()
 ```
 This method will be called by the main application when the tool is selected from the menu. This is called using `SwingUtilities::invokeLater()`, so that the tool can safely use Swing or any other GUI.
+
+Keep in mind that `run()` is called *every time* the tool is selected from the menu. Thus if your sketch is creating a window, a frame or sets up a timer, you need to make sure that you do your initialization only once.
 
 If your tool needs to open a window, you may want to use the `Frame` class from the `java.awt` package. The first time `run()` is called you'll create the `Frame` object. Subsequent calls to `run()` should check to see if the `Frame` is still open. If it is, the `Frame` should be brought to the front of the screen. If not, a new `Frame` should be created. This ensures the user won't create superfluous instances of your tool's window(s).
 
