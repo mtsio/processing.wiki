@@ -9,7 +9,7 @@ You may also use `PApplet` or another GUI library (such as Java's Swing) to crea
 Tools that come with Processing are inside the `tools` subfolder of the Processing distribution, but tools you download and install yourself should be placed inside your Processing sketchbook folder, inside a folder named `tools`. (If you have an older version of Processing, the `tools` folder might not exist. If it's not there, you'll need to create it; make sure it's called `tools` and not `tool`).
 
 ## Build Your Own Tool
-If you are building your own tool, the [Eclipse Tool Template](https://github.com/processing/processing-templates/wiki/Eclipse-Tool-Template) will help you to get started developing your tool with Eclipse. The [[Tool Basics|Tool-Basics]] page will give you a better understanding of how a tool works. If you want to share your tool with the processing community, please take a look at the [[Tool Guidelines|Tool-Guidelines]].
+If you are building your own tool, the [Eclipse Tool Template](https://github.com/processing/processing-tool-template) will help you to get started developing your tool with Eclipse. The [[Tool Basics|Tool-Basics]] page will give you a better understanding of how a tool works. If you want to share your tool with the processing community, please take a look at the [[Tool Guidelines|Tool-Guidelines]].
 
 It's not possible to build tools from within the Processing application. Like libraries, **creating a tool with the PDE will cause problems** because the JAR file exported from the PDE will contain the current version of the `processing.core` classes, which will cause major conflicts when trying to use the PDE. Tools that contain `processing` packages in this manner will have to be rejected or removed from the site.
 
