@@ -7,13 +7,16 @@ Let's try the easy route first:
 * Install Java 7
  * On Windows and Linux, install the latest [JRE 7](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
  * On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
+
 * Install [Apache Ant](http://ant.apache.org/) per its instructions. 
  * On Mac OS X, you can install Xcode instead, since ant is included (see below)
+
 * Clone the [processing git repository](http://github.com/processing/processing). 
  * On the command line, `git clone https://github.com/processing/processing.git` 
  * From a GUI client, the URL is `https://github.com/processing/processing.git`. [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) should work, however these aren't tested and we only use the command line to build.
 
 * When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded.
+
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
 ```
 cd build
@@ -61,8 +64,7 @@ You can change that value to something higher than 45 if that's what you're usin
 ### Linux Notes
 
 * As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
-
-* Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. This saves us time because you won't be filing bugs about OpenJDK quirks breaking the build.
+* Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. Yes, they are awful. Yes, Larry Ellison is Evil. But this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
 
 ### Other Notes
 
@@ -70,7 +72,7 @@ You can change that value to something higher than 45 if that's what you're usin
 
 ## Building with Eclipse
 
-_**Disclaimer:** Processing is intended to be built with ant from the command line. This method isn't supported and may break from time-to-time. You should always ensure the code compiles with ant before submitting a pull request._
+_**Disclaimer:** Processing is intended to be built with ant from the command line. Using Eclipse isn't fully supported and may break from time-to-time. You should always ensure the code compiles with ant before submitting a pull request._
 
 1. Open Eclipse, select File → Import... Expand the “Git” folder, select “Projects from Git”, and hit the Next button.
 
