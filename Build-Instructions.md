@@ -20,55 +20,38 @@ With any luck, there will be all sorts of console spew for a few moments, follow
 
 Oh well, here are more details for what may have gone wrong. 
 
-* Make sure that 
+* Make sure that `java` is available. From any terminal/console/command prompt, and type `java` and see what happens. If it says something like `command not found`, then it may be the case that
+** Java may not be installed (did you _really_ skip the first line of the instructions above?)
+** The wrong version of Java is installed (32-bit instead of 64-bit, or vice-versa)
+** The `java` command is [not in your system's PATH](http://www.java.com/en/download/help/path.xml). 
+** Computers don't like you.
+
+* Make sure that `ant` is available. Do the same steps as with `java`, above. 
+
+* When running ant, the warnings about JAVA_HOME not being set can be ignored. It's not necessary to set JAVA_HOME to build Processing. (Before Processing 2.1, it was necessary. No longer.)
+
+Some additional notes for other platforms follow:
 
 ### Mac OS X Notes
 
-* The Mac build requires a specific version of the Java update. As I write this, it's 7u45. This will be updated over time, but if you're using a later version, you may need to manually change the setting inside build.xml. It reads like this:
+* The Mac build requires a specific version of the Java update. As I write this, it's 7u45. This will be updated over time, but if you're using a later version of Java and it's not been updated in the Processing source, you may need to manually change the setting inside build.xml. It reads like this:
 ```
 <property name="jdk.update.macosx" value="45" />
 ```
-You can change that value to something later if that's what you're using (though keep in mind that there may be incompatibilities).
-* Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and do not.
-* Apple's Java 6 no longer works, and the full JDK is required (unlike Windows or Linux).
+You can change that value to something higher than 45 if that's what you're using (though keep in mind that there may be incompatibilities).
+* Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and will not work properly.
+* Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
 
 ### Windows Notes 
 
 * As of Processing 2.1, a full JDK is no longer required on Windows. Just the JRE.
+* The trickiest thing on Windows is usually adding `ant` to the PATH and installing the right 32-bit or 64-bit Java that will work from the Command Prompt or whatever shell you're using. See above.
 
 ### Linux Notes
 
 * As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
 
 * Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. This saves us time because you won't be filing bugs about OpenJDK quirks breaking the build.
-
-## Instructions
-
-You should be able to build Processing from source with a single command: `ant run`. From the repository root:
-
-```
-cd build
-ant run
-```
-
-## Update February 2013
-
-We moved this document over from [Google Code](http://code.google.com/p/processing/wiki/BuildInstructions). It is probably out of date. See the comments on that page for troubleshooting and solutions. The big change is that you'll be cloning the “processing” repo from here on Github, but after that, the Update from 2010 (directly below) should be most of what's needed.
-
-## Update February/March 2010
-
-* I'm in the midst of moving the build system over to ant, but haven't yet had time to update this document. For the most part, as long as you have a JDK installed, and Ant installed as well, you should be able to `cd `to `processing/build` and type `ant run` to get things going.
-* On Windows and Linux, install ant and add `c:\apache-ant-xxx\bin` directory to your path. On Mac OS X, you'll have ant as long as the Developer Tools are already installed.
-* On Windows and Linux, you'll need to set a `JAVA_HOME` environment variable that points to the root of a full JDK (not JRE).
-
-### Troubleshooting the newer Ant build
-
-* As noted on the front page of this site, we're now heading toward 2.0, and things are really messy inside SVN as a result. Use of the source is not for the fainthearted (or those prone to whining about the progress of hard work that others are doing in their spare time).
-* An error message that reads "Unable to locate tools.jar. Expected to find it in C:\Program Files\Java\jre6\lib\tools.jar" means you need to set `JAVA_HOME` to your JDK (not JRE) installation.
-Build errors regarding a lot of missing classes for processing.app.debug mean that JAVA_HOME is not set properly.
-* Sometimes the build claims that it needs the Android SDK to be installed. If you're running `ant dist` (which you shouldn't anyway) it **is** required. If you're not, then it's a temporary problem in the build files and probably needs to be reported as a bug.
-
-More to come...
 
 ## Building on Windows
 
