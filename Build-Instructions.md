@@ -1,14 +1,46 @@
-If you have questions about the contents of this document, ask them in [the forum](http://forum.processing.org/).
+If you have questions about the contents of this document, ask them in [the forum](http://forum.processing.org/two/categories/developing-processing).
 
-## Prerequisites
+## The quick version
 
-This document assumes that:
+Let's try the easy route first:
 
-* You have [JDK 1.6 or later](http://www.oracle.com/technetwork/java/javase/downloads) and [Apache Ant](http://ant.apache.org/) installed
-* `javac`, `java` and `ant` are on your environment's `PATH`
-* You have set your environment's `JAVA_HOME` correctly
-* You have cloned the [processing git repository](http://github.com/processing/processing)
-* You are online when building for Windows/Linux (some assets need to be downloaded during the build process)
+* On Windows and Linux, install the latest [JRE 7](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
+* On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
+* Install [Apache Ant](http://ant.apache.org/)
+* Clone the [processing git repository](http://github.com/processing/processing)
+* When building for the first time on Windows and Linux, you'll need to be online, because additional files need to be downloaded.
+* Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
+```
+cd build
+ant run
+```
+With any luck, there will be all sorts of console spew for a few moments, followed by a Processing window showing up. Hooray!
+
+## That didn't work
+
+Oh well, here are more details for what may have gone wrong. 
+
+* Make sure that 
+
+### Mac OS X Notes
+
+* The Mac build requires a specific version of the Java update. As I write this, it's 7u45. This will be updated over time, but if you're using a later version, you may need to manually change the setting inside build.xml. It reads like this:
+```
+<property name="jdk.update.macosx" value="45" />
+```
+You can change that value to something later if that's what you're using (though keep in mind that there may be incompatibilities).
+* Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and do not.
+* Apple's Java 6 no longer works, and the full JDK is required (unlike Windows or Linux).
+
+### Windows Notes 
+
+* As of Processing 2.1, a full JDK is no longer required on Windows. Just the JRE.
+
+### Linux Notes
+
+* As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
+
+* Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. This saves us time because you won't be filing bugs about OpenJDK quirks breaking the build.
 
 ## Instructions
 
