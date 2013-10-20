@@ -7,14 +7,16 @@ Let's try the easy route first:
 * On Windows and Linux, install the latest [JRE 7](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
 * On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
 * Install [Apache Ant](http://ant.apache.org/)
-* Clone the [processing git repository](http://github.com/processing/processing)
+* Clone the [processing git repository](http://github.com/processing/processing). This will be `git clone https://github.com/processing/processing.git` from the command line, or using that URL to download using a GUI client.
 * When building for the first time on Windows and Linux, you'll need to be online, because additional files need to be downloaded.
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
 ```
 cd build
 ant run
 ```
-With any luck, there will be all sorts of console spew for a few moments, followed by a Processing window showing up. Hooray!
+With any luck, there will be all sorts of console spew for a few moments, followed by a Processing window showing up. Hooray! 
+
+To get the latest updates, just run `git pull` from the command line (or GUI client) and repeat the two lines above.
 
 ## That didn't work
 
@@ -52,6 +54,10 @@ You can change that value to something higher than 45 if that's what you're usin
 * As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
 
 * Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. This saves us time because you won't be filing bugs about OpenJDK quirks breaking the build.
+
+### Other Notes
+
+* No guarantee is made about the stability of the source on Github. Because almost all development is done by one or two people, we don't spend any time making changes in branches or attempting to keep the source 100% stable. 
 
 ## Building on Windows
 
