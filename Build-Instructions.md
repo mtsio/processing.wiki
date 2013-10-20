@@ -7,7 +7,9 @@ Let's try the easy route first:
 * On Windows and Linux, install the latest [JRE 7](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
 * On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
 * Install [Apache Ant](http://ant.apache.org/)
-* Clone the [processing git repository](http://github.com/processing/processing). This will be `git clone https://github.com/processing/processing.git` from the command line, or using that URL to download using a GUI client.
+* Clone the [processing git repository](http://github.com/processing/processing). 
+** On the command line, `git clone https://github.com/processing/processing.git` 
+** From the GUI, the URL is `https://github.com/processing/processing.git`
 * When building for the first time on Windows and Linux, you'll need to be online, because additional files need to be downloaded.
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
 ```
