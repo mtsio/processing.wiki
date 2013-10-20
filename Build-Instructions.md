@@ -13,7 +13,7 @@ Let's try the easy route first:
 
 * Clone the [processing git repository](http://github.com/processing/processing). 
  * On the command line, `git clone https://github.com/processing/processing.git` 
- * From a GUI client, the URL is `https://github.com/processing/processing.git`. [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) should work, however these aren't tested and we only use the command line to build.
+ * From a GUI client, the URL is `https://github.com/processing/processing.git`. [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) should work, however these aren't tested and we only use the command line for development.
 
 * When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded.
 
@@ -64,7 +64,7 @@ You can change that value to something higher than 45 if that's what you're usin
 ### Linux Notes
 
 * As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
-* Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. Yes, they are awful. Yes, Larry Ellison is Evil. But this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
+* Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. You may think that Oracle is evil incarnate and that the name is an acronym for “One Rich Asshole Called Larry Ellison”. However, this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
 
 ### Other Notes
 
