@@ -52,6 +52,11 @@ You can change that value to something higher than 45 if that's what you're usin
 * Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and will not work properly.
 * Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
 * Xcode is recommended, so that `ant` will be available without a separate installation. After installing Xcode, be sure to add the command line tools. This is in Preferences > Downloads > Command Line Tools.
+* On Mavericks OSX, command line tools are no longer automatically available. Instead use home brew to brew install apt. 
+ *If apt is not found, home brew may need to be updated using the command:
+```
+brew update
+```
 * We use a modified version of Oracle's appbundler project to bundle the Processing application (and as a skeleton for exported applications). You can browse the code [here](https://github.com/processing/processing/tree/master/build/macosx/appbundler). 
  * The appbundler.jar file created by that build process is included in the Processing source, so that it's not necessary to have a full Xcode tools installation just to build Processing. 
  * To build appbundler, you'll need a full Xcode installation as described above. You'll also need the OS X 10.8 SDK installed so that the necessary header files are present. (Older or newer versions will not work.)
