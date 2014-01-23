@@ -52,7 +52,7 @@ You can change that value to something higher than 45 if that's what you're usin
 * Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and will not work properly.
 * Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
 * Xcode is recommended, so that `ant` will be available without a separate installation. After installing Xcode, be sure to add the command line tools. This is in Preferences > Downloads > Command Line Tools.
-* On Mavericks OSX, command line tools are no longer automatically available. Instead use home brew to brew install apt. If apt is not found, home brew may need to be updated using the command:
+* On Mavericks OSX, command line tools are no longer automatically available. Instead use home brew to brew install ant. If apt is not found, home brew may need to be updated using the command:
 ```
 brew update
 ```
