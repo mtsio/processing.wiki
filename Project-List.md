@@ -6,7 +6,16 @@ In addition to this list, we are also tracking specific bugs and enhancements fo
 
 ## Welcome GSOC 2014!
 
-For our third year, Processing is applying as a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2014) and [submitting to GSOC](http://www.google-melange.com/gsoc/org/google/gsoc2013/processing).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
+For our third year, Processing is applying as a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2014) and submitting to GSOC (link to come if we are accepted).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
+
+### p5.js
+
+* Work has begun on a new JS client-side library for creating graphic and interactive experiences, based on the core principles of Processing. It is currently in development and a beta release will be ready for use and contributions this spring. You can follow along with the progress on [github](http://github.com/lmccart/p5.js/) until then.
+
+### Libraries
+
+* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
+* The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [https://code.google.com/p/simple-openni/](simpleopenni).
 
 ### Processing Development Environment (PDE)
 
@@ -17,14 +26,6 @@ For our third year, Processing is applying as a mentoring organization for GSOC.
 
 * Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
 * Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
-
-### p5.js
-
-* Work has begun on a new JS client-side library for creating graphic and interactive experiences, based on the core principles of Processing. It is currently in development and a beta release will be ready for use and contributions this spring. You can follow along with the progress on [github](http://github.com/lmccart/p5.js/) until then.
-
-### Libraries
-
-* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 
 ### Video
 
@@ -42,10 +43,9 @@ For our third year, Processing is applying as a mentoring organization for GSOC.
 * Bug Exterminator: The software always has Issues (as documented on the Google Code site) to be dealt with.
 * Bug Evaluator: Our forum tends to fill up with reports of actual bugs, while the issues database fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
 
-
 ## Smaller, Isolated Projects and Fixes
 
-In the push for 2.0, there are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. Any help is appreciated!
+There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. Any help is appreciated!
 
 ### Most Important
 
@@ -61,8 +61,7 @@ In the push for 2.0, there are a number of smaller projects that could be handle
 * Look into [Windows file association problems](https://github.com/processing/processing/issues/286) and track down what hooks we need to implement in Java so that we can use [multiple icon sizes](https://github.com/processing/processing/issues/671) for Windows 7 and friends.
 * Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.
 * Implement selectInput(), selectOutput(), selectFolder() on Android (<del>[issue 1151](https://github.com/processing/processing/issues/1151)</del>).
-* Implement a command line version of the <del>[Android](https://github.com/processing/processing/issues/1361)</del> and/or JavaScript modes. In 2.0 beta 4, we've added a command line support for Java mode, but it'd be great to have the others as well.
-
+* Implement a command line version of the <del>[Android](https://github.com/processing/processing/issues/1361)</del>. In 2.0 beta 4, we've added a command line support for Java mode, but it'd be great to have the others as well.
 
 
 ## Projects in Progress
