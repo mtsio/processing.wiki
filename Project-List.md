@@ -4,9 +4,9 @@ For all projects, it's incredibly important that things are kept as simple and u
 
 In addition to this list, we are also tracking specific bugs and enhancements for Processing in the [github issues list](https://github.com/processing/processing/issues?state=open).  In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open).
 
-## Welcome GSOC 2013!
+## Welcome GSOC 2014!
 
-Processing is pleased to announce we'll be participating in GSOC 2013.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2013) and [submitting to GSOC](http://www.google-melange.com/gsoc/org/google/gsoc2013/processing).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
+For our third year, Processing is applying as a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2014) and [submitting to GSOC](http://www.google-melange.com/gsoc/org/google/gsoc2013/processing).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
 
 ### Processing Development Environment (PDE)
 
@@ -18,17 +18,13 @@ Processing is pleased to announce we'll be participating in GSOC 2013.  If you h
 * Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
 * Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 
-### JavaScript Mode
+### p5.js
 
-* Because Processing libraries (core and contributed) are written in Java, they are not available in JavaScript mode. We are looking for help in creating a template for writing "cross-mode" libraries as well as implementing some of our core libraries in JavaScript (namely video, which [has been started here](https://github.com/fjenett/processing-video-js)).
-
-### Serial
-* The serial library needs a friend, especially when it comes to 32- and 64-bit versions for each of the platforms. We also have scattered reports of the library being broken in various configurations (<del>[issue 91](https://github.com/processing/processing/issues/91)</del>, <del>[issue 357](https://github.com/processing/processing/issues/357)</del>, [issue 1374](https://github.com/processing/processing/issues/1374)), but this varies across Windows, Linux, and OS X. Someone to babysit these issues and track them down would be most appreciated. We don't currently have a 64-bit version of the library ([issue 1275](https://github.com/processing/processing/issues/1275)), which is a matter of building the software for the right platforms, and being around to debug it if things go wrong when that's release with the Processing download. (We've added contributed versions in the past, but they were too buggy and we had to revert to the old version since no maintainer was available.)
+* Work has begun on a new JS client-side library for creating graphic and interactive experiences, based on the core principles of Processing. It is currently in development and a beta release will be ready for use and contributions this spring. You can follow along with the progress on [github](http://github.com/lmccart/p5.js/) until then.
 
 ### Libraries
 
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* Someday, somewhere, Processing might include classes for user interface elements as a core library.  We're on the lookout for contributions in this direction and are thinking about ways that Java GUI elements could mix with JavaScript ones.
 
 ### Video
 
@@ -71,7 +67,7 @@ In the push for 2.0, there are a number of smaller projects that could be handle
 
 ## Projects in Progress
 
-This section tracks projects that are undergoing development by members of the Processing community as well as students from Google Summer of Code 2012.  While these projects have active interest and dedicated developers, please feel free to get in touch if you'd like to help out.
+This section tracks projects that are undergoing development by members of the Processing community as well as students from Google Summer of Code 2012 and 2013.  While these projects have active interest and dedicated developers, please feel free to get in touch if you'd like to help out.
 
 ### PDE
 
@@ -80,3 +76,9 @@ This section tracks projects that are undergoing development by members of the P
 ### Video
 
 * While there are many contributed libraries for computer vision (including a few for OpenCV), we would like to investigate the feasibility of a better-supported OpenCV library to give Processing built-in features such as face detection, blob detection, etc. At the moment, getting OpenCV to work is a tricky proposition due to cross-platform differences, build instructions, and 32- vs 64-bit problems. It should be possible to make a single library that covers OpenCV and a simple Processing layer to it, but that can be contained in a single library (requiring no additional installation steps), the way we've done with gstreamer.  **This is now under development and we are currently investigating the pros and cons of using [JavaCV](https://code.google.com/p/javacv/) vs the [new OpenCV desktop bindings for Java](http://www.willowgarage.com/blog/2013/02/19/opencv-now-supports-desktop-java)**.
+
+### User interface
+* Someday, somewhere, Processing might include classes for user interface elements as a core library.  We're on the lookout for contributions in this direction and are thinking about ways that Java GUI elements could mix with JavaScript ones.
+
+### Serial
+* The serial library needs a friend, especially when it comes to 32- and 64-bit versions for each of the platforms. We also have scattered reports of the library being broken in various configurations (<del>[issue 91](https://github.com/processing/processing/issues/91)</del>, <del>[issue 357](https://github.com/processing/processing/issues/357)</del>, [issue 1374](https://github.com/processing/processing/issues/1374)), but this varies across Windows, Linux, and OS X. Someone to babysit these issues and track them down would be most appreciated. We don't currently have a 64-bit version of the library ([issue 1275](https://github.com/processing/processing/issues/1275)), which is a matter of building the software for the right platforms, and being around to debug it if things go wrong when that's release with the Processing download. (We've added contributed versions in the past, but they were too buggy and we had to revert to the old version since no maintainer was available.)
