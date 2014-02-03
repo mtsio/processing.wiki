@@ -10,7 +10,8 @@ For our third year, Processing is applying as a mentoring organization for GSOC.
 
 ### p5.js
 
-* Work has begun on a new JS client-side library for creating graphic and interactive experiences, based on the core principles of Processing. It is currently in development and a beta release will be ready for use and contributions this spring. You can follow along with the progress on [github](http://github.com/lmccart/p5.js/) until then.
+* Over the past year, we have been developing p5.js, a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today, for the web. The library is intended to introduce creative coding, introduce web development, and provide a tie between the two. It it important that while this is accessible for beginners, it’s not a sandbox environment and people develop real web development literacy, and the ability to extend and learn new things on their own. The library is not domain specific, it’s useful for general creative coding from drawing, to working with text, images, DOM, etc.
+
 
 ### Libraries
 
