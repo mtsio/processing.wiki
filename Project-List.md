@@ -6,7 +6,7 @@ In addition to this list, we are also tracking specific bugs and enhancements fo
 
 ## Welcome GSOC 2014!
 
-For our fourth year, Processing is applying as a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/general-discussion/gsoc-2014) and submitting to GSOC (link to come if we are accepted).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
+For our fourth year, Processing is applying as a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2014) and submitting to GSOC (link to come if we are accepted).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
 
 ### p5.js
 
