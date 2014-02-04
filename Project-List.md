@@ -91,6 +91,3 @@ This section tracks projects that are undergoing development by members of the P
 
 ### User interface
 * Someday, somewhere, Processing might include classes for user interface elements as a core library.  We're on the lookout for contributions in this direction and are thinking about ways that Java GUI elements could mix with JavaScript ones.
-
-### Serial
-* The serial library needs a friend, especially when it comes to 32- and 64-bit versions for each of the platforms. We also have scattered reports of the library being broken in various configurations (<del>[issue 91](https://github.com/processing/processing/issues/91)</del>, <del>[issue 357](https://github.com/processing/processing/issues/357)</del>, [issue 1374](https://github.com/processing/processing/issues/1374)), but this varies across Windows, Linux, and OS X. Someone to babysit these issues and track them down would be most appreciated. We don't currently have a 64-bit version of the library ([issue 1275](https://github.com/processing/processing/issues/1275)), which is a matter of building the software for the right platforms, and being around to debug it if things go wrong when that's release with the Processing download. (We've added contributed versions in the past, but they were too buggy and we had to revert to the old version since no maintainer was available.)
