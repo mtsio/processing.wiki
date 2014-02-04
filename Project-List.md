@@ -14,7 +14,7 @@ For our third year, Processing is applying as a mentoring organization for GSOC.
      * Implementing WebGL renderer / shader support (right now only canvas renderer is supported).
      * Creating an addon module for creating and interfacing with GUI / user input DOM elements (forms, buttons, etc).
      * Creating an addon module for interfacing with other HTML5 supported mobile features (accelerometer, geolocation, etc).
-     * We are currently in the process of building an IDE, both browser-based and standalone versions. If you are interested in working on this, or extending it with new features, we'd love to hear.
+     * We are currently in the process of building an IDE, both browser-based and standalone versions. If you are interested in working on this, or dreaming up new features for it, we'd love to hear.
 
 
 ### Libraries
