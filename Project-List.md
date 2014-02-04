@@ -21,6 +21,14 @@ For our third year, Processing is applying as a mentoring organization for GSOC.
 
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 * The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [https://code.google.com/p/simple-openni/](simpleopenni).
+* Processing needs an Oculus Rift library! Someone has [already started one](http://forum.processing.org/two/discussion/2223/riftit-oculus-rift-for-processing), but says it's in pre-alpha and won't have time to update anytime soon. [ofxOculusRift](https://github.com/obviousjim/ofxOculusRift) has lots of features and could be a good starting point.
+* Many useful 1.x libraries still have not been updated for Processing 2:
+  * [Traer.Physics](http://murderandcreate.com/physics/)
+  * [MSAFluid](http://www.memo.tv/ofxmsafluid/)
+  * [toxiclibs](http://toxiclibs.org/)
+  * [UnzipIt](http://libraries.seltar.org/unzipit/)
+  * [gifAnimation](http://www.extrapixel.ch/processing/gifAnimation/)
+  * [TUIO Client](http://www.tuio.org/?processing)
 
 ### Processing Development Environment (PDE)
 
