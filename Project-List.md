@@ -51,6 +51,14 @@ For our fourth year, Processing is applying as a mentoring organization for GSOC
     * From an [old GSoC 2012 thread](http://forum.processing.org/topic/gsoc-2012-processing-video), we could consider the following (relatively) simpler tasks: better error handling (showing descriptive warnings when there are no cameras available, or the selected framerate is not supported), clean-up the GStreamer plugins that are bundled with the video library from those that only support esoteric codecs and functionality that are not needed in Processing, and thus making the library smaller.
     * As a entirely different direction of work, we could look into alternative libraries for video playback and capture, ideally lighter than GStreamer. Some options that appear to be actively developed right now: [Webcam capture](http://webcam-capture.sarxos.pl/), [jlibav](https://code.google.com/p/jlibav/), the FFmpeg components in [JavaCV](https://code.google.com/p/javacv/) and its capture modules (libdc1394, FLYCapture, etc.)
     
+### OpenGL 
+
+* The Shader API in Processing 2.0 is completed (as of release 2.1.1), so this could be a good time to start compiling shader examples and effects in a centralized location. Also, an advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is also needed.
+* Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful.
+* Working in collaboration with the p5.js team to implement the shader API in a webGL renderer for p5.
+* Andres has been implementing a new core library called [GLW](https://github.com/processing/processing/tree/master/java/libraries/glw) that renders the sketch into a native OpenGL window. This should allow using the OpenGL renderers (P2D, P3D) on the raspberry pi, but needs some work.
+* A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
+
 ### Bugs
 
 * Bug Exterminator: The software always has Issues (as documented on the Google Code site) to be dealt with.
