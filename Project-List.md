@@ -62,8 +62,8 @@ For our fourth year, Processing is applying as a mentoring organization for GSOC
 
 ### Bugs
 
-* Bug Exterminator: The software always has Issues (as documented on the Google Code site) to be dealt with.
-* Bug Evaluator: Our forum tends to fill up with reports of actual bugs, while the issues database fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
+* Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are web site and reference [https://github.com/processing/processing-web/issues?state=open](issues).  Contributions are always welcome!
+* Bug Evaluator: Our [http://forum.processing.org/two/](forum) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
 
 ## Smaller, Isolated Projects and Fixes
 
