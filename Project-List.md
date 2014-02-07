@@ -29,16 +29,12 @@ For our fourth year, Processing is applying as a mentoring organization for GSOC
   * [UnzipIt](http://libraries.seltar.org/unzipit/)
   * [gifAnimation](http://www.extrapixel.ch/processing/gifAnimation/)
   * [TUIO Client](http://www.tuio.org/?processing)
+  * Invent your own idea for a library!
 
 ### Processing Development Environment (PDE)
 
 * Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 * Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.
-
-### Processing for Android
-
-* Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
-* Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 
 ### Video
 
@@ -58,6 +54,11 @@ For our fourth year, Processing is applying as a mentoring organization for GSOC
 * Working in collaboration with the p5.js team to implement the shader API in a webGL renderer for p5.
 * Andres has been implementing a new core library called [GLW](https://github.com/processing/processing/tree/master/java/libraries/glw) that renders the sketch into a native OpenGL window. This should allow using the OpenGL renderers (P2D, P3D) on the raspberry pi, but needs some work.
 * A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
+
+### Processing for Android
+
+* Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
+* Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 
 ### Bugs
 
@@ -84,7 +85,6 @@ There are a number of smaller projects that could be handled by someone who does
 * Implement selectInput(), selectOutput(), selectFolder() on Android (<del>[issue 1151](https://github.com/processing/processing/issues/1151)</del>).
 * Implement a command line version of the <del>[Android](https://github.com/processing/processing/issues/1361)</del>. In 2.0 beta 4, we've added a command line support for Java mode, but it'd be great to have the others as well.
 
-
 ## Projects in Progress
 
 This section tracks projects that are undergoing development by members of the Processing community as well as students from Google Summer of Code 2012 and 2013.  While these projects have active interest and dedicated developers, please feel free to get in touch if you'd like to help out.
@@ -98,4 +98,4 @@ This section tracks projects that are undergoing development by members of the P
 * <del>While there are many contributed libraries for computer vision (including a few for OpenCV), we would like to investigate the feasibility of a better-supported OpenCV library to give Processing built-in features such as face detection, blob detection, etc. At the moment, getting OpenCV to work is a tricky proposition due to cross-platform differences, build instructions, and 32- vs 64-bit problems. It should be possible to make a single library that covers OpenCV and a simple Processing layer to it, but that can be contained in a single library (requiring no additional installation steps), the way we've done with gstreamer.  **This is now under development and we are currently investigating the pros and cons of using [JavaCV](https://code.google.com/p/javacv/) vs the [new OpenCV desktop bindings for Java](http://www.willowgarage.com/blog/2013/02/19/opencv-now-supports-desktop-java)**.</del> The new [OpenCV-Processing library](https://github.com/atduskgreg/opencv-processing) by [Greg Borenstein](https://github.com/atduskgreg) is already usable and available through the Library Manager.
 
 ### User interface
-* Someday, somewhere, Processing might include classes for user interface elements as a core library.  We're on the lookout for contributions in this direction and are thinking about ways that Java GUI elements could mix with JavaScript ones.
+* Someday, somewhere, Processing might include classes for user interface elements as a core library.  Martin Leopold created a new [Graphical User Interface Library](http://martinleopold.com/pui/) for GSOC 2013 and we're interested in continuing this work and further contributions.  
