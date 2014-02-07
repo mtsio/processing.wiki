@@ -71,19 +71,14 @@ There are a number of smaller projects that could be handled by someone who does
 
 ### Most Important
 
-* The Auto Format needs some love. A motivated person with a couple free hours could take care of a number of issues, including: <del>[placement of else statements](https://github.com/processing/processing/issues/364)</del>, [extra indents](https://github.com/processing/processing/issues/1041), [switch blocks](https://github.com/processing/processing/issues/1042), better maintenance of cursor position, and being able to select a portion of code to be formatted. Someday we'll replace the entire editor, and with it, the formatter, but for now these simple fixes would be huge.
-* Implement blendMode() for the default (2D) renderer on the desktop (<del>[issue 1423](https://github.com/processing/processing/issues/1423)</del>) and on Android (<del>[issue 1424](https://github.com/processing/processing/issues/1424)</del>). The modes that are available have been implemented already for the OpenGL renderer on both platforms. See the report for <del>[issue 1423](https://github.com/processing/processing/issues/1423)</del> for more information and pointers to sample code to get you started.
+* The Auto Format needs some love. A motivated person with a couple free hours could take care of a number of issues, including: [placement of else statements](https://github.com/processing/processing/issues/364), [extra indents](https://github.com/processing/processing/issues/1041), [switch blocks](https://github.com/processing/processing/issues/1042), better maintenance of cursor position, and being able to select a portion of code to be formatted. Someday we'll replace the entire editor, and with it, the formatter, but for now these simple fixes would be huge.
 * Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
-* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems related retina displays and providing fixes.
+* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems related retina displays and providing fixes. For example, see [issue 2116](https://github.com/processing/processing/issues/2116) and [issue 2117](https://github.com/processing/processing/issues/2117).
 
 ### Other Quickies
 
-* A quick change to [<del>clipboard handling](https://github.com/processing/processing/issues/1103)</del> so that HTML text can be pasted with “Copy as HTML” for HTML-aware applications (like the forum). This is a very easy one—just requires a little work and some testing.
 * Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
-* Look into [Windows file association problems](https://github.com/processing/processing/issues/286) and track down what hooks we need to implement in Java so that we can use [multiple icon sizes](https://github.com/processing/processing/issues/671) for Windows 7 and friends.
 * Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.
-* Implement selectInput(), selectOutput(), selectFolder() on Android (<del>[issue 1151](https://github.com/processing/processing/issues/1151)</del>).
-* Implement a command line version of the <del>[Android](https://github.com/processing/processing/issues/1361)</del>. In 2.0 beta 4, we've added a command line support for Java mode, but it'd be great to have the others as well.
 
 ## Projects in Progress
 
