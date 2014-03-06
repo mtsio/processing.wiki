@@ -1,6 +1,6 @@
 To develop a library for Processing, the [Eclipse Library Template](https://github.com/processing/processing-templates/wiki/Eclipse-Library-Template) project provides an Eclipse template.
 
-Please inform us about the existence of your library by posting your contribution in the discourse section under [Libraries, Tool Development](http://processing.org/discourse/yabb_beta/YaBB.cgi?board=os_libraries_tools). Be sure to let us know where we can find the library's web page online.
+Please inform us about the existence of your library by posting your contribution in the Processing Forum under [Create & Announce Libraries](http://forum.processing.org/two/categories/create-announce-libraries). Be sure to let us know where we can find the library's web page online.
 
 Each library contribution should include the following:
 * Documentation. We recommend using Javadoc-style comments in your library code since it is the most common way to document a Java API. You can use Sun's Javadoc tool to create documentation, or any number of other tools that can convert code with Javadoc-style comments into lovely documentation. The documentation should be stored in a folder named "reference", and include an index.html file that is the starting point.
