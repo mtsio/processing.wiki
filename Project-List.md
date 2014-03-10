@@ -6,7 +6,15 @@ In addition to this list, we are also tracking specific bugs and enhancements fo
 
 ## Welcome GSOC 2014!
 
-For our fourth year, Processing is a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2014) and [submitting to GSOC](http://www.google-melange.com/gsoc/org2/google/gsoc2014/processing).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, here is what we are thinking about.
+For our fourth year, Processing is a mentoring organization for GSOC.  If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2014) and [submitting to GSOC](http://www.google-melange.com/gsoc/org2/google/gsoc2014/processing). 
+Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, following are many ideas we're thinking about.
+
+### GSOC Key Links:
+* [Application submission](http://www.google-melange.com/gsoc/org2/google/gsoc2014/processing)
+* [Processing forum for proposal questions and discussion](http://forum.processing.org/two/categories/summer-of-code-2014)
+* [GSOC FAQ](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2014/help_page#)
+* [Application timeline](http://www.google-melange.com/gsoc/events/google/gsoc2014)
+* [GSOC Student Guide](http://en.flossmanuals.net/GSoCstudentguide/)
 
 ### p5.js
 
