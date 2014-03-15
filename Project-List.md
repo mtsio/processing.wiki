@@ -35,7 +35,7 @@ Anything is fair game and we're especially excited to hear about ideas for libra
   * [MSAFluid](http://www.memo.tv/ofxmsafluid/)
   * [toxiclibs](http://toxiclibs.org/)
   * [UnzipIt](http://libraries.seltar.org/unzipit/)
-  * [gifAnimation](http://www.extrapixel.ch/processing/gifAnimation/)
+  * ~~[gifAnimation](http://www.extrapixel.ch/processing/gifAnimation/)~~
   * [TUIO Client](http://www.tuio.org/?processing)
   * [SurfaceMapper](http://www.ixagon.se/surfacemapper/)
   * Invent your own idea for a library!
