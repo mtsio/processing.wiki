@@ -106,7 +106,7 @@ Tools should be distributed as zipped files, and the distribution should be laid
 MyTool/tool/MyTool.jar
 MyTool/src/
 ```
-The `tool` folder contains the tool's `.jar` file (and if necessary, any additional `.jar`, `.dll`, `.so`, or `.jnilib` files). The name of the outermost folder must conform to the name of the class implementing the `Tool` interface. The name of the JAR contained in `/tool/` does not matter. When Processing loads, the JAR will be searched for `MyToolClass.class`. Once again, package names are required.
+The `tool` folder contains the tool's `.jar` file (and if necessary, any additional `.jar`, `.dll`, `.so`, or `.jnilib` files). The name of the outermost folder must conform to the name of the class implementing the `Tool` interface. The name of the JAR contained in `/tool/` must have the same name as the outermost folder. When Processing loads, the JAR will be searched for `MyToolClass.class`. Once again, package names are required.
 
 See the [Eclipse Tool Template](https://github.com/processing/processing-templates/wiki/Eclipse-Tool-Template) for information on compiling a JAR for your tool.
 
