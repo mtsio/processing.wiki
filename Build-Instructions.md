@@ -52,7 +52,7 @@ Some additional notes for other platforms follow:
 You can change that value to something higher than 45 if that's what you're using (though keep in mind that there may be incompatibilities).
 * Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and will not work properly.
 * Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
-* Xcode is recommended, so that `ant` will be available without a separate installation. After installing Xcode, be sure to add the command line tools. This is in Preferences > Downloads > Command Line Tools.
+* Xcode is recommended, so that `ant` will be available without a separate installation. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
 * On Mavericks OSX, command line tools are no longer automatically available. Instead use home brew to brew install ant. If ant is not found, home brew may need to be updated using the command:
 ```
 brew update
@@ -94,7 +94,7 @@ And then click Next.
 
 ### Notes
 
-  * You'll need to set an ANDROID_LIB classpath variable (Preferences > Java > Build Path > Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
+  * You'll need to set an ANDROID_LIB classpath variable (Preferences → Java → Build Path → Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
 
   * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace.
 
