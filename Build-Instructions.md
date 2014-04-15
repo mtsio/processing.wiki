@@ -9,8 +9,8 @@ Let's try the easy route first:
  * On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
 
 * Install [Apache Ant](http://ant.apache.org/) per its instructions. 
- * On Mac OS X, you can install Xcode instead, since ant is included (see below)
- * Ant 1.8 or later is required
+ * On Mac OS X, you can install Xcode instead, since ant is included (see below).
+ * Ant 1.8 or later is required.
 
 * Clone the [processing git repository](http://github.com/processing/processing). 
  * On the command line, `git clone https://github.com/processing/processing.git` 
