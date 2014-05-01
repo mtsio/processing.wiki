@@ -30,7 +30,8 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * undo
 * auto-format
 
-## New PDE X bugs?
+## New PDE X issues / features
+* we need to get an alpha/beta out for download for more testing / eyes
 
 ## interaction / visual design of new PDE
 
