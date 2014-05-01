@@ -1,10 +1,10 @@
 This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE 3.0 for GSOC.  
 
-### Manindra 
+## Manindra 
 
-### Gal
+## Gal
 
-### Joel
+## Joel
 
 
 # To do items
