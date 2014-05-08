@@ -15,10 +15,19 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Tweak Mode
 * Contribution Manager
    * go through existing tool contributions with Elie (are there outdated tools?)
+   * general contribution manager fixes
+   * new way of managing books / example packages
+   * read-only examples issue?
+   * Include dates for last update?
+   * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
 
 ## Joel / Florian
-* Existing PDE Problems (test in PDE X?)
-    * Do these get fixed in 2.x or in PDE X at first?
+* Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
+    * list of open sketches in the menu (a la photoshop)
+    * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
+    * undo
+    * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
+    * add background color to preferences window [68](https://github.com/processing/processing/issues/68), 
 * Language stuff
 * Internationalization
 
@@ -40,12 +49,6 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * touchX, touchY, touch array?
 * high level events like swipe
    
-## Existing PDE problems
-* list of open sketches in the menu (a la photoshop)
-* code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
-* undo
-* auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
-* preferences? [68](https://github.com/processing/processing/issues/68), add background color to preferences window
 
 ## Preprocessor
 * [93](https://github.com/processing/processing/issues/93)
@@ -68,18 +71,13 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * implement it
 
 ## Contributions manager
-* general contribution manager fixes
-* new way of managing books / example packages
-* read-only examples issue?
-* Include dates for last update?
-* Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
 
 ## Size of PDE download
 * video library trimming?
 * Bring back multi-platform export via tool?
 
 ## Display on what screen
-* goes to opposite screen?
+* https://github.com/processing/processing/issues/2502
 
 ## Git Repo
 * Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
