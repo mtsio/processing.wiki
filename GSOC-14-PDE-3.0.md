@@ -25,7 +25,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
    * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
    * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
    * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
-* Work with Casey/James to implement new visual/interaction design elements
+* Work with Casey/James to implement new visual/interaction design elements for 3.0
 
 ## Joel / Florian
 * Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
