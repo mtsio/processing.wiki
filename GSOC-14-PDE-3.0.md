@@ -49,6 +49,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
+* Line numbers
 
 ## interaction / visual design of new PDE
 
