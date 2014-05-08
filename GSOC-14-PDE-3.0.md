@@ -9,6 +9,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Joel
 * Existing PDE Problems
+* Language stuff
 * Internationalization
 
 
