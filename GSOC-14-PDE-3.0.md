@@ -16,7 +16,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
 ## Gal / Dan
-* Tweak Mode
+* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
 * Contribution Manager
    * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426)
    * go through existing tool contributions with Elie (are there outdated tools?)
@@ -49,7 +49,6 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Functions reference for set() need to go to PImage or main set() reference by context
 
 ## Fantasy PDE X features (we likely won't get to these)
-* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42)
 * Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
