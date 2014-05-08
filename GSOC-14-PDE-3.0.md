@@ -51,7 +51,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
 
-## interaction / visual design of new PDE
+## Interaction / visual design of new PDE
 
 ## Contributions manager
 * general contribution manager fixes
