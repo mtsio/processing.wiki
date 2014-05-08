@@ -1,10 +1,15 @@
 This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE 3.0 for GSOC.  
 
 ## Manindra 
+* PDE X Robustness
 
 ## Gal
+* Tweak Mode
+* Contribution Manager
 
 ## Joel
+* Existing PDE Problems
+* Internationalization
 
 
 # To do items
