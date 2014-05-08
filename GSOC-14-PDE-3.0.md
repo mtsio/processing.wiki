@@ -8,7 +8,6 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Manindra 
 * PDE X Robustness
-* Existing PDE Problems
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
 ## Gal
@@ -16,6 +15,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Contribution Manager
 
 ## Joel
+* Existing PDE Problems (test in PDE X?)
 * Language stuff
 * Internationalization
 
