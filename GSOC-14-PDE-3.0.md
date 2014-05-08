@@ -35,11 +35,6 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * return this
 * new Vector classes?
 
-## PApplet
-* keep PApplet but no longer subclass applet?
-* Make new PSketch?
-* Break out things in PApplet 
-
 ## Touch
 * touchX, touchY, touch array?
 * high level events like swipe
@@ -83,5 +78,13 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Git Repo
 * Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
+
+# June Meeting Discussion
+
+## PApplet
+* keep PApplet but no longer subclass applet?
+* Make new PSketch?
+* Break out things in PApplet 
+
 
 
