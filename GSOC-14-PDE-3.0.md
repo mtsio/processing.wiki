@@ -22,7 +22,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
    * go through existing tool contributions with Elie (are there outdated tools?)
    * new way of managing books / example packages
    * read-only examples issue?
-   * Include dates for last update?
+   * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
    * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
    * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
 * Work with Casey/James to implement new visual/interaction design elements
