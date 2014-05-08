@@ -39,7 +39,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * general contribution manager fixes
 * new way of managing books / example packages
 * read-only examples issue?
-* Guidelines for modes: #1656 
+* [Guidelines for modes](https://github.com/processing/processing/issues/1656)
 
 ## Size of PDE download
 * video library trimming?
