@@ -26,12 +26,16 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * high level events like swipe
    
 ## Existing PDE problems
-* code syntax highlighting (all goes to gray)
+* code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo
-* auto-format
+* auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
+
+## Preprocessor
+* [93](https://github.com/processing/processing/issues/93)
 
 ## New PDE X issues / features
 * we need to get an alpha/beta out for download for more testing / eyes
+* Internationalization [632](https://github.com/processing/processing/issues/632)
 
 ## interaction / visual design of new PDE
 
@@ -39,13 +43,13 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * general contribution manager fixes
 * new way of managing books / example packages
 * read-only examples issue?
-* [Guidelines for modes](https://github.com/processing/processing/issues/1656)
+* Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
 
 ## Size of PDE download
 * video library trimming?
 * Bring back multi-platform export via tool?
 
 ## Git Repo
-* Clean up and make smaller repos (web, processing , android)
+* Clean up and make smaller repos (web, processing , android), [1898]((https://github.com/processing/processing/issues/1898)
 
 
