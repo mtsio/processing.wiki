@@ -35,7 +35,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
     * add background color to preferences window [68](https://github.com/processing/processing/issues/68), 
     * auto-save [2286](https://github.com/processing/processing/pull/2286)
-* Language stuff
+* Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
 
