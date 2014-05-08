@@ -8,6 +8,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Manindra / Dan
 * PDE X Robustness
+* PDE Menu items prior to Alpha Release
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
 ## Gal / Dan
