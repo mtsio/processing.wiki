@@ -76,6 +76,9 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * video library trimming?
 * Bring back multi-platform export via tool?
 
+## Display on what screen
+* goes to opposite screen?
+
 ## Git Repo
 * Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
 
