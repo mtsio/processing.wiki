@@ -29,6 +29,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo
 * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
+* preferences? [68](https://github.com/processing/processing/issues/68)
 
 ## Preprocessor
 * [93](https://github.com/processing/processing/issues/93)
