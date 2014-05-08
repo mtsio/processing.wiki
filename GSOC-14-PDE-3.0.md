@@ -37,6 +37,10 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 ## New PDE X issues / features
 * we need to get an alpha/beta out for download for more testing / eyes
 * Internationalization [632](https://github.com/processing/processing/issues/632)
+* Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
+* Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
+* Matching offsets between PDE Code and Java code
+* build instructions wiki for PDE X. no longer relevant when PDE X takes over?
 
 ## interaction / visual design of new PDE
 
