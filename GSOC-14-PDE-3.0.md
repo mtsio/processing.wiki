@@ -2,6 +2,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Manindra 
 * PDE X Robustness
+* Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
 ## Gal
 * Tweak Mode
