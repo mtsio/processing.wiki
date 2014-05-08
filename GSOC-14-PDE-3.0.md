@@ -65,6 +65,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Line numbers
 
 ## Interaction / visual design of new PDE
+* implement it
 
 ## Contributions manager
 * general contribution manager fixes
