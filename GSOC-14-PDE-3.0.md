@@ -20,6 +20,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
    * read-only examples issue?
    * Include dates for last update?
    * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
+* Work with Casey/James to implement new visual/interaction design elements
 
 ## Joel / Florian
 * Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
@@ -29,14 +30,10 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
     * add background color to preferences window [68](https://github.com/processing/processing/issues/68), 
 * Language stuff
-* Internationalization
+* Internationalization [632](https://github.com/processing/processing/issues/632)
 
 
-# To do items
-
-## Android
-
-## Video
+# Other To do for Later in GSOC?
 
 ## PShape
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
@@ -49,14 +46,11 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * touchX, touchY, touch array?
 * high level events like swipe
    
-
 ## Preprocessor
 * [93](https://github.com/processing/processing/issues/93)
 * Functions reference for set() need to go to PImage or main set() reference by context
 
 ## New PDE X issues / features
-* we need to get an alpha/beta out for download for more testing / eyes
-* Internationalization [632](https://github.com/processing/processing/issues/632)
 * Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
 * Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
 * Matching offsets between PDE Code and Java code
@@ -67,10 +61,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
 
-## Interaction / visual design of new PDE
-* implement it
 
-## Contributions manager
 
 ## Size of PDE download
 * video library trimming?
