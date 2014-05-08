@@ -14,7 +14,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 ## Video
 
 ## PShape
-* Java2D PShape should work like P2D
+* Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
 ## PApplet
 * keep PApplet but no longer subclass applet?
