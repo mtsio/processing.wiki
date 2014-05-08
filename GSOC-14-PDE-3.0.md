@@ -18,6 +18,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 ## Gal / Dan
 * Tweak Mode
 * Contribution Manager
+   * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426)
    * go through existing tool contributions with Elie (are there outdated tools?)
    * new way of managing books / example packages
    * read-only examples issue?
