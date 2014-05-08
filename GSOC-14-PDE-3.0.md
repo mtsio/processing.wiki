@@ -16,6 +16,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Joel
 * Existing PDE Problems (test in PDE X?)
+    * Do these get fixed in 2.x or in PDE X at first?
 * Language stuff
 * Internationalization
 
