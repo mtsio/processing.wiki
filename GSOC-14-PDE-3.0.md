@@ -31,7 +31,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
     * list of open sketches in the menu (a la photoshop)
     * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
-    * undo
+    * undo [707](https://github.com/processing/processing/issues/707)
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
     * add background color to preferences window [68](https://github.com/processing/processing/issues/68), 
     * auto-save [2286](https://github.com/processing/processing/pull/2286)
