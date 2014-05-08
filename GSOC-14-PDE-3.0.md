@@ -6,15 +6,15 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * June 1 - July 1: all work in 3.0
 * July 1: Release 3.0 beta, default download
 
-## Manindra 
+## Manindra / Dan
 * PDE X Robustness
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
-## Gal
+## Gal / Dan
 * Tweak Mode
 * Contribution Manager
 
-## Joel
+## Joel / Florian
 * Existing PDE Problems (test in PDE X?)
     * Do these get fixed in 2.x or in PDE X at first?
 * Language stuff
