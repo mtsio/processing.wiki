@@ -44,7 +44,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * high level events like swipe
    
 ## Existing PDE problems
-* list of open windows (a la photoshop)
+* list of open sketches in the menu (a la photoshop)
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo
 * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
