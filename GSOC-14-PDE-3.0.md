@@ -39,32 +39,32 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
 
-# Other To do for Later in GSOC?
+## Other To do for Later in GSOC?
 
-## Git Repo
+### Git Repo
 * Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
    
-## Preprocessor
+### Preprocessor
 * using a processing keyword as a variable name gives unhelpful error message [93](https://github.com/processing/processing/issues/93)
 * Functions reference for set() need to go to PImage or main set() reference by context
 
-## Fantasy PDE X features (we likely won't get to these)
+### Fantasy PDE X features (we likely won't get to these)
 * Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
 
-# June Meeting Discussion
+## June Meeting Discussion
 
-## PApplet
+### PApplet
 * keep PApplet but no longer subclass applet?
 * Make new PSketch?
 * Break out things in PApplet 
 
-## PShape
+### PShape
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
-## PVector?
+### PVector?
 * return this
 * new Vector classes?
 
