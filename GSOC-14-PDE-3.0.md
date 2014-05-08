@@ -37,6 +37,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Preprocessor
 * [93](https://github.com/processing/processing/issues/93)
+* Functions reference for set() need to go to PImage or main set() reference by context
 
 ## New PDE X issues / features
 * we need to get an alpha/beta out for download for more testing / eyes
