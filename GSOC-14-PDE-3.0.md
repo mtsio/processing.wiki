@@ -14,6 +14,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 ## Gal / Dan
 * Tweak Mode
 * Contribution Manager
+   * go through existing tool contributions with Elie (are there outdated tools?)
 
 ## Joel / Florian
 * Existing PDE Problems (test in PDE X?)
