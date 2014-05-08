@@ -8,6 +8,10 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 ## Manindra / Dan
 * PDE X Robustness
+   * Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
+   * Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
+   * Matching offsets between PDE Code and Java code
+   * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
 * PDE Menu items prior to Alpha Release
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
@@ -35,6 +39,30 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 
 # Other To do for Later in GSOC?
 
+## Git Repo
+* Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
+   
+## Preprocessor
+* [93](https://github.com/processing/processing/issues/93)
+* Functions reference for set() need to go to PImage or main set() reference by context
+
+## Fantasy PDE X features (we likely won't get to these)
+* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42)
+* Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
+* Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
+* REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
+* Line numbers
+
+## Display on what screen
+* https://github.com/processing/processing/issues/2502
+
+# June Meeting Discussion
+
+## PApplet
+* keep PApplet but no longer subclass applet?
+* Make new PSketch?
+* Break out things in PApplet 
+
 ## PShape
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
@@ -45,40 +73,8 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 ## Touch
 * touchX, touchY, touch array?
 * high level events like swipe
-   
-## Preprocessor
-* [93](https://github.com/processing/processing/issues/93)
-* Functions reference for set() need to go to PImage or main set() reference by context
-
-## New PDE X issues / features
-* Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
-* Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
-* Matching offsets between PDE Code and Java code
-* build instructions wiki for PDE X. no longer relevant when PDE X takes over?
-* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42)
-* Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
-* Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
-* REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
-* Line numbers
-
-
 
 ## Size of PDE download
 * video library trimming?
 * Bring back multi-platform export via tool?
-
-## Display on what screen
-* https://github.com/processing/processing/issues/2502
-
-## Git Repo
-* Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
-
-# June Meeting Discussion
-
-## PApplet
-* keep PApplet but no longer subclass applet?
-* Make new PSketch?
-* Break out things in PApplet 
-
-
 
