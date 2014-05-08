@@ -19,7 +19,6 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
 * Tweak Mode
 * Contribution Manager
    * go through existing tool contributions with Elie (are there outdated tools?)
-   * general contribution manager fixes
    * new way of managing books / example packages
    * read-only examples issue?
    * Include dates for last update?
@@ -33,6 +32,7 @@ This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE
     * undo
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
     * add background color to preferences window [68](https://github.com/processing/processing/issues/68), 
+    * auto-save [2286](https://github.com/processing/processing/pull/2286)
 * Language stuff
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
