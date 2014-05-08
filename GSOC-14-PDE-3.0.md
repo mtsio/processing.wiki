@@ -1,5 +1,11 @@
 This page will eventually be a to-do list for Gal, Joel, Manindra working on PDE 3.0 for GSOC.  
 
+## Rough Schedule
+* May 19 - June 1: PDE work in 2.x, 3.0 work in PDE X
+* June 1: Release 3.0 alpha
+* June 1 - July 1: all work in 3.0
+* July 1: Release 3.0 beta, default download
+
 ## Manindra 
 * PDE X Robustness
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
