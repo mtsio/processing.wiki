@@ -56,6 +56,9 @@
 
 ## June Meeting Discussion
 
+### PDE 3.0 Final Feature List
+* line numbers?
+
 ### PApplet
 * keep PApplet but no longer subclass applet?
 * Make new PSketch?
