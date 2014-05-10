@@ -7,7 +7,7 @@ Let's try the easy route first:
 * Install Java 7
  * On Windows and Linux, install the latest [JRE 7](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
  * On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
- * Java 8 is [not supported](http://wiki.processing.org/w/Supported_Platforms#Java_Versions)
+ * Java 8 is [not supported](http://wiki.processing.org/w/Supported_Platforms#Java_Versions).
 
 * Install [Apache Ant](http://ant.apache.org/) per its instructions. 
  * On Mac OS X, you can install Xcode instead, since ant is included (see below).
