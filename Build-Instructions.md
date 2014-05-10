@@ -31,6 +31,7 @@ To get the latest updates, just run `git pull` from the command line (or GUI cli
 
 Oh well, here are more details for what may have gone wrong. 
 
+* If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems.
 * Make sure that `java` is available. From any terminal/console/command prompt, and type `java` and see what happens. If it says something like `command not found`, then it may be the case that
  * Java may not be installed (did you _really_ skip the first line of the instructions above?)
  * The wrong version of Java is installed (32-bit instead of 64-bit, or vice-versa)
