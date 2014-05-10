@@ -46,7 +46,7 @@ Some additional notes for other platforms follow:
 
 ### Mac OS X Notes
 
-* The Mac build requires a specific version of the Java update. As I write this, it's 7u55. This will be updated over time, but if you're using a later version of Java and it's not been updated in the Processing source, you may need to manually change the setting inside build.xml. It reads like this:
+* The Mac build requires a specific version of Java. As I write this, it's 7u55. This will be updated over time, but if you're using a later version of Java and it's not been updated in the Processing source, you may need to manually change the setting inside build.xml. It reads like this:
 ```
 <property name="jdk.update.macosx" value="55" />
 ```
