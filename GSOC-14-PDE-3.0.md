@@ -27,6 +27,13 @@
    * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
 * Work with Casey/James to implement new visual/interaction design elements for 3.0
 
+## More PDE
+* `return` keyword not treated as such when followed by a bracket 
+[2099](https://github.com/processing/processing/issues/2099)
+* IllegalArgumentException when clicking between editor windows
+[2530](https://github.com/processing/processing/issues/2530)
+* "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
+
 ## Joel / Florian
 * Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
     * list of open sketches in the menu (a la photoshop)
