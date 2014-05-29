@@ -40,7 +40,7 @@
     * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
     * undo [707](https://github.com/processing/processing/issues/707)
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
-    * add background color to preferences window [68](https://github.com/processing/processing/issues/68), 
+    * add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69), 
     * auto-save [2286](https://github.com/processing/processing/pull/2286)
 * Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
@@ -82,4 +82,3 @@
 ## Size of PDE download
 * video library trimming?
 * Bring back multi-platform export via tool?
-
