@@ -1,6 +1,7 @@
 ## Rough Schedule
 * May 19 - June 1: PDE work in 2.x, 3.0 work in PDE X
-* June 1: Release 3.0 alpha, all work happens in 3.0 from now on
+* June 5: shallow fork Github repo into processing3?
+* June ~~1~~ 6: Release 3.0 alpha, all work happens in 3.0 from now on
 * June 23: GSOC Midterm
 * June 27: Release 3.0 beta, default download
 * Aug 11: GSOC Final
@@ -18,7 +19,7 @@
 ## Gal / Dan
 * Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
 * Contribution Manager
-   * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426)
+   * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
    * go through existing tool contributions with Elie (are there outdated tools?)
    * new way of managing books / example packages
    * read-only examples issue?
@@ -71,7 +72,7 @@
 * Ben: three alternatives for the PApplet transition:
  * 1) Just remove 'extends Applet' from PApplet. Pros: fewest changes to libraries and other code. Cons: Anachronistic 'applet' misnomer of a name. Doesn't provide a clear way for people to use old PApplet features inherited from Component (ability to embed a PApplet into a Java app, any Java AWT things done by libraries). Not sure how we handle embedding into other Java apps.
  * 2) Introduce PSketch, a new base class for most sketches. Keep PApplet as a shell that still extends Applet. Pros: Avoids misnomer. Makes the separation clear. Provides one location for people to maintain the embeddable version (i.e. I'm not really interested in supporting this Component thing, but others could take that over). Cons: More disruptive for libraries. The 'parent' object name has changed.
- * 3) 
+ * 3) Err... forgot the third one.
 
 ### PShape
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
