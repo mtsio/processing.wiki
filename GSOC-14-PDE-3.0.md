@@ -73,7 +73,9 @@
 
 ### PVector?
 * return this
+ * need to know if this breaks method signatures, and therefore, backwards compatibility
 * new Vector classes?
+ * Ben: recommended way forward if we want to make material changes to PVector. PVector was designed for speed/efficiency constraints that aren't as relevant nowadays, and I'd rather do a more significant design change and deprecate the old PVector.
 
 ## Touch
 * touchX, touchY, touch array?
