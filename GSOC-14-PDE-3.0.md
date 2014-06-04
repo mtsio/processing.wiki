@@ -11,7 +11,7 @@
 * PDE X Robustness
    * Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
    * Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
-   * Matching offsets between PDE Code and Java code
+   * ~~Matching offsets between PDE Code and Java code~~ Initial implementation complete. Now on the look out for related bugs.
    * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
 * PDE Menu items prior to Alpha Release
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
