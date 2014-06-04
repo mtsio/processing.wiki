@@ -1,7 +1,7 @@
 ## Rough Schedule
 * May 19 - June 1: PDE work in 2.x, 3.0 work in PDE X
 * June 5: shallow fork Github repo into processing3?
-* June ~~1~~ 6: Release 3.0 alpha, all work happens in 3.0 from now on
+* June ~~1~~ 6: split to 3.0, all work happens in 3.0 from now on
 * June 23: GSOC Midterm
 * June 27: Release 3.0 beta, default download
 * Aug 11: GSOC Final
