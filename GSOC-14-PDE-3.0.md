@@ -20,6 +20,7 @@
 * Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
 * Contribution Manager
    * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
+   * Show installed/available versions of modes in modes list [2561](https://github.com/processing/processing/issues/2561)
    * go through existing tool contributions with Elie (are there outdated tools?)
    * new way of managing books / example packages
    * read-only examples issue?
