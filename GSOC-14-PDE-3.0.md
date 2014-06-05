@@ -18,17 +18,6 @@
 * PDE Menu items prior to Alpha Release
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
-## Gal / Dan
-* Implement PShape in Java2D
-* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
-
-## More PDE
-* `return` keyword not treated as such when followed by a bracket 
-[2099](https://github.com/processing/processing/issues/2099)
-* IllegalArgumentException when clicking between editor windows
-[2530](https://github.com/processing/processing/issues/2530)
-* "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
-
 ## Joel / Florian
 * Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
     * list of open sketches in the menu (a la photoshop)
@@ -53,6 +42,17 @@
 * Recent (as a list of most recent after a line)
 * Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
+
+## Gal / Dan
+* Implement PShape in Java2D
+* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
+
+## More PDE
+* `return` keyword not treated as such when followed by a bracket 
+[2099](https://github.com/processing/processing/issues/2099)
+* IllegalArgumentException when clicking between editor windows
+[2530](https://github.com/processing/processing/issues/2530)
+* "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
 
 
 ## Other To do for Later in GSOC?
