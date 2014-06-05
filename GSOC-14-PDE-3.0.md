@@ -46,6 +46,12 @@
    * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
    * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
    * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
+* Pattern Sketchbook after Examples window
+   * The new Open menu is:
+       * Open
+       * Examples
+       * Sketchbook
+* Recent (as a list of most recent after a line)
 * Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
