@@ -72,27 +72,3 @@
 ## June Meeting Discussion
 
 * This has moved to a google doc
-
-### ~~PApplet
-* keep PApplet but no longer subclass applet?
-* Make new PSketch?
-* Break out things in PApplet
- * this would move static utility functions to PUtil (sort() and others). It would be transparent to users of the PDE, but Eclipse users might notice.
-* Ben: three alternatives for the PApplet transition:
- * 1) Just remove 'extends Applet' from PApplet. Pros: fewest changes to libraries and other code. Cons: Anachronistic 'applet' misnomer of a name. Doesn't provide a clear way for people to use old PApplet features inherited from Component (ability to embed a PApplet into a Java app, any Java AWT things done by libraries). Not sure how we handle embedding into other Java apps.
- * 2) Introduce PSketch, a new base class for most sketches. Keep PApplet as a shell that still extends Applet. Pros: Avoids misnomer. Makes the separation clear. Provides one location for people to maintain the embeddable version (i.e. I'm not really interested in supporting this Component thing, but others could take that over). Cons: More disruptive for libraries. The 'parent' object name has changed.
- * 3) Err... forgot the third one.
-
-### PVector?
-* return this
- * need to know if this breaks method signatures, and therefore, backwards compatibility (Dan to check?)
-* new Vector classes?
- * Ben: recommended way forward if we want to make material changes to PVector. PVector was designed for speed/efficiency constraints that aren't as relevant nowadays, and I'd rather do a more significant design change and deprecate the old PVector.
-
-## Touch
-* touchX, touchY, touch array?
-* high level events like swipe
-
-## Size of PDE download
-* video library trimming?
-* Bring back multi-platform export via tool?~~
