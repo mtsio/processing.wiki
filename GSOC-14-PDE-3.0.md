@@ -1,6 +1,6 @@
 ## Rough Schedule
 * May 19 - June 1: PDE work in 2.x, 3.0 work in PDE X
-* June 5: shallow fork Github repo into processing3?
+* ~~June 5: shallow fork Github repo into processing3?~~
 * June 5: split to 3.0, all work happens in 3.0 from now on
 * June 6: first alpha release
  * PDE X as the default (called "Java")
