@@ -56,9 +56,6 @@
 
 ## Other To do for Later in GSOC?
 
-### Git Repo
-* Clean up and make smaller repos (web, processing , android), [1898](https://github.com/processing/processing/issues/1898)
-   
 ### Preprocessor
 * using a processing keyword as a variable name gives unhelpful error message [93](https://github.com/processing/processing/issues/93)
 * Functions reference for set() need to go to PImage or main set() reference by context
