@@ -19,17 +19,8 @@
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
 ## Gal / Dan
+* Implement PShape in Java2D
 * Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
-* Contribution Manager
-   * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
-   * Show installed/available versions of modes in modes list [2561](https://github.com/processing/processing/issues/2561)
-   * go through existing tool contributions with Elie (are there outdated tools?)
-   * new way of managing books / example packages
-   * read-only examples issue?
-   * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
-   * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
-   * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
-* Work with Casey/James to implement new visual/interaction design elements for 3.0
 
 ## More PDE
 * `return` keyword not treated as such when followed by a bracket 
@@ -46,6 +37,15 @@
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
     * add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69), 
     * auto-save [2286](https://github.com/processing/processing/pull/2286)
+* Contribution Manager
+   * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
+   * Show installed/available versions of modes in modes list [2561](https://github.com/processing/processing/issues/2561)
+   * go through existing tool contributions with Elie (are there outdated tools?)
+   * new way of managing books / example packages
+   * read-only examples issue?
+   * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
+   * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
+   * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
 * Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
