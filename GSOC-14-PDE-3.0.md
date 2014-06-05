@@ -44,7 +44,7 @@
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
 ## Gal / Dan
-* Implement PShape in Java2D
+* Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 * Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
 
 ## More PDE
@@ -53,7 +53,6 @@
 * IllegalArgumentException when clicking between editor windows
 [2530](https://github.com/processing/processing/issues/2530)
 * "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
-
 
 ## Other To do for Later in GSOC?
 
@@ -72,7 +71,9 @@
 
 ## June Meeting Discussion
 
-### PApplet
+* This has moved to a google doc
+
+### ~~PApplet
 * keep PApplet but no longer subclass applet?
 * Make new PSketch?
 * Break out things in PApplet
@@ -81,9 +82,6 @@
  * 1) Just remove 'extends Applet' from PApplet. Pros: fewest changes to libraries and other code. Cons: Anachronistic 'applet' misnomer of a name. Doesn't provide a clear way for people to use old PApplet features inherited from Component (ability to embed a PApplet into a Java app, any Java AWT things done by libraries). Not sure how we handle embedding into other Java apps.
  * 2) Introduce PSketch, a new base class for most sketches. Keep PApplet as a shell that still extends Applet. Pros: Avoids misnomer. Makes the separation clear. Provides one location for people to maintain the embeddable version (i.e. I'm not really interested in supporting this Component thing, but others could take that over). Cons: More disruptive for libraries. The 'parent' object name has changed.
  * 3) Err... forgot the third one.
-
-### PShape
-* Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
 ### PVector?
 * return this
@@ -97,4 +95,4 @@
 
 ## Size of PDE download
 * video library trimming?
-* Bring back multi-platform export via tool?
+* Bring back multi-platform export via tool?~~
