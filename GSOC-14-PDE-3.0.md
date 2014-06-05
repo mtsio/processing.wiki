@@ -41,8 +41,7 @@
    * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
    * Show installed/available versions of modes in modes list [2561](https://github.com/processing/processing/issues/2561)
    * go through existing tool contributions with Elie (are there outdated tools?)
-   * new way of managing books / example packages
-   * read-only examples issue?
+   * manage example packages through contribution manager
    * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
    * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
    * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
