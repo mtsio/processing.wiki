@@ -28,7 +28,8 @@
 
 ## Joel / Florian
 * Existing PDE Problems (Do these get fixed in 2.x or in PDE X at first?)
-    * list of open sketches in the menu (a la photoshop)
+    * ~~list of open sketches in the menu (a la photoshop)~~
+        * Submitted Pull Request [2551](https://github.com/processing/processing/pull/2551)
     * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
     * undo [707](https://github.com/processing/processing/issues/707)
     * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
