@@ -20,9 +20,11 @@
    * ~~Code completion doesn't always work for local variables [exp#68](https://github.com/processing/processing-experimental/issues/68)~~
    * Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
    * Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
+       * Florian to help get in touch with Martin
    * ~~Matching offsets between PDE Code and Java code~~
-      * Initial implementation complete. Now on the look out for related bugs.
+       * Initial implementation complete. Now on the look out for related bugs.
    * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
+   * 256 MB Heap Size -- Fry to do
 * PDE Menu items prior to Alpha Release
 * Transition PDE X to 3.0 Alpha Release (June 1 target date)
 
@@ -31,17 +33,29 @@
     * ~~list of open sketches in the menu (a la photoshop)~~
         * Submitted Pull Request [2551](https://github.com/processing/processing/pull/2551)
 * Contribution Manager
-   * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
-   * Show installed/available versions of modes in modes list [2561](https://github.com/processing/processing/issues/2561)
-   * go through existing tool contributions with Elie (are there outdated tools?)
-   * manage example packages through contribution manager
-   * Include dates for last update? [2498](https://github.com/processing/processing/issues/2498)
-   * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
-   * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
+    * contributions should be able to live in multiple categories
+    * “starred” / “recommended” libraries
+    * post last release date w/ each library in the manager and website [2498](https://github.com/processing/processing/issues/2498)
+    * different lists for different versions of processing
+    * examples manager needed for books, courses, workshops
+    * modes can't be updated?
+    * fail more gracefully if no internet connection [2426](https://github.com/processing/processing/issues/2426) or a proxy server is in use
+    * Show installed/available versions of modes in modes list [2561](https://github.com/processing/processing/issues/2561)
+    * go through existing tool contributions with Elie (are there outdated tools?)
+    * Guidelines for modes [1656](https://github.com/processing/processing/issues/1656)
+    * help / reference for contrib libraries [943](https://github.com/processing/processing/issues/943)
 
 ## Gal / Dan
+* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).
+    * tweak mode has to be an option (not by default)
+    * tweak mode will disable editor
+    * tweak mode will merge into the repo after PDE X does
+    * Interface process idea:
+        * Turn on/off tweaking (in Toolbar or Menu)
+        * All values that can be tweaked are highlighted
+        * Individual numbers can be selected and tweaked
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
-* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).  Let's explore how much work this is, if it proves to be overly complicated or a distraction from core PDE 3.0 development, we would maybe table it for later.  But would be great to happen if we can.
+
 
 ## Sketchbook
 * Pattern Sketchbook after Examples window
@@ -52,6 +66,7 @@
 * Recent (as a list of most recent after a line)
 
 ## More PDE
+* souped up version of the code folder called “libraries”
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo [707](https://github.com/processing/processing/issues/707)
 * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
