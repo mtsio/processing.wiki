@@ -63,6 +63,10 @@
 * Manifest editor is low priority
 
 ## Levente / Roland / Andres
+* Solving low-level issues now
+https://github.com/ochafik/nativelibs4java/issues/511
+https://github.com/ochafik/nativelibs4java/issues/503
+Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about getting the low-level bindings working by the end of next week, following our original schedule. GObject will probably need some manual changes to add all the required API
 * Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
 * Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
 * update the video library to use the new bindings.
