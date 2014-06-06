@@ -56,6 +56,16 @@
         * Individual numbers can be selected and tweaked
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
+## Android (Imil/Andres)
+* Command-line jarsign, no programmatic
+* add device and sdk selector under Android menu in the PDE: code is in AndroidEditor.java, buildModeMenu() method
+* Automatic SDK download: only the SDK default required by Processing (10 or anything newer we update to).
+* Manifest editor is low priority
+
+## GStreamer/Video (Levente/Roland/Andres)
+* Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
+* Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
+* update the video library to use the new bindings.
 ## Text Editor
 * Try [RTextArea](https://github.com/bobbylight/RSyntaxTextArea) maybe it's actually be worth it, will it fix code syntax highlighting, undo, etc problems?
 
@@ -95,15 +105,3 @@
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
-
-### Android (Imil/Andres)
-* Command-line jarsign, no programmatic
-* add device and sdk selector under Android menu in the PDE: code is in AndroidEditor.java, buildModeMenu() method
-* Automatic SDK download: only the SDK default required by Processing (10 or anything newer we update to).
-* Manifest editor is low priority
-
-### GStreamer/Video (Levente/Roland/Andres)
-* Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
-* Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
-* update the video library to use the new bindings.
-
