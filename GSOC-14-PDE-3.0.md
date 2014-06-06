@@ -66,6 +66,7 @@
 * Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
 * Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
 * update the video library to use the new bindings.
+
 ## Text Editor
 * Try [RTextArea](https://github.com/bobbylight/RSyntaxTextArea) maybe it's actually be worth it, will it fix code syntax highlighting, undo, etc problems?
 
