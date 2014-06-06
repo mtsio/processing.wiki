@@ -1,3 +1,5 @@
+# PDE GSOC
+
 ## Rough Schedule
 * May 19 - June 1: PDE work in 2.x, 3.0 work in PDE X
 * ~~June 5: shallow fork Github repo into processing3?~~
@@ -56,21 +58,6 @@
         * Individual numbers can be selected and tweaked
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
-## Imil / Andres
-* Command-line jarsign, no programmatic
-* add device and sdk selector under Android menu in the PDE: code is in AndroidEditor.java, buildModeMenu() method
-* Automatic SDK download: only the SDK default required by Processing (10 or anything newer we update to).
-* Manifest editor is low priority
-
-## Levente / Roland / Andres
-* Solving low-level issues now
-https://github.com/ochafik/nativelibs4java/issues/511
-https://github.com/ochafik/nativelibs4java/issues/503
-Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about getting the low-level bindings working by the end of next week, following our original schedule. GObject will probably need some manual changes to add all the required API
-* Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
-* Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
-* update the video library to use the new bindings.
-
 ## Text Editor
 * Try [RTextArea](https://github.com/bobbylight/RSyntaxTextArea) maybe it's actually be worth it, will it fix code syntax highlighting, undo, etc problems?
 
@@ -79,7 +66,6 @@ Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about get
 * using a processing keyword as a variable name gives unhelpful error message [93](https://github.com/processing/processing/issues/93)
 * Functions reference for set() need to go to PImage or main set() reference by context
   
-
 ## Sketchbook
 * Pattern Sketchbook after Examples window
    * The new Open menu is:
@@ -105,8 +91,27 @@ Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about get
 * Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
-### Fantasy PDE X features (we likely won't get to these)
+## Fantasy PDE X features (we likely won't get to these)
 * Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
+
+# Other GSOC
+
+## Imil / Andres
+* Command-line jarsign, no programmatic
+* add device and sdk selector under Android menu in the PDE: code is in AndroidEditor.java, buildModeMenu() method
+* Automatic SDK download: only the SDK default required by Processing (10 or anything newer we update to).
+* Manifest editor is low priority
+
+## Levente / Roland / Andres
+* Solving low-level issues now
+https://github.com/ochafik/nativelibs4java/issues/511
+https://github.com/ochafik/nativelibs4java/issues/503
+Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about getting the low-level bindings working by the end of next week, following our original schedule. GObject will probably need some manual changes to add all the required API
+* Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
+* Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
+* update the video library to use the new bindings.
+
+
