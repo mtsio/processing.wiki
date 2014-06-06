@@ -56,6 +56,14 @@
         * Individual numbers can be selected and tweaked
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
 
+## Text Editor
+* Try [RTextArea](https://github.com/bobbylight/RSyntaxTextArea) maybe it's actually be worth it, will it fix code syntax highlighting, undo, etc problems?
+
+## Preprocessor
+* Antlr 4?
+* using a processing keyword as a variable name gives unhelpful error message [93](https://github.com/processing/processing/issues/93)
+* Functions reference for set() need to go to PImage or main set() reference by context
+  
 
 ## Sketchbook
 * Pattern Sketchbook after Examples window
@@ -82,17 +90,8 @@
 * Language stuff [2173](https://github.com/processing/processing/issues/2173)
 * Internationalization [632](https://github.com/processing/processing/issues/632)
 
-## Other To do for Later in GSOC?
-
-### Preprocessor
-* using a processing keyword as a variable name gives unhelpful error message [93](https://github.com/processing/processing/issues/93)
-* Functions reference for set() need to go to PImage or main set() reference by context
-
 ### Fantasy PDE X features (we likely won't get to these)
 * Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
-
-## June Meeting Discussion
-* This has moved to a google doc
