@@ -66,6 +66,7 @@
 * Antlr 4?
 * using a processing keyword as a variable name gives unhelpful error message [93](https://github.com/processing/processing/issues/93)
 * Functions reference for set() need to go to PImage or main set() reference by context
+* Started a little collection of issues [here](https://github.com/processing/processing/issues?labels=preprocessor)
   
 ## Sketchbook
 * Pattern Sketchbook after Examples window
@@ -113,4 +114,3 @@ Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about get
 * Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
 * Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
 * update the video library to use the new bindings.
-
