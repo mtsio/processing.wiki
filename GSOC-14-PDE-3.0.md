@@ -32,8 +32,9 @@
 
 ## Joel / Florian
 * Small items
-    * ~~list of open sketches in the menu (a la photoshop)~~
-        * Submitted Pull Request [2551](https://github.com/processing/processing/pull/2551)
+    * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [2551](https://github.com/processing/processing/pull/2551)
+    * ~~add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69)~~
+      * Submitted Pull Request [2568](https://github.com/processing/processing/pull/2568)
 * Contribution Manager
     * contributions should be able to live in multiple categories
     * “starred” / “recommended” libraries
@@ -79,7 +80,6 @@
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo [707](https://github.com/processing/processing/issues/707)
 * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
-* add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69), 
 * auto-save [2286](https://github.com/processing/processing/pull/2286)
 * `return` keyword not treated as such when followed by a bracket 
 [2099](https://github.com/processing/processing/issues/2099)
@@ -113,5 +113,4 @@ Olivier Chafik (JNAerator) is very happy to help, so we are optimistic about get
 * Use of JGIR/BridJ to regenerate gstreamer-java seems tricky, but Olivier is willing to help with this as well.
 * Ultimately, the high-level gstreamer-java API won’t change much, so it should be fairly straightforward to 
 * update the video library to use the new bindings.
-
 
