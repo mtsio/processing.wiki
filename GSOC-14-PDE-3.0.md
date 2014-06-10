@@ -25,6 +25,7 @@
        * Florian to help get in touch with Martin
    * ~~Matching offsets between PDE Code and Java code~~
        * Initial implementation complete. Now on the look out for related bugs.
+       * Updated scroll to definition, show usage and refactoring implementations to use the new offset matching. Initial tests look good.
    * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
    * 256 MB Heap Size -- Fry to do
 * PDE Menu items prior to Alpha Release
