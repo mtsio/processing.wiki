@@ -35,7 +35,7 @@
     * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [2551](https://github.com/processing/processing/pull/2551)
     * ~~add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69)~~
       * Submitted Pull Request [2568](https://github.com/processing/processing/pull/2568)
-* Contribution Manager
+* Contribution Manager: add anything related to [this milestone](https://github.com/processing/processing/issues?milestone=1&state=open) please
     * contributions should be able to live in multiple categories [1970](https://github.com/processing/processing/issues/1970)
     * “starred” / “recommended” libraries
     * post last release date w/ each library in the manager and website [2498](https://github.com/processing/processing/issues/2498)
