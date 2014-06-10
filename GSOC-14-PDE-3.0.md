@@ -36,7 +36,7 @@
     * ~~add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69)~~
       * Submitted Pull Request [2568](https://github.com/processing/processing/pull/2568)
 * Contribution Manager
-    * contributions should be able to live in multiple categories
+    * contributions should be able to live in multiple categories [1970]
     * “starred” / “recommended” libraries
     * post last release date w/ each library in the manager and website [2498](https://github.com/processing/processing/issues/2498)
     * different lists for different versions of processing
