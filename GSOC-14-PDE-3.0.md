@@ -26,10 +26,13 @@
    * ~~Matching offsets between PDE Code and Java code~~
        * Initial implementation complete. Now on the look out for related bugs.
        * Updated scroll to definition, show usage and refactoring implementations to use the new offset matching. Initial tests look good.
+       * Precise error highlighting is here!
    * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
    * 256 MB Heap Size -- Fry to do
 * PDE Menu items prior to Alpha Release
-* Transition PDE X to 3.0 Alpha Release (June 1 target date)
+* Transition PDE X to 3.0 Alpha Release (June 15 target date)
+   * ~~processing-experimental code base merged into processing~~
+   * Make PDE X the default mode for next alpha release
 
 ## Joel / Florian
 * Small items
