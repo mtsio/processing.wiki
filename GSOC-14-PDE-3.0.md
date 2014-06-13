@@ -39,6 +39,7 @@
     * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [2551](https://github.com/processing/processing/pull/2551)
     * ~~add present mode (fullscreen) background color to preferences window [69](https://github.com/processing/processing/issues/69)~~
       * Submitted Pull Request [2568](https://github.com/processing/processing/pull/2568)
+    * ~~auto-save [2286](https://github.com/processing/processing/pull/2286)~~ Merged: [70](https://github.com/processing/processing-experimental/pull/70)
 * Contribution Manager: add anything related to [this milestone](https://github.com/processing/processing/issues?milestone=1&state=open) please
     * contributions should be able to live in multiple categories [1970](https://github.com/processing/processing/issues/1970)
     * “starred” / “recommended” libraries
@@ -85,7 +86,6 @@
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo [707](https://github.com/processing/processing/issues/707)
 * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
-* auto-save [2286](https://github.com/processing/processing/pull/2286)
 * `return` keyword not treated as such when followed by a bracket 
 [2099](https://github.com/processing/processing/issues/2099)
 * IllegalArgumentException when clicking between editor windows
