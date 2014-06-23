@@ -32,7 +32,7 @@
 * PDE Menu items prior to Alpha Release
 * Transition PDE X to 3.0 Alpha Release (June 15 target date)
    * ~~processing-experimental code base merged into processing~~
-   * Make PDE X the default mode for next alpha release
+   * ~~Make PDE X the default mode for next alpha release~~
 
 ## Joel / Florian
 * Small items
