@@ -30,8 +30,7 @@
    * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
    * 256 MB Heap Size -- Fry to do
 * PDE Menu items prior to Alpha Release
-   * Separate Debug Menu for Debugger related items. It shall remain hidden on first start up.
-       * **Q:** How does the user enable/toggle the Debug Menu?
+   * Separate Debug Menu for Debugger related items. Shall remain hidden on first start up. [exp #71](https://github.com/processing/processing-experimental/issues/71)
    * **Q:** Where do we insert the current PDE X menu items?
 * Transition PDE X to 3.0 Alpha Release (June 15 target date)
    * ~~processing-experimental code base merged into processing~~
