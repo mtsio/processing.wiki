@@ -31,7 +31,7 @@
    * 256 MB Heap Size -- Fry to do
 * PDE Menu items prior to Alpha Release
    * Separate Debug Menu for Debugger related items. Shall remain hidden on first start up. [exp #71](https://github.com/processing/processing-experimental/issues/71)
-   * **Q:** Where do we insert the current PDE X menu items?
+   * Move PDE X menu items into one of the default menus [exp #72](https://github.com/processing/processing-experimental/issues/72)
 * Transition PDE X to 3.0 Alpha Release (June 15 target date)
    * ~~processing-experimental code base merged into processing~~
    * ~~Make PDE X the default mode for next alpha release~~
