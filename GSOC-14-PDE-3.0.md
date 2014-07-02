@@ -35,6 +35,7 @@
 * Transition PDE X to 3.0 Alpha Release (June 15 target date)
    * ~~processing-experimental code base merged into processing~~
    * ~~Make PDE X the default mode for next alpha release~~
+* Added option to disable auto code completion. It can be triggered manually by Ctrl(Cmd) + Space, via a Preference toggle.
 * Better error messages
    * Dan to help in identifying the common error types, messages would be converted to something simpler and jargon free.
    * ~~Error message substitution implemented~~
