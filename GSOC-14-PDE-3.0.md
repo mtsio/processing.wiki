@@ -35,7 +35,10 @@
 * Transition PDE X to 3.0 Alpha Release (June 15 target date)
    * ~~processing-experimental code base merged into processing~~
    * ~~Make PDE X the default mode for next alpha release~~
-
+* Better error messages
+   * Dan to help in identifying the common error types, messages would be converted to something simpler and jargon free.
+   * ~~Error message substitution implemented~~
+   * Find and convert more messages
 ## Joel / Florian
 * Small items
     * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [2551](https://github.com/processing/processing/pull/2551)
