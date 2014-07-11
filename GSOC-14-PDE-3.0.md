@@ -20,7 +20,7 @@
 ## Manindra / Dan
 * PDE X Robustness
    * ~~Code completion doesn't always work for local variables [exp#68](https://github.com/processing/processing-experimental/issues/68)~~
-   * Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)
+   * ~~Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)~~
    * Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
        * Florian to help get in touch with Martin
    * ~~Matching offsets between PDE Code and Java code~~
