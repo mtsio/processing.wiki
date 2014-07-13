@@ -59,7 +59,8 @@
 * Done or almost done, waiting for PRs
     * modes can't be updated?
     * Show installed/available versions of modes in modes list #2561
-    * post last release date w/ each library in the manager and website #2498 
+    * post last release date w/ each library in the manager and website #2498
+        * [PR 2637](https://github.com/processing/processing/pull/2637) 
     * incorrect line coloring when filtering modes list, [PR 2598](https://github.com/processing/processing/pull/2598)
 
 ## Gal / Dan
