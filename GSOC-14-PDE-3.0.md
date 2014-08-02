@@ -49,9 +49,9 @@
 * Contribution Manager: add anything related to [this milestone](https://github.com/processing/processing/issues?milestone=1&state=open) please
     1. examples manager needed for books, courses, workshops [#2582](https://github.com/processing/processing/issues/2582) 
     2. contributions should be able to live in multiple categories [#1970](https://github.com/processing/processing/issues/1970) 
-    ~~3. “starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580) ~~
+    3. ~~“starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580)~~ 
     4. fail more gracefully if no internet connection or a proxy server is in use [#2426](https://github.com/processing/processing/issues/2426) 
-    ~~5. different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)~~ 
+    5. ~~different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)~~ 
     6. go through existing tool contributions with Elie (are there outdated tools?) 
     7. Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
     8. help / reference for contrib libraries [#943](https://github.com/processing/processing/issues/943) 
