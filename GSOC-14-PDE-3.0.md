@@ -58,7 +58,7 @@
 * Done or almost done, waiting for PRs 
     * Merged: [PR #2705](https://github.com/processing/processing/pull/2705) 
         * ~~Modes and Tools can now be added, removed and updated without a restart.~~ 
-        * ~~In the unlikely chance that this fails to happen without a restart (and this happens only in Windows, not on Linux, and, although I'm not too sure, I think not on OS X either), a restart button is displayed from which Processing restart automatically.~~ 
+        * ~~In the unlikely chance that this fails to happen without a restart (and this happens only in Windows), a restart button is displayed from which Processing restart automatically.~~ 
         * ~~The tmp folders delete much better, and in case they don't, they are removed the next time Processing is run.~~ 
         * ~~Changes in the UI of the Contribution Managers have been implemented.~~ 
     * ~~Incorrect line coloring when filtering modes list~~ Merged: [PR #2598](https://github.com/processing/processing/pull/2598) 
