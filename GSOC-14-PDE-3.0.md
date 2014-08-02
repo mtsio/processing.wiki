@@ -43,25 +43,36 @@
 
 ## Joel / Florian
 * Small items
-    * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [2551](https://github.com/processing/processing/pull/2551)
-    * ~~add present mode (fullscreen) background color to preferences window #69~~
-      * Submitted Pull Request [2568](https://github.com/processing/processing/pull/2568)
-    * ~~auto-save [2286](https://github.com/processing/processing/pull/2286)~~ Merged: [70](https://github.com/processing/processing-experimental/pull/70)
+    * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [PR #2551](https://github.com/processing/processing/pull/2551)
+    * ~~add present mode (fullscreen) background color to preferences window #69~~ Merged: [PR #2568](https://github.com/processing/processing/pull/2568)
+    * ~~auto-save [2286](https://github.com/processing/processing/pull/2286)~~ Merged: [PR #70](https://github.com/processing/processing-experimental/pull/70)
 * Contribution Manager: add anything related to [this milestone](https://github.com/processing/processing/issues?milestone=1&state=open) please
-    1. examples manager needed for books, courses, workshops #2582 
-    2. contributions should be able to live in multiple categories #1970
-    3. “starred” / “recommended” libraries #2580 
-    4. fail more gracefully if no internet connection #2426 or a proxy server is in use
-    5. different lists for different versions of processing #2581 
-    6. go through existing tool contributions with Elie (are there outdated tools?)
-    7. Guidelines for modes #1656 
-    8. help / reference for contrib libraries #943 
-* Done or almost done, waiting for PRs
-    * modes can't be updated?
-    * Show installed/available versions of modes in modes list #2561
-    * post last release date w/ each library in the manager and website #2498
-        * [PR 2637](https://github.com/processing/processing/pull/2637) 
-    * incorrect line coloring when filtering modes list, [PR 2598](https://github.com/processing/processing/pull/2598)
+    1. examples manager needed for books, courses, workshops [#2582](https://github.com/processing/processing/issues/2582) 
+    2. contributions should be able to live in multiple categories [#1970](https://github.com/processing/processing/issues/1970) 
+    ~~3. “starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580) ~~
+    4. fail more gracefully if no internet connection or a proxy server is in use [#2426](https://github.com/processing/processing/issues/2426) 
+    ~~5. different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)~~ 
+    6. go through existing tool contributions with Elie (are there outdated tools?) 
+    7. Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
+    8. help / reference for contrib libraries [#943](https://github.com/processing/processing/issues/943) 
+* Done or almost done, waiting for PRs 
+    * Merged: [PR #2705](https://github.com/processing/processing/pull/2705) 
+        * ~~Modes and Tools can now be added, removed and updated without a restart.~~ 
+        * ~~In the unlikely chance that this fails to happen without a restart (and this happens only in Windows, not on Linux, and, although I'm not too sure, I think not on OS X either), a restart button is displayed from which Processing restart automatically.~~ 
+        * ~~The tmp folders delete much better, and in case they don't, they are removed the next time Processing is run.~~ 
+        * ~~Changes in the UI of the Contribution Managers have been implemented.~~ 
+    * ~~Incorrect line coloring when filtering modes list~~ Merged: [PR #2598](https://github.com/processing/processing/pull/2598) 
+    * Merged: [PR #2637](https://github.com/processing/processing/pull/2637) 
+        * ~~Show installed/available version~~ 
+        * ~~post last release date w/ each library in the manager and website~~ 
+    * Some smaller fixes to contribution manager: 
+        * ~~.properties file gets overwritten with contributions.txt~~ Merged: [PR #2608](https://github.com/processing/processing/pull/2608) 
+        * ~~Incorrect mode is selected in mode menu~~ Merged: [PR #2616](https://github.com/processing/processing/pull/2616) 
+        * ~~Update manager does not show on startup~~ Merged: [PR #2636](https://github.com/processing/processing/pull/2636) 
+        * ~~Status messages don't clear~~ Merged: [PR #2667](https://github.com/processing/processing/pull/2667) 
+    * Almost done: 
+        * “starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580) 
+        * different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581) 
 
 ## Gal / Dan
 * Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).
