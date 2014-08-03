@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 #### This is broken! I found a bug! Nothing is happening!
 
 Most answers can be found on the [troubleshooting](troubleshooting "wikilink") page, or in the reference for the function or library that you're using. Please read them!
