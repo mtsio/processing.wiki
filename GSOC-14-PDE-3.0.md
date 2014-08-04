@@ -74,7 +74,7 @@
         * ~~Update manager does not show on startup~~ Merged: [PR #2636](https://github.com/processing/processing/pull/2636) 
         * ~~Status messages don't clear~~ Merged: [PR #2667](https://github.com/processing/processing/pull/2667) 
     * Almost done: 
-        * “starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580) 
+        * “starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580).  This was changed to just going to use Processing icon for foundation libraries.
         * different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581) 
 
 ## Gal / Dan
@@ -95,12 +95,12 @@
 * Started a little collection of issues [here](https://github.com/processing/processing/issues?labels=preprocessor)
   
 ## Sketchbook
-* Pattern Sketchbook after Examples window
+* ~~Pattern Sketchbook after Examples window
    * The new Open menu is:
        * Open
        * Examples
        * Sketchbook
-* Recent (as a list of most recent after a line)
+* Recent (as a list of most recent after a line)~~
 
 ## More PDE
 * souped up version of the code folder called “libraries”
