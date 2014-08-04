@@ -18,8 +18,10 @@
 * Aug ???: 3.0 release?
 
 ## Manindra / Dan
-* Outstanding bugs
-   * cntrl-space for code completion not working on mac: #2699
+* Outstanding items
+   * cntrl-space for code completion not working on mac: [2699](https://github.com/processing/processing/issues/2699)
+   * streamline code completion: [2681](https://github.com/processing/processing/issues/2681)
+   * massage real-time error checking timing: [2677](https://github.com/processing/processing/issues/2677)
 * PDE X Robustness
    * ~~Code completion doesn't always work for local variables [exp#68](https://github.com/processing/processing-experimental/issues/68)~~
    * ~~Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)~~
@@ -76,18 +78,15 @@
         * different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581) 
 
 ## Gal / Dan
-* Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42).
-    * tweak mode has to be an option (not by default)
-    * tweak mode will disable editor
-    * tweak mode will merge into the repo after PDE X does
-    * Interface process idea:
-        * Turn on/off tweaking (in Toolbar or Menu)
-        * All values that can be tweaked are highlighted
-        * Individual numbers can be selected and tweaked
+* Tweak mode outstanding issues
+    * remove dependency on oscp5
+* ~~Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42)~~
+    * ~~tweak mode has to be an option (not by default)~~
+    * ~~tweak mode will disable editor~~
+    * ~~tweak mode will merge into the repo after PDE X does~~
+    * ~~Interface process idea:~~
+        * ~~Turn on/off tweaking (in Toolbar or Menu)~~
 * Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
-
-## Text Editor
-* Try [RTextArea](https://github.com/bobbylight/RSyntaxTextArea) maybe it's actually be worth it, will it fix code syntax highlighting, undo, etc problems?
 
 ## Preprocessor
 * Antlr 4?
@@ -108,15 +107,13 @@
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo [707](https://github.com/processing/processing/issues/707)
 * auto-format [364](https://github.com/processing/processing/issues/364), [2271](https://github.com/processing/processing/issues/2271)
-* `return` keyword not treated as such when followed by a bracket 
-[2099](https://github.com/processing/processing/issues/2099)
-* IllegalArgumentException when clicking between editor windows
-[2530](https://github.com/processing/processing/issues/2530)
+* `return` keyword not treated as such when followed by a bracket [2099](https://github.com/processing/processing/issues/2099)
+* IllegalArgumentException when clicking between editor windows [2530](https://github.com/processing/processing/issues/2530)
 * "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
 
 ## Internationlization
-* Language stuff [2173](https://github.com/processing/processing/issues/2173)
-* Internationalization [632](https://github.com/processing/processing/issues/632)
+* ~~Language stuff [2173](https://github.com/processing/processing/issues/2173)~~
+* ~~Internationalization [632](https://github.com/processing/processing/issues/632)~~
 
 ## Fantasy PDE X features (we likely won't get to these)
 * Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
@@ -152,6 +149,10 @@
     * http://www.java2s.com/Code/Java/Network-Protocol/DetectProxySettingsforInternetConnection.htm
 * problems with non-US keyboards and some shortcuts
     * https://github.com/processing/processing/issues/2199
+
+## Post 3.0
+## Text Editor
+* Try [RTextArea](https://github.com/bobbylight/RSyntaxTextArea) maybe it's actually be worth it, will it fix code syntax highlighting, undo, etc problems?
 
 # Other GSOC
 
