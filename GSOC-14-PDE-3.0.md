@@ -22,6 +22,7 @@
    * cntrl-space for code completion not working on mac: [2699](https://github.com/processing/processing/issues/2699)
    * streamline code completion: [2681](https://github.com/processing/processing/issues/2681)
    * massage real-time error checking timing: [2677](https://github.com/processing/processing/issues/2677)
+   * shouldn't write sketch.properties unless it's a non-default mode [2531](https://github.com/processing/processing/issues/2531)
 * PDE X Robustness
    * ~~Code completion doesn't always work for local variables [exp#68](https://github.com/processing/processing-experimental/issues/68)~~
    * ~~Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)~~
@@ -86,7 +87,7 @@
     * ~~tweak mode will merge into the repo after PDE X does~~
     * ~~Interface process idea:~~
         * ~~Turn on/off tweaking (in Toolbar or Menu)~~
-* Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623)
+* Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623), work mostly completed, please submit pull request
 
 ## Preprocessor
 * Antlr 4?
@@ -102,7 +103,11 @@
        * ~~Sketchbook~~
 * ~~Recent (as a list of most recent after a line)~~ (settled on submenu)
 
-## More PDE
+## Internationlization
+* ~~Language stuff [2173](https://github.com/processing/processing/issues/2173)~~
+* ~~Internationalization [632](https://github.com/processing/processing/issues/632)~~
+
+## More
 * souped up version of the code folder called “libraries”
 * code syntax highlighting (all goes to gray), also [1681](https://github.com/processing/processing/issues/1681)
 * undo [707](https://github.com/processing/processing/issues/707)
@@ -110,16 +115,6 @@
 * `return` keyword not treated as such when followed by a bracket [2099](https://github.com/processing/processing/issues/2099)
 * IllegalArgumentException when clicking between editor windows [2530](https://github.com/processing/processing/issues/2530)
 * "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
-
-## Internationlization
-* ~~Language stuff [2173](https://github.com/processing/processing/issues/2173)~~
-* ~~Internationalization [632](https://github.com/processing/processing/issues/632)~~
-
-## More
-* `return` keyword not treated as such when followed by a bracket [2099](https://github.com/processing/processing/issues/2099)
-* IllegalArgumentException when clicking between editor windows [2530](https://github.com/processing/processing/issues/2530)
-* "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
-* shouldn't write sketch.properties unless it's a non-default mode [2531](https://github.com/processing/processing/issues/2531)
 * closing the color selector makes things freeze (only Linux and Windows?) [2381](https://github.com/processing/processing/issues/2381)
 * SOCKS proxy not working [2643](https://github.com/processing/processing/issues/2643)
     * the current code that gets/sets the pref is in Preferences
