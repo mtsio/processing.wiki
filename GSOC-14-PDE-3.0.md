@@ -80,7 +80,7 @@
 
 ## Gal / Dan
 * Tweak mode outstanding issues
-    * remove dependency on oscp5
+    * remove dependency on oscp5 [2730](https://github.com/processing/processing/issues/2730)
 * ~~Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42)~~
     * ~~tweak mode has to be an option (not by default)~~
     * ~~tweak mode will disable editor~~
