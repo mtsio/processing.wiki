@@ -123,6 +123,35 @@
 * REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
 * Line numbers
 
+## More
+* `return` keyword not treated as such when followed by a bracket
+*   https://github.com/processing/processing/issues/2099
+* IllegalArgumentException when clicking between editor windows
+*   https://github.com/processing/processing/issues/2530
+* "String index out of range" error
+*   https://github.com/processing/processing/issues/1940
+* shouldn't write sketch.properties unless it's a non-default mode
+*   https://github.com/processing/processing/issues/2531
+* closing the color selector makes things freeze (only Linux and Windows?)
+*   https://github.com/processing/processing/issues/2381
+* move sketchbook into its own window
+* move recent into the sketchbook menu
+*   needs to recognize the p5 app folder
+*   also should recognize the user's home dir
+* incorporate new preproc
+*   https://github.com/fjenett/processing-preprocessor-antlr4
+* SOCKS proxy not working: 
+*   https://github.com/processing/processing/issues/2643
+*   the current code that gets/sets the pref is in Preferences
+*   instead of current implementation, can we auto-detect proxy settings?
+*   old issue: https://github.com/processing/processing/issues/1476
+*   http://docs.oracle.com/javase/7/docs/technotes/guides/net/proxies.html
+*   http://docs.oracle.com/javase/1.5.0/docs/guide/net/proxies.html
+*   http://stackoverflow.com/questions/4933677/detecting-windows-ie-proxy-setting-using-java
+*   http://www.java2s.com/Code/Java/Network-Protocol/DetectProxySettingsforInternetConnection.htm
+* problems with non-US keyboards and some shortcuts
+*   https://github.com/processing/processing/issues/2199
+
 # Other GSOC
 
 ## Imil / Andres
