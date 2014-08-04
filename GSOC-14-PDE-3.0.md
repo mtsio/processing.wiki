@@ -95,12 +95,12 @@
 * Started a little collection of issues [here](https://github.com/processing/processing/issues?labels=preprocessor)
   
 ## Sketchbook
-* ~~Pattern Sketchbook after Examples window
-   * The new Open menu is:
-       * Open
-       * Examples
-       * Sketchbook
-* Recent (as a list of most recent after a line)~~
+* ~~Pattern Sketchbook after Examples window~~
+   * ~~The new Open menu is:~~
+       * ~~Open~~
+       * ~~Examples~~
+       * ~~Sketchbook~~
+* ~~Recent (as a list of most recent after a line)~~ (settled on submenu)
 
 ## More PDE
 * souped up version of the code folder called “libraries”
