@@ -18,26 +18,27 @@
 * Aug ???: 3.0 release?
 
 ## Manindra / Dan
+* Outstanding bugs
+   * cntrl-space for code completion not working on mac: #2699
 * PDE X Robustness
    * ~~Code completion doesn't always work for local variables [exp#68](https://github.com/processing/processing-experimental/issues/68)~~
    * ~~Memory management [exp#1](https://github.com/processing/processing-experimental/issues/1)~~
    * Breakpoints in classes [exp#47](https://github.com/processing/processing-experimental/issues/47)
-       * Florian to help get in touch with Martin
    * ~~Matching offsets between PDE Code and Java code~~
        * Initial implementation complete. Now on the look out for related bugs.
        * Updated scroll to definition, show usage and refactoring implementations to use the new offset matching. Initial tests look good.
        * Precise error highlighting is here!
-   * build instructions wiki for PDE X. no longer relevant when PDE X takes over?
-   * 256 MB Heap Size -- Fry to do
+   * ~~build instructions wiki for PDE X. no longer relevant when PDE X takes over?~~
+   * ~~256 MB Heap Size -- Fry to do~~
 * PDE Menu items prior to Alpha Release
    * ~~Separate Debug Menu for Debugger related items. Shall remain hidden on first start up. [exp #71](https://github.com/processing/processing-experimental/issues/71)~~
    * ~~Move PDE X menu items into one of the default menus [exp #72](https://github.com/processing/processing-experimental/issues/72)~~
 * Transition PDE X to 3.0 Alpha Release (June 15 target date)
    * ~~processing-experimental code base merged into processing~~
    * ~~Make PDE X the default mode for next alpha release~~
-* Added option to disable auto code completion. It can be triggered manually by Ctrl(Cmd) + Space, via a Preference toggle.
+* ~~Added option to disable auto code completion. It can be triggered manually by Ctrl(Cmd) + Space, via a Preference toggle.~~
 * Better error messages
-   * Dan to help in identifying the common error types, messages would be converted to something simpler and jargon free.
+   * ~~Dan to help in identifying the common error types, messages would be converted to something simpler and jargon free.~~
    * ~~Error message substitution implemented~~
    * Find and convert more messages
 
