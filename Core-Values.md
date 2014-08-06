@@ -1,5 +1,3 @@
-## Processing core values
-
 + Programming in a visual arts context
 + Made for teaching programming
 + Bridge to other languages
