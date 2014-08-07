@@ -5,16 +5,16 @@
 * ~~June 5: shallow fork Github repo into processing3?~~ 
 * ~~June 5: split to 3.0, all work happens in 3.0 from now on~~
 * ~~June 6: first alpha release~~
- * ~~PDE X as the default (called "Java")~~
- * ~~old Java mode still available (called Java 2)~~
- * **PApplet no longer subclasses Applet**
- * PVector chaining TBD
- * ~~video as its own library~~
- * ~~sound library swap~~
+* ~~PDE X as the default (called "Java")~~
+* ~~old Java mode still available (called Java 2)~~
+* ~~video as its own library~~
+* ~~sound library swap~~
 * ~~June 23: GSOC Midterm~~
-* Aug ??? beta code deadline
-* Aug ??? Release 3.0 beta, make it the default download
-* Aug 11: GSOC Final
+* Aug 18: GSOC Final and beta code deadline
+   * PVector chaining TBD
+   * **PApplet no longer subclasses Applet**
+   * **new GUI for PDE**
+   * Release 3.0 beta, make it the default download
 * Aug ???: 3.0 release?
 
 ## Manindra / Dan
