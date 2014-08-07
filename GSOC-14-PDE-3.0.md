@@ -7,7 +7,7 @@
 * ~~June 6: first alpha release~~
  * ~~PDE X as the default (called "Java")~~
  * ~~old Java mode still available (called Java 2)~~
- * PApplet no longer subclasses Applet
+ * **PApplet no longer subclasses Applet**
  * PVector chaining TBD
  * ~~video as its own library~~
  * ~~sound library swap~~
