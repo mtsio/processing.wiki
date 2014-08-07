@@ -10,7 +10,7 @@
 * ~~video as its own library~~
 * ~~sound library swap~~
 * ~~June 23: GSOC Midterm~~
-* Aug 18: GSOC Final and beta code deadline
+* **Aug 18: GSOC Final and beta code deadline**
    * PVector chaining TBD
    * **PApplet no longer subclasses Applet**
    * **new GUI for PDE**
