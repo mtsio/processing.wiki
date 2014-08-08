@@ -432,7 +432,7 @@ println(hell + "o" == HELLO);
 It no longer works. Same for strings coming from an external source
 (file, Internet, etc.).
 
-=== Why does 2 / 5 = 0 instead of 0.4? ===
+### Why does 2 / 5 = 0 instead of 0.4?
 
 The result of dividing two integers will always be another integer:
 
