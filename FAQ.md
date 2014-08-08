@@ -44,7 +44,7 @@ More detailed information for the specific platforms can be found in the [Suppor
 
 The Processing development environment is released as open source under the GPL. The export libraries (also known as 'core') are released under an LGPL license, which means they can be used as a library and included in your project without you having to open up your code (though we encourage people to share anyway). But if you make changes to core, you have to submit back to us. More information about the GNU Public License can be found at [1](http://www.gnu.org/copyleft/gpl.html).
 
-The source code is stored on our [developer site](http://dev.processing.org), and more information about its use can be found over there.
+The source code is stored in this [github repository](http://github.com/processing/processing), and more information about its use can be found here.
 
 We need help! Having shared all the code and made it available for free, doesn't it just make you want to pitch in and help? We have too much work to do and can't keep up with things. We love to see bug fixes, new libraries, etc. If you're interested, contact us via the [discourse](http://www.processing.org/discourse/) section of the site.
 
