@@ -47,11 +47,11 @@ Some additional notes for other platforms follow:
 
 ### Mac OS X Notes
 
-* The Mac build requires a specific version of Java. As I write this, it's 7u55. This will be updated over time, but if you're using a later version of Java and it's not been updated in the Processing source, you may need to manually change the setting inside build.xml. It reads like this:
+* The Mac build requires a specific version of Java. At the moment, it's 7u65. This will be updated over time, but if you're using a later version of Java and it's not been updated in the Processing source, you may need to manually change the setting inside build.xml. It reads like this:
 ```
-<property name="jdk.update.macosx" value="55" />
+<property name="jdk.update.macosx" value="65" />
 ```
-You can change that value to something higher than 55 if that's what you're using (though keep in mind that there may be incompatibilities).
+You can change that value to something higher than 65 if that's what you're using (though keep in mind that there may be incompatibilities).
 * Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and will not work properly.
 * Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
 * Installing Xcode is recommended. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
