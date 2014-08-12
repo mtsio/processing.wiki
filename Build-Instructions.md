@@ -9,8 +9,7 @@ Let's try the easy route first:
  * On Mac OS X, download and install [JDK 7](http://www.oracle.com/technetwork/java/javase/downloads). 
  * Java 8 is [not supported](http://wiki.processing.org/w/Supported_Platforms#Java_Versions).
 
-* Install [Apache Ant](http://ant.apache.org/) per its instructions. 
- * On Mac OS X, you can install Xcode instead, since ant is included (see below).
+* Install [Apache Ant](http://ant.apache.org/), using their instructions.
  * Ant 1.8 or later is required.
 
 * Clone the [processing git repository](http://github.com/processing/processing). 
