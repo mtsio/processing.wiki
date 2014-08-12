@@ -46,17 +46,17 @@ Some additional notes for other platforms follow:
 
 ### Mac OS X Notes
 
-* The Mac build requires a specific version of Java. At the moment, it's 7u65. This will be updated over time, but if you're using a later version of Java and it's not been updated in the Processing source, you may need to manually change the setting inside build.xml. It reads like this:
+* The Mac build requires a specific version of Java. Here's the setting inside `build.xml`:
 ```
-<property name="jdk.update.macosx" value="65" />
+<property name="jdk.update.macosx" value="67" />
 ```
-You can change that value to something higher than 65 if that's what you're using (though keep in mind that there may be incompatibilities).
-* Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 were complete garbage, and will not work properly.
+That means it'll go looking for JDK 7u67 on your system. You can change that value to something higher than 67 (or lower, as long as it's higher than 40), if that's what you're using. Keep in mind that there may be incompatibilities.
+* Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 on OS X were complete garbage, and will not work properly.
 * Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
 * Installing Xcode is recommended. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
 * We use a modified version of Oracle's appbundler project to bundle the Processing application (and as a skeleton for exported applications). You can browse the code [here](https://github.com/processing/processing/tree/master/build/macosx/appbundler). 
  * The appbundler.jar file created by that build process is included in the Processing source, so that it's not necessary to have a full Xcode tools installation just to build Processing. 
- * To build appbundler, you'll need a full Xcode installation as described above. You'll also need the OS X 10.8 SDK installed so that the necessary header files are present. (Older or newer versions will not work.)
+ * To build appbundler, you'll need a full Xcode installation. You'll also need the OS X 10.8 SDK installed so that the necessary header files are present. (Older or newer versions will not work.)
 
 ### Windows Notes 
 
@@ -70,7 +70,7 @@ You can change that value to something higher than 65 if that's what you're usin
 
 ### Other Notes
 
-* No guarantee is made about the stability of the source on Github. Because almost all development is done by one or two people, we don't spend any time making changes in branches or attempting to keep the source stable. 
+* No guarantee is made about the stability of the source on Github. Because almost all development is done by one or two people who are doing this in their free time, we don't work in branches or make excess effort to keep the source stable. 
 
 ## Building with Eclipse
 
