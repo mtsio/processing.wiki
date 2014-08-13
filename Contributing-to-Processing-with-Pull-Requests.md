@@ -20,7 +20,7 @@ You can find your repo's git url on the repo page. The url looks like this: `htt
 
 ### Syncing your Fork
 
-Use the following command to add the **upstream** (original project repo) as a remote branch so that you can fetch the latest processing commits into your branch and keep your forked copy in sync.
+Use the following command to add **upstream** (original project repo) as a remote repo so that you can fetch the latest processing commits into your branch and keep your forked copy in sync.
 
 `git remote add upstream https://github.com/processing/processing.git`
 
@@ -58,7 +58,9 @@ Switch to the branch using:
 
 `git checkout frameRateBugFix`
 
-(Protip: Create and checkout a branch in one line using `git checkout -b frameRateBugFix`)
+Protip - Create and checkout a branch in one line using:
+
+`git checkout -b frameRateBugFix`
 
 This is the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
 
