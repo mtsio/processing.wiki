@@ -74,7 +74,7 @@ Remember to push your changes in your branch to GitHub using:
 * The PR must deal with ONE issue at a time only.
 * Avoid unnecessary formatting or whitespace changes in other parts of the code. Be wary of auto-format options in your code editor which can cause wide scale formatting changes.
 * Adhere to Processing Code Style (coming soon).
-* Make sure Processing build process doesn't break because of any changes you introduce.
+* Make sure Processing's ant build doesn't fail because of any changes you introduce.
 * Add code comments if you feel they can help understand the code better.
 
 ## Step 3: Submitting a Pull Request
