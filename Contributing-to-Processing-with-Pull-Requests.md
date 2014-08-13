@@ -1,8 +1,8 @@
-This guide will show you how to successfully contribute a bug-fix to Processing using GitHub's Pull Request workflow.
+This tutorial will show you how to successfully contribute a bug-fix to Processing using GitHub's Pull Request workflow.
 
-You'll be typing git commands in the Terminal. Mac and Linux users already have git installed. Windows users can download git from [here](http://git-scm.com/downloads). Windows users must use git bash. (seriously, don't use command prompt).
+You'll be typing git commands in the Terminal. Mac and Linux users have git pre-installed. Windows users can download git from [here](http://git-scm.com/downloads). Windows users must use the included git bash application. (seriously, don't use command prompt).
 
-The tutorial assumes you have some basic understanding of git concepts  repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial.
+The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial.
 
 Before starting, ensure that the issue has been reported in the **Issues** tab. Sometimes you may come across a bug which might not have been reported yet. Open an issue for it first, and then proceed with the bug fix.
 
@@ -91,4 +91,4 @@ Once your changes have been accepted, a project maintainer will merge your pull 
 Congratulations, you just successfully contributed your first patch! :)
 
 --
-This tutorial was adapted from [this excellent GitHub guide](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
+This tutorial was adapted from [this excellent guide](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
