@@ -2,17 +2,19 @@ This tutorial will show you how to successfully contribute a bug-fix to Processi
 
 You'll be typing git commands in the Terminal. Mac and Linux users have git pre-installed. Windows users can download git from [here](http://git-scm.com/downloads). Windows users must use the included git bash application. (seriously, don't use command prompt).
 
-The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial. Here are some good links to learn git basics: [Link 1](http://git-scm.com/book/en/Getting-Started-Git-Basics), [Link 2](https://www.atlassian.com/git/tutorial/git-basics)
+The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial. Some good links to learn git basics are: [Link 1](http://git-scm.com/book/en/Getting-Started-Git-Basics), [Link 2](https://www.atlassian.com/git/tutorial/git-basics)
 
 Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can find them all [here](https://github.com/processing). You need to work with the repo to which you want to submit a bug fix.
 
-Before starting, ensure that the issue has been reported in the **Issues** tab of the repo. Sometimes you may come across a bug which might not have been reported yet. Open an issue for it first, and then proceed with the bug fix.
+Before starting, ensure that the issue has been reported in the **Issues** tab of the repo. Sometimes you may come across a bug which might not have been reported yet. **Open an issue for it first, and then proceed with the bug fix.**
 
 ## Step 1: Setup your Processing Fork
 
-You'll make your changes in your own copy of the processing repo. Go to the processing github repo and press the **Fork** button. Your fork should be ready in a few minutes. You need to download a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
+You'll make your changes in your own copy of the processing repo. Go to the processing GitHub repo and press the **Fork** button. Your fork should be ready in a few minutes. You need to download a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
 
-`git clone <your-repo's-git-url>`
+````
+git clone <your-repo's-git-url>
+````
 
 This will clone your repo into the current folder.
 
@@ -22,19 +24,31 @@ You can find your repo's git url on the repo page. The url looks like this: `htt
 
 Use the following command to add **upstream** (original project repo) as a remote repo so that you can fetch the latest processing commits into your branch and keep your forked copy in sync.
 
-`git remote add upstream https://github.com/processing/processing.git`
+````
+git remote add upstream https://github.com/processing/processing.git
+````
 
 This will add the original processing repo as a remote repo named **upstream**. (Remote repositories are versions of your project that are hosted on the Internet or network somewhere.) If you've cloned processing-docs, use its url as the upstream url.
 
 To sync your fork to the latest commit in the processing repo, type:
 
-`git fetch upstream` (fetch the latest commits from the processing repo)
+````
+git fetch upstream
+````
+(fetches the latest commits from the processing repo)
 
-`git merge upstream/master` (merge the master branch of the processing repo with your current branch)
+````
+git merge upstream/master
+````
+(merges the master branch of the processing repo with your current branch)
 
 Now your local copy of your fork has been synced. But the fork's copy is not updated on GitHub's servers yet. To do that, use:
 
-`git push origin master` - This pushes the changes to your fork's online copy.
+````
+git push origin master
+````
+
+(pushes the changes to your fork's online copy.)
 
 Phew, that was a lot. Don't worry, the setup is just a one time gig.
 
@@ -48,25 +62,36 @@ It's a good practice to make changes in your fork in a separate branch. You can 
 
 Before creating a new branch, it's best to sync your fork and then create a new branch from the latest master branch. If you're not on the master branch, switch to it using:
 
-`git checkout master`
+````
+git checkout master
+````
 
 To create a new branch, use: 
 
-`git branch frameRateBugFix` (where `frameRateBugFix` is the name of the branch in your fork)
+````
+git branch frameRateBugFix
+````
+(where `frameRateBugFix` is the name of the branch in your fork)
 
 Switch to the branch using: 
 
-`git checkout frameRateBugFix`
+````
+git checkout frameRateBugFix
+````
 
 Protip - Create and checkout a branch in one line using:
 
-`git checkout -b frameRateBugFix`
+````
+git checkout -b frameRateBugFix
+````
 
 This is the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
 
 Remember to push your changes in your branch to GitHub using: 
 
-`git push origin frameRateBugFix`
+````
+git push origin frameRateBugFix
+````
 
 ### Some things to keep in mind for a PR
 
@@ -75,7 +100,7 @@ Remember to push your changes in your branch to GitHub using:
 * Avoid unnecessary formatting or whitespace changes in other parts of the code. Be wary of auto-format options in your code editor which can cause wide scale formatting changes.
 * Adhere to Processing Code Style (coming soon).
 * Make sure Processing's ant build doesn't fail because of any changes you introduce.
-* Add code comments if you feel they can help understand the code better.
+* Add code comments whenever you feel that the meaning or function of your code is not obvious.
 
 ## Step 3: Submitting a Pull Request
 
