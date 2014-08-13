@@ -1,0 +1,88 @@
+This guide will show you how to successfully contribute a bug-fix to Processing using GitHub's Pull Request workflow.
+
+You'll be typing git commands in the Terminal. Mac and Linus users already have git installed. Windows users can download git from [here](http://git-scm.com/downloads). Windows users must use git bash. (seriously, don't use command prompt).
+
+Before starting, ensure that the issue has been reported in the Issues tab. Sometimes you may come across a bug which might not have been reported yet. Open an issue for it first, and then proceed with the bug fix.
+
+## Step 1: Setup your Processing Fork
+
+You'll make your changes in your own copy of the processing repo. Go to the main processing github repo and press `Fork`. Your fork should be ready in a few minutes. You need to fetch a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
+
+`git clone <your repo's git url>`
+
+This will clone your repo into the current folder.
+
+You can find your repo's git url on the repo page. The url looks like this: `https://github.com/<your-username>/processing.git`
+
+### Syncing your Fork
+
+Use the following command to add the 'upstream' (original project repo) as a remote branch so that you can fetch the latest processing commits into your branch and keep your forked copy in sync.
+
+`git remote add upstream https://github.com/processing/processing.git`
+
+This will add the original processing repo as a remote repo named 'upstream'. (Remote repositories are versions of your project that are hosted on the Internet or network somewhere.)
+
+To sync your fork to the latest commit in the processing repo, type:
+
+`git fetch upstream` (fetch the latest commits from the processing repo)
+
+`git merge upstream/master` (merge the master branch of the processing repo with your current branch)
+
+Now your local copy of your fork has been synced. But the fork's copy is not updated on GitHub's servers yet. To do that, use:
+
+`git push origin master` - This pushes the changes to your fork's online copy.
+
+Phew, that was a lot. Don't worry, the setup is just a one time gig.
+
+## Step 2: Hacking Processing
+
+So you're fork is now setup and you're ready to hack Processing and squash that bug.
+
+Now here's the part people usually don't figure out until it's too late - do not commit any changes to your fork's master branch! The master branch of your fork is always kept in sync with processing's master branch (from remote). 
+
+It's a good practice to make changes in your fork in a separate branch. You can submit only ONE pull request per branch. So create a new branch for the bug-fix/feature-enhancement that you'd like to work on.
+
+Before creating a new branch, it's best to sync your fork and then create a new branch from the latest master branch. If you're not on the master branch, switch to it using:
+`git checkout master`
+
+To create a new branch, use: 
+
+`git branch frameRateBugFix` (where `frameRateBugFix` is the name of the branch in your fork)
+
+Switch to the branch using: 
+
+`git checkout frameRateBugFix`
+
+(Protip: Create and checkout a branch in one line using `git checkout -b newBranch`)
+
+This is the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
+
+Remember to push your changes in your branch using: 
+
+`git push origin newBranch`
+
+Some points to keep in mind:
+
+* Your PR should make the minimum required changes to fix the issue.
+* Your PR should fix ONE issue at a time.
+* Unnecessary formatting or whitespace changes are not welcome.
+* Strictly adhere to Processing Code Style (coming soon)
+* Feel free to add code comments if you feel they can help someone understand things better
+
+## Step 3: Submitting a Pull Request
+
+Ensure you've pushed the changes in your branch to GitHub. Go to your GitHub repo page and switch to `frameRateBugFix` branch.
+
+You need to submit a PR from the `frameRateBugFix` branch to processing's `master` branch. 
+
+Click on the `Pull Request` button.
+
+Describe your PR thoroughly. Then press 'Send Pull Request'. 
+
+The project maintainers have other commitments as well, so they may not always be able to checkout your PR quickly. Please be patient and give them some time to go through it.
+
+Once they take a look at your PR, they may sometimes suggest additional changes. So you'll need to make those changes in your branch, and push those changes to your repo. Your PR will always include the latest changes in your branch, so you don't need to resubmit the PR.
+
+Once your changes have been accepted, a project maintainer will merge your pull request. 
+
+Congratulations, you just successfully contributed your first patch! :)
