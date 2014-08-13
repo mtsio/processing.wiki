@@ -4,17 +4,19 @@ You'll be typing git commands in the Terminal. Mac and Linux users have git pre-
 
 The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial.
 
-Before starting, ensure that the issue has been reported in the **Issues** tab. Sometimes you may come across a bug which might not have been reported yet. Open an issue for it first, and then proceed with the bug fix.
+Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can find them all [here](https://github.com/processing). You need to work with the repo to which you want to submit a bug fix.
+
+Before starting, ensure that the issue has been reported in the **Issues** tab of the repo. Sometimes you may come across a bug which might not have been reported yet. Open an issue for it first, and then proceed with the bug fix.
 
 ## Step 1: Setup your Processing Fork
 
-You'll make your changes in your own copy of the processing repo. Go to the main processing github repo and press the **Fork** button. Your fork should be ready in a few minutes. You need to download a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
+You'll make your changes in your own copy of the processing repo. Go to the processing github repo and press the **Fork** button. Your fork should be ready in a few minutes. You need to download a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
 
 `git clone <your-repo's-git-url>`
 
 This will clone your repo into the current folder.
 
-You can find your repo's git url on the repo page. The url looks like this: `https://github.com/<your-username>/processing.git`
+You can find your repo's git url on the repo page. The url looks like this: `https://github.com/<your-username>/<repo-name>.git`
 
 ### Syncing your Fork
 
@@ -22,7 +24,7 @@ Use the following command to add the **upstream** (original project repo) as a r
 
 `git remote add upstream https://github.com/processing/processing.git`
 
-This will add the original processing repo as a remote repo named **upstream**. (Remote repositories are versions of your project that are hosted on the Internet or network somewhere.)
+This will add the original processing repo as a remote repo named **upstream**. (Remote repositories are versions of your project that are hosted on the Internet or network somewhere.) If you've cloned processing-docs, use its url as the upstream url.
 
 To sync your fork to the latest commit in the processing repo, type:
 
