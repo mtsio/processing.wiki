@@ -2,7 +2,7 @@ This tutorial will show you how to successfully contribute a bug-fix to Processi
 
 You'll be typing git commands in the Terminal. Mac and Linux users have git pre-installed. Windows users can download git from [here](http://git-scm.com/downloads). Windows users must use the included git bash application. (seriously, don't use command prompt).
 
-The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial.
+The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial. Here are some good links to learn git basics: [Link 1](http://git-scm.com/book/en/Getting-Started-Git-Basics), [Link 2](https://www.atlassian.com/git/tutorial/git-basics)
 
 Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can find them all [here](https://github.com/processing). You need to work with the repo to which you want to submit a bug fix.
 
@@ -58,19 +58,19 @@ Switch to the branch using:
 
 `git checkout frameRateBugFix`
 
-(Protip: Create and checkout a branch in one line using `git checkout -b newBranch`)
+(Protip: Create and checkout a branch in one line using `git checkout -b frameRateBugFix`)
 
 This is the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
 
 Remember to push your changes in your branch to GitHub using: 
 
-`git push origin newBranch`
+`git push origin frameRateBugFix`
 
-Some points to keep in mind:
+Some points to keep in mind in your PR:
 
-* Your PR should make the minimum required changes to fix the issue.
-* Your PR should fix ONE issue at a time.
-* Avoid unnecessary formatting or whitespace changes in other parts of the code.
+* Try to make the minimum required changes to fix the issue. If you've added any debugging code, etc remember to remove or comment them.
+* Your PR must deal with ONE issue at a time only.
+* Avoid unnecessary formatting or whitespace changes in other parts of the code. Be wary of auto-format options in your code editor which can cause wide scale formatting changes.
 * Adhere to Processing Code Style (coming soon).
 * Feel free to add code comments if you feel they can help someone understand the code better.
 
@@ -88,9 +88,11 @@ The project maintainers have other commitments as well, so they may not always b
 
 Once they take a look at your PR, they may sometimes suggest additional changes. So you'll need to make those changes in your branch, and push those changes to your repo. Your PR will always include the latest changes in your branch, so you don't need to resubmit the PR.
 
-Once your changes have been accepted, a project maintainer will merge your pull request. 
+Once your changes have been accepted, a project maintainer will merge your pull request.
 
 Congratulations, you just successfully contributed your first patch! :)
+
+Please note that project maintainers may sometimes choose to not accept your PR. This may happen due to technical or organizational reasons. The project heads have the final say in this regard. Therefore it is a good idea to discuss the bug in its issues page before submitting a PR.
 
 --
 This tutorial was adapted from [this excellent guide](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
