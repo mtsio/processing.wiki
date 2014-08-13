@@ -66,10 +66,10 @@ Remember to push your changes in your branch to GitHub using:
 
 `git push origin frameRateBugFix`
 
-Some points to keep in mind in your PR:
+### Some things to keep in mind for a PR
 
 * Try to make the minimum required changes to fix the issue. If you've added any debugging code, etc remember to remove or comment them.
-* Your PR must deal with ONE issue at a time only.
+* The PR must deal with ONE issue at a time only.
 * Avoid unnecessary formatting or whitespace changes in other parts of the code. Be wary of auto-format options in your code editor which can cause wide scale formatting changes.
 * Adhere to Processing Code Style (coming soon).
 * Feel free to add code comments if you feel they can help someone understand the code better.
