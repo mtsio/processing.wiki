@@ -69,28 +69,32 @@ git checkout master
 To create a new branch, use: 
 
 ````
-git branch frameRateBugFix
+git branch bugfix-frameRate
 ````
-(where `frameRateBugFix` is the name of the branch in your fork)
+(where `bugfix-frameRate` is the name of the branch in your fork)
+
+Side note: We recommend naming branches using the following convention:
+* Branches that fix bugs are named bugfix-<description>, e.g. `bugfix-frameRate`
+* Branches that add features are named feature-<description>, e.g. `feature-frenchTranslation`
 
 Switch to the branch using: 
 
 ````
-git checkout frameRateBugFix
+git checkout bugfix-frameRate
 ````
 
 Protip - Create and checkout a branch in one line using:
 
 ````
-git checkout -b frameRateBugFix
+git checkout -b bugfix-frameRate
 ````
 
-This is the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
+Now comes the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
 
 Remember to push your changes in your branch to GitHub using: 
 
 ````
-git push origin frameRateBugFix
+git push origin bugfix-frameRate
 ````
 
 ### Some things to keep in mind for a PR
@@ -104,9 +108,9 @@ git push origin frameRateBugFix
 
 ## Step 3: Submitting a Pull Request
 
-Ensure you've pushed the changes in your branch to GitHub. Go to your GitHub repo page and switch to `frameRateBugFix` branch.
+Ensure you've pushed the changes in your branch to GitHub. Go to your GitHub repo page and switch to `bugfix-frameRate` branch.
 
-You need to submit a PR from the `frameRateBugFix` branch to processing's `master` branch. 
+You need to submit a PR from the `bugfix-frameRate` branch to processing's `master` branch. 
 
 Click on the **Pull Request** button.
 
@@ -118,9 +122,10 @@ Once they take a look at your PR, they may sometimes suggest additional changes.
 
 Once your changes have been accepted, a project maintainer will merge your pull request.
 
-Congratulations, you just successfully contributed your first patch! :)
+Congratulations, you just successfully contributed your first patch!
 
 Please note that project maintainers may sometimes choose to not accept your PR. This may happen due to technical or organizational reasons. The project heads have the final say in this regard. Therefore it is a good idea to discuss the bug in its issues page before submitting a PR.
 
+Happy Hacking!
 --
 This tutorial was adapted from [this excellent guide](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
