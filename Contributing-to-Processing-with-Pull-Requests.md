@@ -70,9 +70,9 @@ Some points to keep in mind:
 
 * Your PR should make the minimum required changes to fix the issue.
 * Your PR should fix ONE issue at a time.
-* Unnecessary formatting or whitespace changes are not welcome.
-* Strictly adhere to Processing Code Style (coming soon)
-* Feel free to add code comments if you feel they can help someone understand things better
+* Avoid unnecessary formatting or whitespace changes in other parts of the code.
+* Adhere to Processing Code Style (coming soon).
+* Feel free to add code comments if you feel they can help someone understand the code better.
 
 ## Step 3: Submitting a Pull Request
 
