@@ -74,8 +74,8 @@ git branch bugfix-frameRate
 (where `bugfix-frameRate` is the name of the branch in your fork)
 
 Side note: We recommend naming branches using the following convention:
-* Branches that fix bugs are named bugfix-<description>, e.g. `bugfix-frameRate`
-* Branches that add features are named feature-<description>, e.g. `feature-frenchTranslation`
+* Branches that fix bugs are named bugfix-{description}, e.g. `bugfix-frameRate`
+* Branches that add features are named feature-{description}, e.g. `feature-frenchTranslation`
 
 Switch to the branch using: 
 
@@ -127,5 +127,6 @@ Congratulations, you just successfully contributed your first patch!
 Please note that project maintainers may sometimes choose to not accept your PR. This may happen due to technical or organizational reasons. The project heads have the final say in this regard. Therefore it is a good idea to discuss the bug in its issues page before submitting a PR.
 
 Happy Hacking!
+
 --
 This tutorial was adapted from [this excellent guide](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/).
