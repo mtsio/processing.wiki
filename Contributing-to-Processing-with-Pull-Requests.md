@@ -124,7 +124,7 @@ Once your changes have been accepted, a project maintainer will merge your pull 
 
 Congratulations, you just successfully contributed your first patch!
 
-Please note that project maintainers may sometimes choose to not accept your PR. This may happen due to technical or organizational reasons. The project heads have the final say in this regard. Therefore it is a good idea to discuss the bug in its issues page before submitting a PR.
+We are grateful for users spending their time and effort in contributing fixes. But please understand that project maintainers may sometimes choose to not accept your PR. This may happen due to technical or organizational reasons. The project heads have the final say in this regard. (It is also a good idea to discuss the bug in its issues page before working on a fix).
 
 Happy Hacking!
 
