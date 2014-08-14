@@ -6,7 +6,7 @@ The tutorial assumes you have some basic understanding of git concepts - reposit
 
 Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can find them all [here](https://github.com/processing). You need to work with the repo to which you want to submit a bug fix.
 
-Before starting, ensure that the issue has been reported in the **Issues** tab of the repo. Sometimes you may come across a bug which might not have been reported yet. **Open an issue for it first, and then proceed with the bug fix.**
+Before starting, ensure that the bug has been reported in the **Issues** tab of the repo. Sometimes you may come across a bug which might not have been reported yet. **Open an issue for it, and then proceed with the bug fix.**
 
 ## Step 1: Setup your Processing Fork
 
@@ -16,7 +16,7 @@ You'll make your changes in your own copy of the processing repo. Go to the proc
 git clone <your-repo's-git-url>
 ````
 
-This will clone your repo into the current folder.
+This will clone your repo into the current folder. The main processing repo is about 2 GB in size, so it may take some time.
 
 You can find your repo's git url on the repo page. The url looks like this: `https://github.com/<your-username>/<repo-name>.git`
 
