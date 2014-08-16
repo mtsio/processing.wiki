@@ -16,9 +16,20 @@ You'll make your changes in your own copy of the processing repo. Go to the proc
 git clone <your-repo's-git-url>
 ````
 
-This will clone your repo into the current folder. The main processing repo is about 2 GB in size, so it may take some time.
+This will clone your repo into the current folder. The main processing repo is about a 1.5 GB download, so it may take some time.
 
 You can find your repo's git url on the repo page. The url looks like this: `https://github.com/<your-username>/<repo-name>.git`
+
+***
+
+**Protip:** If you're using git 1.9 or above, you can shallow clone repos using the `--depth` option. The download size is reduced to ~50 MB (instead of the full 1.5 GB for the main repo). See [this link](http://stackoverflow.com/questions/6941889/is-git-clone-depth-1-shallow-clone-more-useful-than-it-makes-out) for more.
+
+````
+git clone <your-repo's-git-url> --depth 1
+````
+The above command will fetch the history of just the latest commit instead of all the commits. A shallow clone is helpful if you're planning to submit a quick patch. Git 1.9 is relatively new, so you'll probably need to update your git installation before using this option.
+
+***
 
 ### Syncing your Fork
 
@@ -73,7 +84,8 @@ git branch bugfix-frameRate
 ````
 (where `bugfix-frameRate` is the name of the branch in your fork)
 
-Side note: We recommend naming branches using the following convention:
+
+**Side note:** We recommend naming branches using the following convention:
 * Branches that fix bugs are named bugfix-{description}, e.g. `bugfix-frameRate`
 * Branches that add features are named feature-{description}, e.g. `feature-frenchTranslation`
 
@@ -83,11 +95,15 @@ Switch to the branch using:
 git checkout bugfix-frameRate
 ````
 
-Protip - Create and checkout a branch in one line using:
+***
+
+**Protip:** Create and checkout a branch in one line using:
 
 ````
 git checkout -b bugfix-frameRate
 ````
+
+***
 
 Now comes the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
 
