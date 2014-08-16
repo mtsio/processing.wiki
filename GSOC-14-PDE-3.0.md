@@ -46,21 +46,20 @@
    * **Find and re-write more messages [47](https://github.com/processing/processing/issues/47)**
 
 ## Joel / Florian
-* **2.0 and 3.0 contributions[2746](https://github.com/processing/processing/pull/2746)**
+* **2.0 and 3.0 contributions [PR #2746](https://github.com/processing/processing/pull/2746)**
 * Small items
     * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [PR #2551](https://github.com/processing/processing/pull/2551)
     * ~~add present mode (fullscreen) background color to preferences window #69~~ Merged: [PR #2568](https://github.com/processing/processing/pull/2568)
     * ~~auto-save [2286](https://github.com/processing/processing/pull/2286)~~ Merged: [PR #70](https://github.com/processing/processing-experimental/pull/70)
 * Contribution Manager: add anything related to [this milestone](https://github.com/processing/processing/issues?milestone=1&state=open) please
-    1. examples manager needed for books, courses, workshops [#2582](https://github.com/processing/processing/issues/2582) 
-    2. contributions should be able to live in multiple categories [#1970](https://github.com/processing/processing/issues/1970) 
-    3. ~~“starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580)~~ 
-    4. fail more gracefully if no internet connection or a proxy server is in use [#2426](https://github.com/processing/processing/issues/2426) 
-    5. ~~different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)~~ 
-    6. go through existing tool contributions with Elie (are there outdated tools?) 
-    7. Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
-    8. help / reference for contrib libraries [#943](https://github.com/processing/processing/issues/943) 
-* Done or almost done, waiting for PRs 
+    1. ~~examples manager needed for books, courses, workshops [#2582](https://github.com/processing/processing/issues/2582)~~ 
+    2. ~~“starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580)~~ 
+    3. ~~fail more gracefully if no internet connection or a proxy server is in use [#2426](https://github.com/processing/processing/issues/2426)~~ 
+    4. ~~different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)~~ 
+    5. go through existing tool contributions with Elie (are there outdated tools?) 
+    6. Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
+    7. help / reference for contrib libraries [#943](https://github.com/processing/processing/issues/943) 
+* Done, almost done, or awaiting merge 
     * Merged: [PR #2705](https://github.com/processing/processing/pull/2705) 
         * ~~Modes and Tools can now be added, removed and updated without a restart.~~ 
         * ~~In the unlikely chance that this fails to happen without a restart (and this happens only in Windows), a restart button is displayed from which Processing restart automatically.~~ 
@@ -76,8 +75,11 @@
         * ~~Update manager does not show on startup~~ Merged: [PR #2636](https://github.com/processing/processing/pull/2636) 
         * ~~Status messages don't clear~~ Merged: [PR #2667](https://github.com/processing/processing/pull/2667) 
     * Almost done: 
-        * “starred” / “recommended” libraries [#2580](https://github.com/processing/processing/issues/2580).  This was changed to just going to use Processing icon for foundation libraries.
-        * different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581) 
+        * different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)
+        * fail more gracefully if no internet connection or a proxy server is in use [#2426](https://github.com/processing/processing/issues/2426) 
+    * Awaiting Merge:
+        * examples manager needed for books, courses, workshops [PR #2795](https://github.com/processing/processing/pull/2795)
+        * “starred” / “recommended” libraries [PR #2782](https://github.com/processing/processing/pull/2782).  This was changed to just going to use Processing icon for foundation libraries.
 
 ## Gal / Dan
 * Tweak mode outstanding issues
