@@ -19,7 +19,7 @@ Let's try the easy route first:
 [Protip: If you're using git 1.9 or above, you can optionally shallow clone repos using git's `--depth` option. The download size is reduced to ~50 MB (instead of the full 1.5 GB for the main repo). See [this link](http://stackoverflow.com/questions/6941889/is-git-clone-depth-1-shallow-clone-more-useful-than-it-makes-out) for more.
 
 ````
-git clone <your-repo's-git-url> --depth 1
+git clone https://github.com/processing/processing.git --depth 1
 ````
 Remember that the above command will fetch the history of just the latest commit instead of all the commits. A shallow clone is helpful if you're planning to submit a quick patch. Git 1.9 is relatively new, so you'll probably need to update your git installation before using this option.]
 
