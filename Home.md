@@ -1,5 +1,7 @@
 [[Build Instructions|Build-Instructions]]: How to build Processing on your favorite platform
 
+[[Repositories|Repositories]]: Explaining how and why the Processing source is spread across several repositories
+
 [[Library Overview|Library-Overview]]: How to create a Processing library
 * [[Library Basics|Library-Basics]]: The story of building a library, told with examples as parables
 * [[Library Guidelines|Library-Guidelines]]: Guidelines for developing a Processing library
