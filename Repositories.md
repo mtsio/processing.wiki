@@ -2,7 +2,7 @@
 
 Processing has been around a while, and it's gotten large and complex enough that managing it all in a single repository became unwieldy.  By spreading different portions of the source across multiple repos, we introduce some organizational complexity with the benefit (hopefully) that individual contributors maintain their sanity with logically grouped collections of code.
 
-If you want to contribute to the project (by logging issues or submitting pull requests), it's important to understand how these repos are organized.  Note especially that to build Processing from source, **you will need to clone more than one repository**.
+If you want to contribute to the project (by logging issues or submitting pull requests), it's important to understand how these repos are organized.
 
 This page lists all the Processing repos, and explains what they contain and how they interact.
 
