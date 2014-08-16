@@ -19,9 +19,9 @@
 
 ## Manindra / Dan
 * Outstanding items
-   * cntrl-space for code completion not working on mac: [2699](https://github.com/processing/processing/issues/2699)
+   * ~~cntrl-space for code completion not working on mac: [2699]~~(https://github.com/processing/processing/issues/2699)
    * **streamline code completion: [2681](https://github.com/processing/processing/issues/2681)**
-   * **massage real-time error checking timing: [2677](https://github.com/processing/processing/issues/2677)**
+   * ~~**massage real-time error checking timing: [2677](https://github.com/processing/processing/issues/2677)**~~
    * ~~shouldn't write sketch.properties unless it's a non-default mode [2531](https://github.com/processing/processing/issues/2531)~~
 * PDE X Robustness
    * ~~Code completion doesn't always work for local variables [exp#68](https://github.com/processing/processing-experimental/issues/68)~~
