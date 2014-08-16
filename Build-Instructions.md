@@ -18,6 +18,8 @@ Let's try the easy route first:
 
 * When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded.
 
+* Starting with 3.0a1, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside processing to build processing with examples.
+
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
 ```
 cd build
