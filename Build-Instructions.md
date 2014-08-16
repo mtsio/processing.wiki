@@ -16,6 +16,13 @@ Let's try the easy route first:
  * On the command line, `git clone https://github.com/processing/processing.git` 
  * From a GUI client, the URL is `https://github.com/processing/processing.git`. [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) should work, however these aren't tested and we only use the command line for development.
 
+[Protip: If you're using git 1.9 or above, you can optionally shallow clone repos using git's `--depth` option. The download size is reduced to ~50 MB (instead of the full 1.5 GB for the main repo). See [this link](http://stackoverflow.com/questions/6941889/is-git-clone-depth-1-shallow-clone-more-useful-than-it-makes-out) for more.
+
+````
+git clone <your-repo's-git-url> --depth 1
+````
+Remember that the above command will fetch the history of just the latest commit instead of all the commits. A shallow clone is helpful if you're planning to submit a quick patch. Git 1.9 is relatively new, so you'll probably need to update your git installation before using this option.]
+
 * When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded.
 
 * Starting with 3.0a1, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside processing to build processing with examples.
