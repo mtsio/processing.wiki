@@ -71,13 +71,13 @@ Now here's the part people usually don't figure out until it's too late - Do not
 
 It's a good practice to make changes in your fork in a separate branch. You can submit only ONE pull request per branch. So create a new branch for the bug-fix/feature-enhancement that you'd like to work on.
 
-Before creating a new branch, it's best to sync your fork and then create a new branch from the latest master branch. If you're not on the master branch, switch to it using:
+* Before creating a new branch, it's best to sync your fork and then create a new branch from the latest master branch. If you're not on the master branch, switch to it using:
 
 ````
 git checkout master
 ````
 
-To create a new branch, use: 
+* To create a new branch, use: 
 
 ````
 git branch bugfix-frameRate
@@ -86,10 +86,12 @@ git branch bugfix-frameRate
 
 
 **Side note:** We recommend naming branches using the following convention:
-* Branches that fix bugs are named bugfix-{description}, e.g. `bugfix-frameRate`
-* Branches that add features are named feature-{description}, e.g. `feature-frenchTranslation`
 
-Switch to the branch using: 
+1. Branches that fix bugs are named bugfix-{description}, e.g. `bugfix-frameRate`
+
+2. Branches that add features are named feature-{description}, e.g. `feature-frenchTranslation`
+
+* Switch to the branch using: 
 
 ````
 git checkout bugfix-frameRate
@@ -105,9 +107,9 @@ git checkout -b bugfix-frameRate
 
 ***
 
-Now comes the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
+* Now comes the part where you step up. Make those awesome fixes till you feel the bug's been taken care of (meaningful commit messages appreciated).
 
-Remember to push your changes in your branch to GitHub using: 
+* Remember to push your changes in your branch to GitHub using: 
 
 ````
 git push origin bugfix-frameRate
@@ -124,13 +126,13 @@ git push origin bugfix-frameRate
 
 ## Step 3: Submitting a Pull Request
 
-Ensure you've pushed the changes in your branch to GitHub. Go to your GitHub repo page and switch to `bugfix-frameRate` branch.
+* Ensure you've pushed the changes in your branch to GitHub. Go to your GitHub repo page and switch to `bugfix-frameRate` branch.
 
-You need to submit a PR from the `bugfix-frameRate` branch to processing's `master` branch. 
+* You need to submit a PR from the `bugfix-frameRate` branch to processing's `master` branch. 
 
-Click on the **Pull Request** button.
+* Click on the **Pull Request** button.
 
-Describe your PR thoroughly. Then press **Send Pull Request**. 
+* Describe your PR thoroughly. Then press **Send Pull Request**. 
 
 The project maintainers have other commitments as well, so they may not always be able to checkout your PR quickly. Please be patient and give them some time to go through it.
 
