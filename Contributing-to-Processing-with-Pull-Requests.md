@@ -1,10 +1,10 @@
 This tutorial will show you how to successfully contribute a bug-fix to Processing using GitHub's Pull Request workflow.
 
-You'll be typing git commands in the Terminal. Mac and Linux users have git pre-installed. Windows users can download git from [here](http://git-scm.com/downloads). Windows users must use the included git bash application. (seriously, don't use command prompt).
+You'll be typing git commands in the Terminal. Mac and Linux users may have git pre-installed. You can download git from [here](http://git-scm.com/downloads). Windows users must use the included git bash application. (seriously, don't use command prompt).
 
 The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial. Some good links to learn git basics are: [Link 1](http://git-scm.com/book/en/Getting-Started-Git-Basics), [Link 2](https://www.atlassian.com/git/tutorial/git-basics)
 
-Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can find them all [here](https://github.com/processing). You need to work with the repo to which you want to submit a bug fix.
+Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can know more about them in the [Repositories](https://github.com/processing/processing/wiki/Repositories) page. You need to work with the repo to which you want to submit a bug fix.
 
 Before starting, ensure that the bug has been reported in the **Issues** tab of the repo. Sometimes you may come across a bug which might not have been reported yet. **Open an issue for it, and then proceed with the bug fix.**
 
@@ -22,7 +22,7 @@ You can find your repo's git url on the repo page. The url looks like this: `htt
 
 ***
 
-**Protip:** If you're using git 1.9 or above, you can shallow clone repos using the `--depth` option. The download size is reduced to ~50 MB (instead of the full 1.5 GB for the main repo). See [this link](http://stackoverflow.com/questions/6941889/is-git-clone-depth-1-shallow-clone-more-useful-than-it-makes-out) for more.
+**Optional:** If you're using git 1.9 or above, you can optionally shallow clone repos using the `--depth` option. The download size is then greatly reduced. (~50 MB instead of the full 1.5 GB for the main repo). See [this link](http://stackoverflow.com/questions/6941889/is-git-clone-depth-1-shallow-clone-more-useful-than-it-makes-out) for more.
 
 ````
 git clone <your-repo's-git-url> --depth 1
