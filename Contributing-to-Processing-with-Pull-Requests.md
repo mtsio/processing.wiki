@@ -10,7 +10,7 @@ Before starting, ensure that the bug has been reported in the **Issues** tab of 
 
 ## Step 1: Setup your Processing Fork
 
-You'll make your changes in your own copy of the processing repo. Go to the processing GitHub repo and press the **Fork** button. Your fork should be ready in a few minutes. You need to download a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
+* You'll make your changes in your own copy of the processing repo. Go to the processing GitHub repo and press the **Fork** button. Your fork should be ready in a few minutes. You need to download a copy of your fork to your local machine (aka cloning your repo). In the terminal, type:
 
 ````
 git clone <your-repo's-git-url>
@@ -33,7 +33,7 @@ The above command will fetch the history of just the latest commit instead of al
 
 ### Syncing your Fork
 
-Use the following command to add **upstream** (original project repo) as a remote repo so that you can fetch the latest processing commits into your branch and keep your forked copy in sync.
+* Use the following command to add **upstream** (original project repo) as a remote repo so that you can fetch the latest processing commits into your branch and keep your forked copy in sync.
 
 ````
 git remote add upstream https://github.com/processing/processing.git
@@ -41,7 +41,7 @@ git remote add upstream https://github.com/processing/processing.git
 
 This will add the original processing repo as a remote repo named **upstream**. (Remote repositories are versions of your project that are hosted on the Internet or network somewhere.) If you've cloned processing-docs, use its url as the upstream url.
 
-To sync your fork to the latest commit in the processing repo, type:
+* To sync your fork to the latest commit in the processing repo, type:
 
 ````
 git fetch upstream
@@ -53,7 +53,7 @@ git merge upstream/master
 ````
 (merges the master branch of the processing repo with your current branch)
 
-Now your local copy of your fork has been synced. But the fork's copy is not updated on GitHub's servers yet. To do that, use:
+* Now your local copy of your fork has been synced. But the fork's copy is not updated on GitHub's servers yet. To do that, use:
 
 ````
 git push origin master
