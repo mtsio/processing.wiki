@@ -58,8 +58,8 @@
     4. ~~different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)~~ 
     5. go through existing tool contributions with Elie (are there outdated tools?) 
     6. Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
-    7. help / reference for contrib libraries [#943](https://github.com/processing/processing/issues/943) 
-* Done, almost done, or awaiting merge 
+    7. ~~help / reference for contrib libraries [#943](https://github.com/processing/processing/issues/943)~~ 
+* Done, or awaiting merge 
     * Merged: [PR #2705](https://github.com/processing/processing/pull/2705) 
         * ~~Modes and Tools can now be added, removed and updated without a restart.~~ 
         * ~~In the unlikely chance that this fails to happen without a restart (and this happens only in Windows), a restart button is displayed from which Processing restart automatically.~~ 
@@ -74,12 +74,14 @@
         * ~~Incorrect mode is selected in mode menu~~ Merged: [PR #2616](https://github.com/processing/processing/pull/2616) 
         * ~~Update manager does not show on startup~~ Merged: [PR #2636](https://github.com/processing/processing/pull/2636) 
         * ~~Status messages don't clear~~ Merged: [PR #2667](https://github.com/processing/processing/pull/2667) 
-    * Almost done: 
-        * different lists for different versions of processing [#2581](https://github.com/processing/processing/issues/2581)
-        * fail more gracefully if no internet connection or a proxy server is in use [#2426](https://github.com/processing/processing/issues/2426) 
+        * ~~Help>Environment and Help>Reference don't work in Windows~~ Merged: [PR #2657](https://github.com/processing/processing/pull/2657)
     * Awaiting Merge:
         * examples manager needed for books, courses, workshops [PR #2795](https://github.com/processing/processing/pull/2795)
         * “starred” / “recommended” libraries [PR #2782](https://github.com/processing/processing/pull/2782).  This was changed to just going to use Processing icon for foundation libraries.
+        * different lists for different versions of processing [PR #2746](https://github.com/processing/processing/pull/2746) 
+        * contributions managers show specific titles (like "Mode Manager") in the user's preferred language [PR #2777](https://github.com/processing/processing/pull/2777)
+        * fail more gracefully if no internet connection or a proxy server is in use [PR #2800](https://github.com/processing/processing/pull/2800) 
+        * help / reference for contrib libraries [PR #2804](https://github.com/processing/processing/pull/2804) 
 
 ## Gal / Dan
 * Tweak mode outstanding issues
