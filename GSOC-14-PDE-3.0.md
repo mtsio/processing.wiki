@@ -46,7 +46,7 @@
    * **Find and re-write more messages [47](https://github.com/processing/processing/issues/47)**
 
 ## Joel / Florian
-* **2.0 and 3.0 contributions [PR #2746](https://github.com/processing/processing/pull/2746)**
+* ~~2.0 and 3.0 contributions [PR #2746](https://github.com/processing/processing/pull/2746)~~
 * Small items
     * ~~list of open sketches in the menu (a la photoshop)~~ Merged: [PR #2551](https://github.com/processing/processing/pull/2551)
     * ~~add present mode (fullscreen) background color to preferences window #69~~ Merged: [PR #2568](https://github.com/processing/processing/pull/2568)
@@ -85,14 +85,17 @@
 
 ## Gal / Dan
 * Tweak mode outstanding issues
-    * **remove dependency on oscp5 [2730](https://github.com/processing/processing/issues/2730)**
+    * ~~remove dependency on oscp5 [2730](https://github.com/processing/processing/issues/2730)~~
+    * [2799](https://github.com/processing/processing/issues/2799)
 * ~~Tweak mode integration [exp#42](https://github.com/processing/processing-experimental/issues/42)~~
     * ~~tweak mode has to be an option (not by default)~~
     * ~~tweak mode will disable editor~~
     * ~~tweak mode will merge into the repo after PDE X does~~
     * ~~Interface process idea:~~
         * ~~Turn on/off tweaking (in Toolbar or Menu)~~
-* **Java2D PShape should work like P2D [1623](https://github.com/processing/processing/issues/1623), work mostly completed, please submit pull request**
+* ~~Java2D PShape should work like P2D [2756](https://github.com/processing/processing/pull/2756)~~
+    * [2783](https://github.com/processing/processing/issues/2783)
+    * [2784](https://github.com/processing/processing/issues/2784)
 
 ## Preprocessor
 * Antlr 4?
