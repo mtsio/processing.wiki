@@ -69,19 +69,36 @@
     * Merged: [PR #2637](https://github.com/processing/processing/pull/2637) 
         * ~~Show installed/available version~~ 
         * ~~post last release date w/ each library in the manager and website~~ 
+    * ~~fail more gracefully if no internet connection or a proxy server is in use~~ Merged: [PR #2800](https://github.com/processing/processing/pull/2800) 
+    * ~~examples manager needed for books, courses, workshops~~ Merged: [PR #2795](https://github.com/processing/processing/pull/2795)
+    * ~~“starred” / “recommended” libraries~~ Merged: [PR #2782](https://github.com/processing/processing/pull/2782).  This was changed to just going to use Processing icon for foundation libraries.
+    * ~~different lists for different versions of processing~~ Merged: [PR #2746](https://github.com/processing/processing/pull/2746) 
     * Some smaller fixes to contribution manager: 
         * ~~.properties file gets overwritten with contributions.txt~~ Merged: [PR #2608](https://github.com/processing/processing/pull/2608) 
         * ~~Incorrect mode is selected in mode menu~~ Merged: [PR #2616](https://github.com/processing/processing/pull/2616) 
         * ~~Update manager does not show on startup~~ Merged: [PR #2636](https://github.com/processing/processing/pull/2636) 
         * ~~Status messages don't clear~~ Merged: [PR #2667](https://github.com/processing/processing/pull/2667) 
-        * ~~Help>Environment and Help>Reference don't work in Windows~~ Merged: [PR #2657](https://github.com/processing/processing/pull/2657)
-    * Awaiting Merge:
-        * examples manager needed for books, courses, workshops [PR #2795](https://github.com/processing/processing/pull/2795)
-        * “starred” / “recommended” libraries [PR #2782](https://github.com/processing/processing/pull/2782).  This was changed to just going to use Processing icon for foundation libraries.
-        * different lists for different versions of processing [PR #2746](https://github.com/processing/processing/pull/2746) 
-        * contributions managers show specific titles (like "Mode Manager") in the user's preferred language [PR #2777](https://github.com/processing/processing/pull/2777)
-        * fail more gracefully if no internet connection or a proxy server is in use [PR #2800](https://github.com/processing/processing/pull/2800) 
-        * help / reference for contrib libraries [PR #2804](https://github.com/processing/processing/pull/2804) 
+        * ~~Help>Environment and Help>Reference don't work in Windows~~ Merged: [PR #2657](https://github.com/processing/processing/pull/2657) 
+        * ~~contributions managers show specific titles (like "Mode Manager") in the user's preferred language~~ Merged: [PR #2777](https://github.com/processing/processing/pull/2777)
+* Awaiting Merge:
+    * help / reference for contrib libraries [PR #2804](https://github.com/processing/processing/pull/2804)  
+* Post-GSOC Tasks: 
+    * Related to the Contributions Manager:
+        * ProgressMonitor continues to show after an exception is thrown when trying to install a contribution [#2798](https://github.com/processing/processing/issues/2798) 
+        * Prompt to install library before running a sketch if not already installed [#2566](https://github.com/processing/processing/issues/2566) 
+        * SOCKS proxy not working [2643](https://github.com/processing/processing/issues/2643)
+            * the current code that gets/sets the pref is in Preferences
+            * instead of current implementation, can we auto-detect proxy settings?
+            * old issue: [1476](https://github.com/processing/processing/issues/1476)
+            * Info about aetting up a proxy [here](http://www.catonmat.net/blog/linux-socks5-proxy)
+            * http://docs.oracle.com/javase/7/docs/technotes/guides/net/proxies.html
+            * http://docs.oracle.com/javase/1.5.0/docs/guide/net/proxies.html
+            * http://stackoverflow.com/questions/4933677/detecting-windows-ie-proxy-setting-using-java
+            * http://www.java2s.com/Code/Java/Network-Protocol/DetectProxySettingsforInternetConnection.htm 
+        * go through existing tool contributions with Elie (are there outdated tools?) 
+        * Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
+    * Auto brackets/quotes closing [processing/processing-experimental#60](https://github.com/processing/processing-experimental/issues/60)
+    * REPL in console [processing/processing-experimental#55](https://github.com/processing/processing-experimental/issues/55) : Work underway [here](https://github.com/joelmoniz/REPLmode).
 
 ## Gal / Dan
 * Tweak mode outstanding issues
@@ -124,22 +141,22 @@
 * IllegalArgumentException when clicking between editor windows [2530](https://github.com/processing/processing/issues/2530)
 * "String index out of range" error [1940](https://github.com/processing/processing/issues/1940)
 * closing the color selector makes things freeze (only Linux and Windows?) [2381](https://github.com/processing/processing/issues/2381)
-* SOCKS proxy not working [2643](https://github.com/processing/processing/issues/2643)
-    * the current code that gets/sets the pref is in Preferences
-    * instead of current implementation, can we auto-detect proxy settings?
-    * old issue: [1476](https://github.com/processing/processing/issues/1476)
-    * http://docs.oracle.com/javase/7/docs/technotes/guides/net/proxies.html
-    * http://docs.oracle.com/javase/1.5.0/docs/guide/net/proxies.html
-    * http://stackoverflow.com/questions/4933677/detecting-windows-ie-proxy-setting-using-java
-    * http://www.java2s.com/Code/Java/Network-Protocol/DetectProxySettingsforInternetConnection.htm
+* ~~SOCKS proxy not working [2643](https://github.com/processing/processing/issues/2643)~~
+    * ~~the current code that gets/sets the pref is in Preferences~~
+    * ~~instead of current implementation, can we auto-detect proxy settings?~~
+    * ~~old issue: [1476](https://github.com/processing/processing/issues/1476)~~
+    * ~~http://docs.oracle.com/javase/7/docs/technotes/guides/net/proxies.html~~
+    * ~~http://docs.oracle.com/javase/1.5.0/docs/guide/net/proxies.html~~
+    * ~~http://stackoverflow.com/questions/4933677/detecting-windows-ie-proxy-setting-using-java~~
+    * ~~http://www.java2s.com/Code/Java/Network-Protocol/DetectProxySettingsforInternetConnection.htm~~ Moved to Joel's list of post-GSOC work
 * problems with non-US keyboards and some shortcuts [2199](https://github.com/processing/processing/issues/2199)
 
 # Saving for later?
 
 ## Fantasy PDE X features (we likely won't get to these)
-* Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)
+* ~~Auto brackets/quotes closing [exp#60](https://github.com/processing/processing-experimental/issues/60)~~ Moved to Joel's list of post-GSOC work
 * Tracing tool? [exp#56](https://github.com/processing/processing-experimental/issues/56)
-* REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)
+* ~~REPL in console [exp#55](https://github.com/processing/processing-experimental/issues/55)~~ Moved to Joel's list of post-GSOC work
 * Line numbers
 
 
