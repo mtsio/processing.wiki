@@ -84,9 +84,10 @@
     * help / reference for contrib libraries [PR #2804](https://github.com/processing/processing/pull/2804)  
 * Post-GSOC Tasks: 
     * Related to the Contributions Manager:
-        * ProgressMonitor continues to show after an exception is thrown when trying to install a contribution [#2798](https://github.com/processing/processing/issues/2798) 
-        * Prompt to install library before running a sketch if not already installed [#2566](https://github.com/processing/processing/issues/2566) 
-        * SOCKS proxy not working [2643](https://github.com/processing/processing/issues/2643)
+        1. Prompt to install library before running a sketch if not already installed [#2566](https://github.com/processing/processing/issues/2566) 
+        2. ProgressMonitor continues to show after an exception is thrown when trying to install a contribution [#2798](https://github.com/processing/processing/issues/2798) 
+        3. Reduce scroll amount in Contributions Manager [#2189](https://github.com/processing/processing/issues/2189)
+        4. SOCKS proxy not working [2643](https://github.com/processing/processing/issues/2643)
             * the current code that gets/sets the pref is in Preferences
             * instead of current implementation, can we auto-detect proxy settings?
             * old issue: [1476](https://github.com/processing/processing/issues/1476)
@@ -95,8 +96,8 @@
             * http://docs.oracle.com/javase/1.5.0/docs/guide/net/proxies.html
             * http://stackoverflow.com/questions/4933677/detecting-windows-ie-proxy-setting-using-java
             * http://www.java2s.com/Code/Java/Network-Protocol/DetectProxySettingsforInternetConnection.htm 
-        * go through existing tool contributions with Elie (are there outdated tools?) 
-        * Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
+        5. Go through existing tool contributions with Elie (are there outdated tools?) 
+        6. Guidelines for modes [#1656](https://github.com/processing/processing/issues/1656) 
     * Auto brackets/quotes closing [processing/processing-experimental#60](https://github.com/processing/processing-experimental/issues/60)
     * REPL in console [processing/processing-experimental#55](https://github.com/processing/processing-experimental/issues/55) : Work underway [here](https://github.com/joelmoniz/REPLmode).
 
