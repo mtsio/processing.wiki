@@ -118,7 +118,7 @@ git push origin bugfix-frameRate
 ### Some things to keep in mind for a PR
 
 * Try to make the minimum required changes to fix the issue. If you've added any debugging code, etc remember to remove or comment them.
-* The PR must deal with ONE issue at a time only.
+* The PR should deal with one issue at a time only, unless two issue are so interlinked they must be fixed together.
 * Avoid unnecessary formatting or whitespace changes in other parts of the code. Be wary of auto-format options in your code editor which can cause wide scale formatting changes.
 * Adhere to Processing Code Style (coming soon).
 * Make sure Processing's ant build doesn't fail because of any changes you introduce.
@@ -136,7 +136,7 @@ git push origin bugfix-frameRate
 
 The project maintainers have other commitments as well, so they may not always be able to checkout your PR quickly. Please be patient and give them some time to go through it.
 
-Once they take a look at your PR, they may sometimes suggest additional changes. So you'll need to make those changes in your branch, and push those changes to your repo. Your PR will always include the latest changes in your branch, so you don't need to resubmit the PR.
+Once they take a look at your PR, they may sometimes suggest additional changes. So you'll need to make those changes in your branch, and push those changes to your repo. Your PR will always include the latest changes in your branch on GitHub, so you don't need to resubmit the PR.
 
 Once your changes have been accepted, a project maintainer will merge your pull request.
 
