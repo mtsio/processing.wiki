@@ -1,13 +1,13 @@
 # FAQ and Technical Information
 
-FAQ
+[[FAQ|FAQ]]: Frequently Asked Questions
 Common Error Messages
 Troubleshooting
 Supported Platforms
 Command Line
 Export Info and Tips
 Window Size and Full Screen
-Changes (1.x versus 2.x and more)
+[[Changes|Changes]]: Differences between 1.x versus 2.x
 Serial Issues
 OpenGL Issues
 
