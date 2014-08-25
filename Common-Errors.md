@@ -1,5 +1,5 @@
 unexpected token: something
-===========================
+---------------------------
 
 **Translation: I’m expecting a piece of code here that you forgot, most
 likely some punctuation, like a semi-colon, parentheses, curly bracket,
@@ -24,8 +24,8 @@ Correct:
 int val = 5; 
 ```
 
-Found one too many { characters without a } to match it.
-========================================================
+Found one too many { characters without a } to match it
+-------------------------------------------------------
 
 **Translation: You forgot to close a block of code, such as an if
 statement, a loop, a function, a class, etc.**
@@ -125,8 +125,8 @@ scenarios.
 myArray[0] = 10; // ERROR!  No array was declared.
 ```
 
-The variable "myVar" may be accessed here before having been definitely assigned a value.
-=========================================================================================
+The variable "myVar" may be accessed here before having been definitely assigned a value
+----------------------------------------------------------------------------------------
 
 **Translation: You declared the variable “myVar”, but you did not
 initialized it. You should give it a value first.**
@@ -157,7 +157,7 @@ myArray[0] = 10;
 ```
 
 java.lang.NullPointerException
-==============================
+------------------------------
 
 **Translation: I’ve encountered a variable whose value is null. I can’t
 work with this.**
@@ -253,8 +253,8 @@ void setup() {
 }
 ```
 
-Type "Thing" was not found.
-===========================
+Type "Thing" was not found
+--------------------------
 
 **Translation: You are trying to declare a variable of type Thing, but I
 don’t know what a Thing is.**
@@ -309,7 +309,7 @@ void setup() {
 ```
 
 Perhaps you wanted the overloaded version "type function(type \$1, type \$2, . . .);" instead?
-==============================================================================================
+----------------------------------------------------------------------------------------------
 
 **Translation: You are calling a function incorrectly, but I think I
 know what you mean to say. Did you want call this function with these
@@ -333,8 +333,8 @@ have the right number of arguments, but the wrong type.
 ellipse(100,100,50,"Wrong Type of Argument");   // ERROR!  ellipse() can not take a String!
 ```
 
-“No method named "fnction" was found in type "Temporary\_9938\_7597". However, there is an accessible method "function" whose name closely matches the name "fnction".
-======================================================================================================================================================================
+“No method named "fnction" was found in type "Temporary\_9938\_7597". However, there is an accessible method "function" whose name closely matches the name "fnction"
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Translation: You are calling a function I’ve never heard of, however,
 I think I know what you want to say since there is a function I have
@@ -347,8 +347,8 @@ typo in a function’s name.
 elipse(100,100,50,50);  // ERROR!  You’ve got the right number of arguments, but you spelled “ellipse” incorrectly.
 ```
 
-No accessible method with signature "function(type, type, . . .)" was found in type "Temporary\_3018\_2848".
-============================================================================================================
+No accessible method with signature "function(type, type, . . .)" was found in type "Temporary\_3018\_2848"
+-----------------------------------------------------------------------------------------------------------
 
 **Translation: You are calling a function that I’ve never heard of. I
 have no idea what you are talking about!**
@@ -368,7 +368,7 @@ video.turnPurple();   // ERROR!  There is no function called turnPurple() in the
 ```
 
 java.lang.ArrayIndexOutOfBoundsException: \#\#
-==============================================
+----------------------------------------------
 
 **Translation: You tried to access an element of an array that doesn’t
 exist.**
