@@ -1,3 +1,18 @@
+# FAQ and Technical Information
+
+FAQ
+Common Error Messages
+Troubleshooting
+Supported Platforms
+Command Line
+Export Info and Tips
+Window Size and Full Screen
+Changes (1.x versus 2.x and more)
+Serial Issues
+OpenGL Issues
+
+# Contribute
+
 [[Build Instructions|Build-Instructions]]: How to build Processing on your favorite platform
 
 [[Repositories|Repositories]]: Explaining how and why the Processing source is spread across several repositories
