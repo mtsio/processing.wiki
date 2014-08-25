@@ -1,7 +1,7 @@
 # FAQ and Technical Information
 
 [[FAQ|FAQ]]: Frequently Asked Questions
-Common Error Messages
+[[Common Error Messages|Common-Error-Messages]]: TC
 Troubleshooting
 Supported Platforms
 Command Line
