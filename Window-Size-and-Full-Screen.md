@@ -35,7 +35,7 @@ Running at Full Screen
 
 Just use Sketch → Present and your sketch will run in Full Screen mode.
 
-## The displayWidth and displayHeight variables
+#### The displayWidth and displayHeight variables
 
 The `displayWidth` and `displayHeight` variables contain the width and
 height of the screen where the sketch was launched. So to run a sketch
