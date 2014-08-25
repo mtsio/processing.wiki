@@ -1,10 +1,10 @@
 # FAQ and Technical Information
 
-[[FAQ|FAQ]]: Frequently Asked Questions
-[[Common Error Messages|Common-Error-Messages]]: TC
-Troubleshooting
-Supported Platforms
-Command Line
+[[FAQ|FAQ]]: Frequently asked questions
+[[Common Errors|Common-Errors]]: Frequent error messages explained
+[[Troubleshooting|Troubleshooting]]: Having a problem? Check here.
+[[Supported Platforms|Supported-Platforms]]: Notes from the PRTAQAC
+[[Command Line|Command-Line]]: Command line support notes
 Export Info and Tips
 Window Size and Full Screen
 [[Changes|Changes]]: Differences between 1.x versus 2.x
