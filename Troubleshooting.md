@@ -29,13 +29,16 @@ doesn't cover everything, but it will get better with time.
 If you don't find your bug, enter it as a new bug in the database, this
 will help us keep track of the issue.
 
-When reporting please include information about:
+When reporting please include information about
 
-1.  the revision number (eg. 2.2.1)
-2.  the operating system you're using (be specific: Windows 7, Mac, Ubuntu 14.04, etc.), and
+1.  the revision number (i.e. 1.5.1)
+2.  the operating system you're using (Windows, Mac, Linux, etc.), and
     on what kind of hardware
-3.  a copy of the smallest possible piece of code that will produce the error you're having trouble with
-4.  details of the error, either the red spew that you see in the console, or the last few lines from the files stdout.txt or  stderr.txt from the 'lib' folder.
+3.  a copy of the smallest possible piece of code that will produce the
+    error you're having trouble with
+4.  details of the error, either the red spew that you see in the
+    console, or the last few lines from the files stdout.txt or
+    stderr.txt from the 'lib' folder.
 
 For stranger errors during compile time, you can also look inside the
 build folder which contains an intermediate (translated into Java)
@@ -159,7 +162,7 @@ void setup {
     starting (or when changing the smooth level with
     *smooth()*/*noSmooth()*) that looks like:
 
-`2012-03-27 16:25:12.317 java[5741:1707] invalid drawable''. `
+`2012-03-27 16:25:12.317 java[5741:1707] invalid drawable''. `
 
 This is [an issue with Apple's Java
 plugin](http://lwjgl.org/forum/index.php?topic=4460.new) which seems to
@@ -168,8 +171,8 @@ have no effect.
 -   As of a recent (2012) update, Apple's joyless Java implementation
     now reports
 
-`java[15074] <Error>: CGContextGetCTM: invalid context 0x0`\
-`java[15074] <Error>: CGContextSetBaseCTM: invalid context 0x0`
+`java[15074] <Error>: CGContextGetCTM: invalid context 0x0`\
+`java[15074] <Error>: CGContextSetBaseCTM: invalid context 0x0`
 
 several times when using Processing, starting a sketch, etc. It appears
 to be an Apple bug that arrived with a recent Java update or the OS X
@@ -256,7 +259,7 @@ aren't allowed to do things like the following:
 
 #### Other Common Problems
 
--   Another common problem is placing images or files into them main part of the sketch
+-   Another common problem is placing images or files into the sketch
     folder by hand, rather than placing them in the data folder (or
     using "Add File..." to do so automatically). This will work from the
     PDE, but on export, the files won't be in included with your sketch
@@ -273,9 +276,8 @@ aren't allowed to do things like the following:
 
 -   Your browser may be using an old version of an applet. Unfortunately
     it's often difficult to get your browser to flush its cache. You may
-    need to quit all instances of the browser, use [alt-reload (or ctrl
-    or shift or option, who knows)](https://en.wikipedia.org/wiki/Wikipedia:Clear_your_cache)
-    to get the new version to show up. On
+    need to quit all instances of the browser, use alt-reload (or ctrl
+    or shift or option, who knows) to get the new version to show up. On
     Windows, clicking the Java coffee cup at the right of the task bar
     can bring up a control panel that will let you flush the Java cache
     too. This is different across all platforms, but if someone wants to
@@ -326,20 +328,20 @@ you'll get error messages.
 If this message appears after you hit Run, then you're trying to use
 more memory than the machine has installed:
 
-`Error occurred during initialization of VM`\
-`Could not reserve enough space for object heap`
+`Error occurred during initialization of VM`\
+`Could not reserve enough space for object heap`
 
 The following messages mean that you're trying to use more memory than
 the Operating System allows (regardless of how much RAM you have):
 
-`Invalid maximum heap size: -Xmx5000m`\
-`Could not create the Java virtual machine.`
+`Invalid maximum heap size: -Xmx5000m`\
+`Could not create the Java virtual machine.`
 
-`Invalid maximum heap size: -Xmx5g`\
-`The specified size exceeds the maximum representable size.`\
-`Could not create the Java virtual machine.`
+`Invalid maximum heap size: -Xmx5g`\
+`The specified size exceeds the maximum representable size.`\
+`Could not create the Java virtual machine.`
 
-On Windows with 1G of RAM, the limit seems to be in the neighbourhood of
+On Windows with 1G of RAM, the limit seems to be in the neighborhood of
 1.5GB. Mac OS X and Linux seem to allow up to just shy of 4GB, depending
 on how much RAM you have installed. Usually you can allocate almost 50%
 more RAM than you have installed. i.e. for a machine with 1 GB of
@@ -365,16 +367,16 @@ be more clever about how to deal with the limitations.
 To check the amount of memory that's used so far, or how much is
 available, use Java's Runtime object:
 
-`// The amount of memory allocated so far (usually the -Xms setting)`\
-`long allocated = Runtime.getRuntime().totalMemory();`
+`// The amount of memory allocated so far (usually the -Xms setting)`\
+`long allocated = Runtime.getRuntime().totalMemory();`
 
-`// Free memory out of the amount allocated (value above minus used)`\
-`long free = Runtime.getRuntime().freeMemory();`
+`// Free memory out of the amount allocated (value above minus used)`\
+`long free = Runtime.getRuntime().freeMemory();`
 
-`// The maximum amount of memory that can eventually be consumed`\
-`// by this application. This is the value set by the Preferences`\
-`// dialog box to increase the memory settings for an application.`\
-`long maximum = Runtime.getRuntime().maxMemory();`
+`// The maximum amount of memory that can eventually be consumed`\
+`// by this application. This is the value set by the Preferences`\
+`// dialog box to increase the memory settings for an application.`\
+`long maximum = Runtime.getRuntime().maxMemory();`
 
 There are also some known bugs that eat memory that can be found in the
 [bugs](http://dev.processing.org/bugs/) database.
@@ -430,7 +432,7 @@ println(hell + "o" == HELLO);
 It no longer works. Same for strings coming from an external source
 (file, Internet, etc.).
 
-### Why does 2 / 5 = 0 instead of 0.4?
+=== Why does 2 / 5 = 0 instead of 0.4? ===
 
 The result of dividing two integers will always be another integer:
 
@@ -478,9 +480,6 @@ float y = 2.0 / 5.0;
 and because floats are being used on the right hand side, the result
 will be a float, even before it gets to the left hand side.
 
-So what if you already have two ints, a and b, and want to to divide to get a float? The answer is similar to the situation with constants: make one into a float and divide:
-
-
 ### Number Trouble (NaN and Infinity)
 
 NaN is shorthand for "Not a number", which means the result of a
@@ -500,7 +499,7 @@ that is simply '0'. Which means that fill(color(0, 0, 0, 0)) is the same
 as fill(0), which is...black. This is a problem of 'color' not being a
 real type, but just an int, plus the fact that we overload fill() to use
 both int/color for a color, and also an int for a gray. Since this is
-unlikely to be fixed any time soon (if ever), there are multiple
+unlikely to be fixed anytime soon (if ever), there are multiple
 workarounds that you can use:
 
 -   use fill(0, 0, 0, 0)
@@ -553,7 +552,7 @@ void keyPressed() {
     Processing. As of the 2.0 releases, Processing supports Java 1.6. A
     message like
 
-`java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 51.0)`
+`java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 51.0)`
 
 means that the code was compiled for Java 1.7, which is not currently
 used with Processing.
@@ -609,7 +608,7 @@ used with Processing.
 
 -   On Mac OS X, the error message:
 
-`## Component Manager: attempting to find symbols in a component alias of type (regR/carP/x!bt)`
+`## Component Manager: attempting to find symbols in a component alias of type (regR/carP/x!bt)`
 
 is not something from Processing, it is a bug in Roxio Toast 5.2's Video
 CD Support extension. To suppress the messages, move "Toast Video CD
@@ -625,17 +624,21 @@ Video CD work).
 
 -   PSound has been removed as of release 0112. Getting sound to work
     with Java is a total headache, and therefore something better left
-    to a [library](http://processing.org/reference/libraries/index.html). We
+    to a
+    [library](http://processing.org/reference/libraries/index.html). We
     recommend using the Minim library.
 
 -   As of release 0116, Processing sketches have a default frameRate
     setting of 60. This prevents sketches from needlessly running too
     fast and throttling the CPU. However, this is only the "maximum"
-    frame rate; if a lot of computation is in the code, the sketch will
+    frame rate, if a lot of computation is in the code, the sketch will
     attempt to use as much CPU as is available. On Windows, this can
     sometimes cause audio hiccups when an MP3 player is running at the
-    same time, or another application is trying to do something simultaneously.
-    To fix the issue, you may have to set the frameRate() lower.
+    same time, or another application is trying to do something
+    simultaneously. To fix the audio issue, add a delay(5) or delay(10)
+    to your code, which will give five or ten milliseconds to other
+    applications so they can breathe. For other applications, you may
+    have to set the frameRate() lower, or use a longer delay().
 
 -   If your sketch is based on "Java mode", where you explicitly say
     that the class extends PApplet, then the preprocessor assumes that
@@ -697,14 +700,14 @@ Some things are out of our control, or not actually bugs...
 
 -   An error that reads something like
 
-`2005-05-19 14:20:44.209 java[875] _initWithWindowNumber: error creating graphics ctxt object for ctxt:72059, window:26969 `
+`2005-05-19 14:20:44.209 java[875] _initWithWindowNumber: error creating graphics ctxt object for ctxt:72059, window:26969 `
 
 is a known bug in Apple's Java implementation. ([Bug
 53](http://dev.processing.org/bugs/show_bug.cgi?id=53))
 
 -   Sometimes something like the following will come up:
 
-`*** malloc[438]: Deallocation of a pointer not malloced: 0xffffffff; This could be a double free(), or free() called with the middle of an allocated block; Try setting environment variable MallocHelp to see tools to help debug`
+`*** malloc[438]: Deallocation of a pointer not malloced: 0xffffffff; This could be a double free(), or free() called with the middle of an allocated block; Try setting environment variable MallocHelp to see tools to help debug`
 
 it seems to be a bug in Apple's OS X Java. It doesn't appear to hurt
 anything but there also doesn't appear to be anything we can do to fix
@@ -714,7 +717,7 @@ it. ([Bug 52](http://dev.processing.org/bugs/show_bug.cgi?id=52))
 
 -   The following message (or messages like it) on startup:
 
-`Warning: Cannot convert string "-b&h-lucida-medium-r-normal-sans-*-140-*-*-p-*-iso8859-1" to type FontStruct. `
+`Warning: Cannot convert string "-b&h-lucida-medium-r-normal-sans-*-140-*-*-p-*-iso8859-1" to type FontStruct. `
 
 This is just a Java issue, but doesn't seem to affect anything.
 
@@ -724,11 +727,26 @@ This section is incomplete, but contains some links to the bug
 database's Greatest Hits collection.
 
 The current [list of known
-issues](http://github.com/processing/processing/issues). These are the
+issues](http://code.google.com/p/processing/issues/list). These are the
 things that are on our radar to be fixed. (That list does not include
 feature requests or things slated for a much later release). And of
 course, if these and others give you a burr in the saddle, join us and
 help!
+
+-   Sketches that size(..., OPENGL) and do not clear the background on
+    each frame can cause major flickering or problems when the screen
+    clears anyway. There are several possible solutions:
+
+1.  You may need to disable the default 2x smoothing by using
+    hint(DISABLE\_OPENGL\_2X\_SMOOTH).
+2.  Update the drivers for your graphics card.
+3.  Get a decent graphics card — the OpenGL renderer is for advanced
+    use, we don't support using it with cheaper built-in graphics
+    hardware like the Intel GMA 950.
+4.  If you're running Windows Vista, try disabling the Aero theme.
+
+This flickering issue is being tracked
+[here](http://code.google.com/p/processing/issues/detail?id=146).
 
 -   With P2D, P3D, and OPENGL, series of connected lines (such as the
     stroke around a polygon, triangle, or ellipse) produce unattractive
@@ -759,4 +777,6 @@ help!
     weird to understand ([Issue
     18](http://code.google.com/p/processing/issues/detail?id=18))
 
--   Lots of little UI things.
+-   Lots of little UI things like proper key shortcuts ([Issue
+    12](http://code.google.com/p/processing/issues/detail?id=12) and
+    many others)
