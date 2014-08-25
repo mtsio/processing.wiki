@@ -21,6 +21,8 @@
 
 ## Contribute
 
+[[Report Bugs|Report-Bugs]]: Please let us know if something isn't working
+
 [[Build Instructions|Build-Instructions]]: How to build Processing on your favorite platform
 
 [[Repositories|Repositories]]: Explaining how and why the Processing source is spread across several repositories
