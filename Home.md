@@ -1,4 +1,4 @@
-# FAQ and Technical Information
+## FAQ and Technical Information
 
 [[FAQ|FAQ]]: Frequently asked questions
 
@@ -21,7 +21,7 @@
 [[OpenGL Issues|OpenGL-Issues]]: Troubleshooting OpenGL
 
 
-# Contribute
+## Contribute
 
 [[Build Instructions|Build-Instructions]]: How to build Processing on your favorite platform
 
