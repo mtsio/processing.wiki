@@ -8,7 +8,7 @@ Problems with the web site (processing.org), examples, and reference pages shoul
 
 Problems with the Processing software itself (including IDE and renderer) should be reported to [https://github.com/processing/processing/issues?state=open the processing/processing repository].
 
-For all other issues, visit [https://github.com/processing Processing on GitHub] and look for the appropriate repository. Make sure the problem has to do with Processing and not a third-party library or a [[Sister Projects|sister project]].
+For all other issues, visit [https://github.com/processing Processing on GitHub] and look for the appropriate repository. Make sure the problem has to do with Processing and not a third-party library or application.
 
 == How to be Helpful ==
 
