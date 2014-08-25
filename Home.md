@@ -5,6 +5,8 @@
 [[Common Errors|Common-Errors]]: Frequent error messages explained
 
 [[Troubleshooting|Troubleshooting]]: Having a problem? Check here.
+* [[Serial Issues|Serial-Issues]]: Troubleshooting the Serial library
+* [[OpenGL Issues|OpenGL-Issues]]: Troubleshooting OpenGL
 
 [[Supported Platforms|Supported-Platforms]]: Notes from the PRTAQAC
 
@@ -15,10 +17,6 @@
 [[Window Size and Full Screen|Window-Size-and-Full-Screen]]: TC
 
 [[Changes|Changes]]: Differences between 1.x versus 2.x
-
-[[Serial Issues|Serial-Issues]]: Troubleshooting the Serial library
-
-[[OpenGL Issues|OpenGL-Issues]]: Troubleshooting OpenGL
 
 
 ## Contribute
