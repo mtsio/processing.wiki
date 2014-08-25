@@ -35,7 +35,7 @@ Running at Full Screen
 
 Just use Sketch → Present and your sketch will run in Full Screen mode.
 
-### The displayWidth and displayHeight variables
+## The displayWidth and displayHeight variables
 
 The `displayWidth` and `displayHeight` variables contain the width and
 height of the screen where the sketch was launched. So to run a sketch
@@ -59,7 +59,7 @@ In Processing 1.x, an undocumented feature was the presence of
 they don't fit with the rest of the API (plus they use a class that's
 not available on Android) so we've removed them.
 
-### The sketchFullScreen() method
+## The sketchFullScreen() method
 
 Adding this method to your code will automatically start your sketch in
 full screen mode, without having to use Sketch → Present.
@@ -73,14 +73,14 @@ boolean sketchFullScreen() {
 By using this mode, Processing doesn't have to guess whether you're
 going to run full screen, which can simplify things a little.
 
-### Full Screen Exclusive Mode
+## Full Screen Exclusive Mode
 
 Full Screen Exclusive Mode (FSEM) has been removed in 2.0. It was prone
 to causing bugs and we instead added code (from Hansi Raber, thank you!)
 to hide the menu bar on Mac OS X so that full screen could be achieved
 without FSEM. If you don't know what this means, you can
 
-### Disabling Full Screen Mode
+## Disabling Full Screen Mode
 
 You can use the Java method `frame.setSize(w, h)` to change the size of
 the window, even one that has started at full screen. However, this
@@ -103,7 +103,7 @@ OpenGL), using a single sketch across multiple displays may cause it to
 run more slowly. This depends on the graphics card, drivers, etc. and is
 out of our control.
 
-### “Run sketches on display” option in Preferences
+## “Run sketches on display” option in Preferences
 
 A new option has been added to the Preferences window that sets the
 display where sketches are initially placed. As usual, if the sketch
@@ -118,7 +118,7 @@ For the technically inclined, this is implemented by using the
 `--full-screen` and `--display=N` command line parameters for
 [PApplet](http://processing.googlecode.com/svn/trunk/processing/build/javadoc/core/processing/core/PApplet.html).
 
-### Running a sketch across multiple displays
+## Running a sketch across multiple displays
 
 If you want Present to to use multiple monitors set your size() command
 to specify the full width and height of the available displays. This can
@@ -128,7 +128,7 @@ implement this automatically, because there are an infinite number of
 ways that it can go wrong (which would lead to a similarly infinite
 stream of bug reports).
 
-### sketchWidth() and sketchHeight() methods
+## sketchWidth() and sketchHeight() methods
 
 Similar to what's happening on [Android](Android "wikilink"), it's often
 better to simply add methods to your sketch that return the sketch width
