@@ -56,7 +56,7 @@ void setup() {
 ```
 
 No accessible field named "myVar" was found in type "Temporary\_7665\_1082”
-===========================================================================
+---------------------------------------------------------------------------
 
 **Translation: I don’t know about the variable “myVar.” It’s not
 declared anywhere I can see.**
