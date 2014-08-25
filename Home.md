@@ -1,15 +1,25 @@
 # FAQ and Technical Information
 
 [[FAQ|FAQ]]: Frequently asked questions
+
 [[Common Errors|Common-Errors]]: Frequent error messages explained
+
 [[Troubleshooting|Troubleshooting]]: Having a problem? Check here.
+
 [[Supported Platforms|Supported-Platforms]]: Notes from the PRTAQAC
+
 [[Command Line|Command-Line]]: Command line support notes
-Export Info and Tips
-Window Size and Full Screen
+
+[[Export Info and Tips|Export-Info-and-Tips]]: Application export and present mode
+
+[[Window Size and Full Screen|Window-Size-and-Full-Screen]]: TC
+
 [[Changes|Changes]]: Differences between 1.x versus 2.x
-Serial Issues
-OpenGL Issues
+
+[[Serial Issues|Serial-Issues]]: Troubleshooting the Serial library
+
+[[OpenGL Issues|OpenGL-Issues]]: Troubleshooting OpenGL
+
 
 # Contribute
 
