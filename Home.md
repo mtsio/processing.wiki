@@ -14,7 +14,7 @@
 
 [[Export Info and Tips|Export-Info-and-Tips]]: Application export and present mode
 
-[[Window Size and Full Screen|Window-Size-and-Full-Screen]]: TC
+[[Window Size and Full Screen|Window-Size-and-Full-Screen]]: Resizing, full screen, multiple monitors
 
 [[Changes|Changes]]: Differences between 1.x versus 2.x
 
