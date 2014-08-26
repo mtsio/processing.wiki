@@ -1,4 +1,4 @@
-## FAQ and Technical Information
+### FAQ and Technical Information
 
 [[FAQ|FAQ]]: Frequently asked questions
 
@@ -19,7 +19,7 @@
 [[Changes|Changes]]: Differences between 1.x versus 2.x
 
 
-## Contribute
+### Contribute
 
 [[Report Bugs|Report-Bugs]]: Please let us know if something isn't working
 
