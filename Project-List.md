@@ -88,7 +88,7 @@ There are a number of smaller projects that could be handled by someone who does
 ### Other Quickies
 
 * Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
-* Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.
+* ~~Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.~~ The Python Mode is available through the Mode Manager in the PDE.
 
 ## Projects in Progress
 
