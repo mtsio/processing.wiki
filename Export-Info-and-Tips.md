@@ -110,13 +110,13 @@ frame.setIconImage((Image) icon.getNative());
     lib folder and any .dll files or whatever) should be left intact
     otherwise the application will not work.
 
--   If you just want an executable jar file, export as an applet.
+-   ~~If you just want an executable jar file, export as an applet.
     Executable jar files will not work if you're using libraries or a
     code folder because the path information will not be properly set,
-    and the additional library jars won't be referenced.
+    and the additional library jars won't be referenced.~~
 
 -   Library writers can now specify what files to export for each
-    platform, see the updated libraries/howto.txt for more information.
+    platform, see the [[Library-Basics]] page for more information.
 
 -   Your current memory settings will be exported with the application.
     If you've set outrageous memory requirements, you might want to undo
