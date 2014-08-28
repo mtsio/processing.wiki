@@ -154,6 +154,6 @@ void keyPressed() {
     application.
 
 -   To make a sketch run with a window the size of the screen, use
-    size(screen.width, screen.height). The "screen" variable will be
-    initialized with the width and height of your main display (your
-    default monitor).
+    `size(displayWidth, displayHeight)`. These variables will be
+    initialized with the width and height of the display selected
+    in the preferences.
