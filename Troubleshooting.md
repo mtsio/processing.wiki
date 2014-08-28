@@ -195,21 +195,23 @@ Platforms](Supported Platforms "wikilink") for additional notes.
 
 Read the [Changes](Changes "wikilink") section of the reference.
 
-### Export and Browser Troubles
+### Export Troubles
 
-As of 2.0 alpha 7, we're starting to remove support for applets, in part
+<!-- As of 2.0 alpha 7, we're starting to remove support for applets, in part
 because of some of the issues below. See the
 [Changes](Changes "wikilink") section for more details, and this section
 will be removed soon.
 
 Sketches (applets) often have trouble once exported that will cause
-errors in a browser.
+errors in a browser. -->
 
 To figure out what your problem is, you should first check the Java (not
 JavaScript!) console. On Windows, right-click the coffee cup at the
 right of the task bar, and select "Open Console". On Mac OS X, go to
 Applications → Utilities → Console.app and see what the last few error
 messages were.
+
+<!--
 
 #### Flicker
 
@@ -256,6 +258,7 @@ aren't allowed to do things like the following:
 -   Applets are also not allowed to do things like capture video or
     audio. You don't want a malicious applet that turns on your webcam
     and starts sending things back to their server.
+-->
 
 #### Other Common Problems
 
@@ -274,7 +277,7 @@ aren't allowed to do things like the following:
     not even visible (the default on Windows), so you don't know whether
     it's upper or lower case.
 
--   Your browser may be using an old version of an applet. Unfortunately
+<!-- -   Your browser may be using an old version of an applet. Unfortunately
     it's often difficult to get your browser to flush its cache. You may
     need to quit all instances of the browser, use alt-reload (or ctrl
     or shift or option, who knows) to get the new version to show up. On
@@ -300,6 +303,7 @@ Some libraries simply don't work with the Web (at least not for now):
     Web.~~ As of release 0115, it's possible to play back movies via the
     Web, however you still cannot capture video without a signed applet
     (see above).
+-->
 
 ### Out Of Memory Errors (java.lang.OutOfMemoryError)
 
@@ -432,7 +436,7 @@ println(hell + "o" == HELLO);
 It no longer works. Same for strings coming from an external source
 (file, Internet, etc.).
 
-=== Why does 2 / 5 = 0 instead of 0.4? ===
+### Why does 2 / 5 = 0 instead of 0.4?
 
 The result of dividing two integers will always be another integer:
 
@@ -723,11 +727,13 @@ This is just a Java issue, but doesn't seem to affect anything.
 
 ### Known Issues
 
+<!-- The links to google code are outdated. -->
+
 This section is incomplete, but contains some links to the bug
 database's Greatest Hits collection.
 
 The current [list of known
-issues](http://code.google.com/p/processing/issues/list). These are the
+issues](https://github.com/processing/processing/issues). These are the
 things that are on our radar to be fixed. (That list does not include
 feature requests or things slated for a much later release). And of
 course, if these and others give you a burr in the saddle, join us and
@@ -745,7 +751,7 @@ help!
     hardware like the Intel GMA 950.
 4.  If you're running Windows Vista, try disabling the Aero theme.
 
-This flickering issue is being tracked
+<!-- This flickering issue is being tracked
 [here](http://code.google.com/p/processing/issues/detail?id=146).
 
 -   With P2D, P3D, and OPENGL, series of connected lines (such as the
@@ -775,8 +781,8 @@ This flickering issue is being tracked
 
 -   Error messages after you hit Run are often too long to read or too
     weird to understand ([Issue
-    18](http://code.google.com/p/processing/issues/detail?id=18))
+    18](http://code.google.com/p/processing/issues/detail?id=18)) 
 
 -   Lots of little UI things like proper key shortcuts ([Issue
     12](http://code.google.com/p/processing/issues/detail?id=12) and
-    many others)
+    many others) -->
