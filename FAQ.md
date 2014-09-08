@@ -22,7 +22,7 @@ To learn the Processing language, we recommend you try a few of the built-in exa
 
 When using the examples (or trying someone else's code), if you run across a function that you're not familiar with, highlight the word, right-click (ctrl-click on the mac), and select "Find in Reference" to open the reference page for that keyword. This can be helpful for understanding how programs work.
 
-If you're stuck or want to talk about your work, head over to the [discourse](http://processing.org/discourse/) section of the site to find open minds and helpful peers.
+If you're stuck or want to talk about your work, head over to the [forum](http://forum.processing.org) section of the site to find open minds and helpful peers.
 
 #### I downloaded a new version and my code no longer works!
 
