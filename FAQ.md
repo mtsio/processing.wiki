@@ -46,7 +46,7 @@ The Processing development environment is released as open source under the GPL.
 
 The source code is stored in this [github repository](http://github.com/processing/processing), and more information about its use can be found here.
 
-We need help! Having shared all the code and made it available for free, doesn't it just make you want to pitch in and help? We have too much work to do and can't keep up with things. We love to see bug fixes, new libraries, etc. If you're interested, contact us via the [discourse](http://www.processing.org/discourse/) section of the site.
+We need help! Having shared all the code and made it available for free, doesn't it just make you want to pitch in and help? We have too much work to do and can't keep up with things. We love to see bug fixes, new libraries, etc. If you're interested, contact us via the [Forum](http://forum.processing.org) section of the site.
 
 The source code for the libraries is also included with the Processing software itself, should you want to modify them for your own use. If you want to modify the library for your own use, you can include the .java file as part of your sketch. Just be sure to remove the "package processing.xx;" line at the beginning. The Processing environment does not allow packages.
 
