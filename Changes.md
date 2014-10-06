@@ -18,31 +18,8 @@ been fixed. If you don't want to download first, you can read the most
 recent version
 [here](https://github.com/processing/processing/blob/master/build/shared/revisions.txt).
 
-Upcoming changes in Processing 2.0 (revision 0198+)
----------------------------------------------------
-
-As of June 18, 2011, we're making major changes in advance of Processing
-2.0, which we would like to release in late summer or early fall. **As a
-result of these changes, using current builds straight from SVN is going
-to be messy!** If you want something more normal, check out a specific
-tagged release, i.e. processing-1.5.1, instead of using the trunk.
-
-### Versions
-
-We will be doing a series of "alpha" releases as we prepare for 2.0.
-Alpha means unstable and that function names and APIs will continue to
-change (mostly in PShape, XML, and other new bits like JSON and Table).
-It might be a bit like driving a sports car but with the hood removed
-and one of the tires might occasionally blow out. We recommend using
-these releases if you're not going to whine about quirks and having to
-update code along the way (we just gave you a god-damned sports car, for
-chrissake).
-
-Sorry, where was I? Right, beta releases. After the alpha releases will
-be "beta", which means the APIs will stop changing, but the bugs might
-still be around. You'll have a proper set of tires and a hood, but you
-might still need a coat of paint and a radio. With any luck, the
-software will be better than my car analogies.
+Changes in Processing 2.0
+-------------------------
 
 ### The Big Stuff
 
@@ -146,6 +123,30 @@ supported, and not officially part of the Processing API.
     32- or 64-bit download to run in that mode. Using 32-bit on a 64-bit
     Linux machine may require installation of some compatibility
     libraries for your distribution.
+
+- Removed all imports that aren't covered in the Processing reference. 
+  If you use java.awt, java.util, or other classes in your sketch, you
+  will need to add an import line to the beginning of your sketch.
+
+  Only the classes that are covered in the reference (HashMap, ArrayList, 
+  and some others) are now imported by default. This has been done to improve
+  overall cross-platform parity and to avoid users unknowingly adding 
+  Java classes, and then the sadness that comes when switching to Android
+  or JavaScript modes. 
+
+  The list of imports is now hard-coded (no longer read from preferences.txt)
+  and includes the following:
+  `import java.util.HashMap;`
+  `import java.util.ArrayList;`
+  `import java.io.BufferedReader;`
+  `import java.io.File;`
+  `import java.io.PrintWriter;`
+  `import java.io.InputStream;`
+  `import java.io.OutputStream;`
+  `import java.io.IOException;`
+
+  If we're missing anything that's covered in the reference, please let us 
+  know via the bugs database.
 
 ### Drawing Quality
 
