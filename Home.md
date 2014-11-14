@@ -36,5 +36,3 @@
 * [[Tool Guidelines|Tool-Guidelines]]: When hanging out with the band, some things to keep in mind
 
 [[Project List|Project-List]]: List of work to be done, and how you can help
-
-[[Video Library|Video-Library]]: Notes on development of the video library
