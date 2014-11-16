@@ -517,7 +517,7 @@ See the [Video Issues](Video Issues "wikilink") page
 
 ### Problems with the Serial Port
 
-See the [Serial Port Issues](Serial Port Issues "wikilink") page
+See the [Serial Issues](Serial Issues "wikilink") page
 
 ### Problems with OpenGL
 
