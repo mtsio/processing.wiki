@@ -39,6 +39,9 @@ This repo used to be called **processing-web**, but that has been archived and r
 [https://github.com/processing/**processing-video**](https://github.com/processing/processing-video)  
 Contains everything for the built-in Video library.  This used to be part of **processing/processing**, but it was so large that we moved it out to its own repo.
 
+[https://github.com/processing/**processing-sound**](https://github.com/processing/processing-sound)  
+Contains everything for the built-in Sound library.  This used to be part of **processing/processing**, but it was so large that we moved it out to its own repo.
+
 [https://github.com/processing/**processing-android**](https://github.com/processing/processing-android)  
 Everything related to the Android mode.
 
