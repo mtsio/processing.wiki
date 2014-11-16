@@ -1,1 +1,0 @@
-How do I change the serial port?  My Uno uses COM6, my Nano uses COM7 so Uno sketches won't run on the Nano.
