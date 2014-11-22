@@ -527,6 +527,15 @@ See the [OpenGL Issues](OpenGL Issues "wikilink") page
 
 Things that are often perceived as bugs, but aren't actually 'broken'.
 
+- Typing a semicolon after an `if()` statement and before its associated code block nullifies the `if()` statement! (Lesson learned: Be careful when placing semicolons!) For example, see the sample code below. The semicolon immediately following `if()` should *not* be present here, as it effectively closes the `if()` logic, so the code block beneath it will *always* run (regardless of whether or not `somethingAmazing` is `true` or `false`).
+
+``` {.processing}
+if (somethingAmazing == true);
+{
+  println("This happens, whether or not something is amazing.");
+}
+```
+
 -   If you write informal code (some test lines, no setup()) and want to
     add a function (eg. `void foo() { println("Foo"); }`) you will get
     an error: *unexpected token: void*. You need to wrap your lines of
