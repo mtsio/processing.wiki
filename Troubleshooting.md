@@ -496,7 +496,7 @@ a negative number by 0.0. These unexpected results are often hidden by
 variables. Check the value of your variables with print() to search for
 these and similar numerical problems.
 
-### color(0, 0, 0, 0) is black
+### color(0, 0, 0, 0) is Black.
 
 The reason this doesn't work is that color(0, 0, 0, 0) creates an int
 that is simply '0'. Which means that fill(color(0, 0, 0, 0)) is the same
@@ -513,21 +513,21 @@ workarounds that you can use:
 
 ### Problems with Video
 
-See the [Video Issues](Video Issues "wikilink") page
+See the [Video Issues](Video Issues "wikilink") page.
 
 ### Problems with the Serial Port
 
-See the [Serial Issues](Serial Issues "wikilink") page
+See the [Serial Issues](Serial Issues "wikilink") page.
 
 ### Problems with OpenGL
 
-See the [OpenGL Issues](OpenGL Issues "wikilink") page
+See the [OpenGL Issues](OpenGL Issues "wikilink") page.
 
-### Common Issues (not bugs)
+### Common Issues (That Are Not Bugs)
 
-Things that are often perceived as bugs, but aren't actually 'broken'.
+Things that are often perceived as bugs, but aren't actually "broken":
 
-- Typing a semicolon after an `if()` statement and before its associated code block nullifies the `if()` statement! (Lesson learned: Be careful when placing semicolons!) For example, see the sample code below. The semicolon immediately following `if()` should *not* be present here, as it effectively closes the `if()` logic, so the code block beneath it will *always* run (regardless of whether or not `somethingAmazing` is `true` or `false`).
+- Typing a semicolon after an `if()` statement and before its associated code block nullifies the `if()` statement. (Lesson learned: Be careful when placing semicolons!) For example, see the sample code below. The semicolon immediately following `if()` should *not* be present here, as it effectively closes the `if()` logic, so the code block beneath it will *always* run (regardless of whether or not `somethingAmazing` is `true` or `false`).
 
 ``` {.processing}
 if (somethingAmazing == true);
@@ -560,14 +560,7 @@ void keyPressed() {
   
 ```
 
--   An UnsupportedClassVersionError means that you're using code that
-    was compiled for a later version of Java than is supported by
-    Processing. As of the 2.0 releases, Processing supports Java 1.6. A
-    message like
-
-`java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 51.0)`
-
-means that the code was compiled for Java 1.7, which is not currently
+-   An UnsupportedClassVersionError means that you're using code that was compiled for a later version of Java than is supported by Processing. As of the 2.0 releases, Processing supports Java 1.6. A message like `java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 51.0)` means that the code was compiled for Java 1.7, which is not currently
 used with Processing.
 
 -   Any code that accesses the pixels[] array should be placed inside
@@ -619,14 +612,7 @@ used with Processing.
     function called mousepressed(), it won't be called when mouse events
     occur, because it needs the capital P on 'pressed'.
 
--   On Mac OS X, the error message:
-
-`## Component Manager: attempting to find symbols in a component alias of type (regR/carP/x!bt)`
-
-is not something from Processing, it is a bug in Roxio Toast 5.2's Video
-CD Support extension. To suppress the messages, move "Toast Video CD
-Support.qtx" out of /Library/QuickTime (at least until you need to do
-Video CD work).
+-   On Mac OS X, the error message: `## Component Manager: attempting to find symbols in a component alias of type (regR/carP/x!bt)` is not something from Processing, it is a bug in Roxio Toast 5.2's Video CD Support extension. To suppress the messages, move "Toast Video CD Support.qtx" out of /Library/QuickTime (at least until you need to do Video CD work).
 
 -   On Windows, sometimes your programs will run in a window that has a
     Java coffee cup icon, instead of the usual Processing icon. This
@@ -670,7 +656,7 @@ Video CD work).
 
 ### Things that we probably can't fix
 
-Some things are out of our control, or not actually bugs...
+Some things are out of our control, or not actually bugs:
 
 #### All Platforms
 
