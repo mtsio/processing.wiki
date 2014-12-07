@@ -20,35 +20,7 @@ and can be emulated through USB.
     to use for your Processing sketch, it's not going to be available,
     or even listed.
 
--   If you get an error reading something like this:
-
-` WARNING: RXTX Version mismatch`\
-` Jar version = RXTX-2.0-4`\
-` native lib Version = RXTX-2.1-7pre17`\
-`  `\
-` java.lang.ClassCastException thrown while loading gnu.io.RXTXCommDriver`\
-`  `\
-` java.lang.UnsatisfiedLinkError: Native Library /Applications/processing-0090/libraries/serial/library/librxtxSerial.jnilib already loaded in another classloader`
-
-then you probably have another copy of RXTX installed somewhere. This is
-a messy thing to straighten out, because it could be anywhere in your
-PATH or CLASSPATH. Search your drive for RXTXcomm.jar or simply
-comm.jar. Files that might cause trouble are libSerial.jnilib (on Mac OS
-X), libSerial.dll (Windows), jcl.jar, and javax.comm.properties.
-(additional notes from stendahl)
-
 **Mac OS X**
-
--   We use [rxtx](http://rxtx.org/) (formerly version 2.1\_6, as of
-    Processing 0111, we're using rxtx 2.1\_7) to handle serial I/O,
-    which is included with the Processing release. ~~If this is the
-    first time you're using rxtx, you'll need to make your way to the
-    "libraries" folder, find "serial", and inside, and run
-    macosx\_setup.command (double-click it and follow the instructions).
-    This will make sure that things are properly set up (a few
-    permissions need to be changed).~~ As of release 0134, running
-    macosx\_setup.command is no longer necessary, thanks to help from
-    the Arduino guys.
 
 -   In the past, I've used a keyspan 28X dual port adapter, and
     Serial.list() returns things like
@@ -69,7 +41,7 @@ names.
 
 **Linux**
 
--   Linux also uses rxtx-2.1\_7 (just like Mac OS X). If you're having
+-   If you're having
     trouble getting things to run, i.e. the port menu stays grayed out
     or you get error message spew to the console when starting the
     application saying "Permission denied" and "No permission to create
