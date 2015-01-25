@@ -59,6 +59,10 @@ In Processing 1.x, an undocumented feature was the presence of
 they don't fit with the rest of the API (plus they use a class that's
 not available on Android) so we've removed them.
 
+In Ubuntu Linux under Unity, the default desktop environment, it's often 
+not possible to cover the screen completely with your Processing sketch.
+You can use a second [desktop environment](http://askubuntu.com/questions/65083/what-kinds-of-desktop-environments-and-shells-are-available) which does full screen just fine.
+
 #### The sketchFullScreen() method
 
 Adding this method to your code will automatically start your sketch in
