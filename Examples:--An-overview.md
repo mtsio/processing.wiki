@@ -6,7 +6,7 @@ Examples are the latest type of contribution to be made available in processing,
   
 ## Creating an Examples Contribution 
   
-Creating an Examples contribution is extremely straightforward: it simply consists of a set of working processing sketches organized as required into folders. The exact folder structure is  described [below](https://github.com/processing/processing/wiki/Examples--An-overview#folder-structure).  
+Creating an Examples contribution is extremely straightforward: it simply consists of a set of working processing sketches organized as required into folders. The exact folder structure is  described [below](https://github.com/processing/processing/wiki/Examples:--An-overview#folder-structure).  
   
 ### Folder Structure  
   
@@ -17,7 +17,7 @@ ExamplesPackage/examples/
 ExamplesPackage/examples.properties
 ```  
   
-Here, the sub-directories ```examples``` contains other all the example sketches (which may or may not be organized in directories, as required). The ```examples.properties``` file is used to describe the Examples contribution, as described in the [next sub-section](https://github.com/processing/processing/wiki/Examples--An-overview#describing-the-examples-contribution----examplesproperties).  
+Here, the sub-directories ```examples``` contains other all the example sketches (which may or may not be organized in directories, as required). The ```examples.properties``` file is used to describe the Examples contribution, as described in the [next sub-section](https://github.com/processing/processing/wiki/Examples:--An-overview#describing-the-examples-contribution----examplesproperties).  
   
 ### Describing the Examples Contribution -- examples.properties  
   
