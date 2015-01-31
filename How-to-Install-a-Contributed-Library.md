@@ -1,12 +1,14 @@
 ## Install with the "Add Library..." tool
 
-New for Processing 2.0: add contributed libraries by selecting "Add
+For Processing versions 2.0 and up, add contributed libraries by selecting "Add
 Library..." from the "Import Library..." submenu within the Sketch menu.
 Not all available libraries have been converted to show up in this menu.
 If a library isn't there, it will need to be installed manually by
 following the instructions below.
 
 ## Manual Install
+
+Prior to Processing 2.0, it was necessary to add libraries manually. Only follow the Manual Install instructions here if you are using an older version of the software or if the library you want to add isn't included in the "Add Library..." list mentioned above.
 
 Contributed libraries may be downloaded separately and manually placed
 within the *libraries* folder of your Processing sketchbook. As a
