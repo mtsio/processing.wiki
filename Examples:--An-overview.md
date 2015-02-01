@@ -17,7 +17,7 @@ Here, the sub-directory ```examples``` contains the example sketches (which may 
   
 ### Describing the Examples Contribution -- examples.properties  
   
-Like the .properties file of other contributions, the examples.properties file tells the Examples Manager (which the user uses to install and remove Examples contributions) details pertaining to the Examples-package in question.  
+Like the .properties file of other contributions, the examples.properties file provides the details to the Examples Manager (which is used to install and remove Examples contributions).
   
 The basic fields to be included in the .properties file, along with an illustration and description of each field, are shown below:
 
