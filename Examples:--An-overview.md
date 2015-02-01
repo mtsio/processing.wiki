@@ -6,14 +6,14 @@ An Examples contribution is a set of working processing sketches organized into 
   
 ### Folder Structure  
   
-Examples contributions should be distributed as zipped files, with the distribution laid out as follows:  
+Examples contributions should be distributed as zipped files with the following required structure:  
   
 ```
 ExamplesPackage/examples/
 ExamplesPackage/examples.properties
 ```  
   
-Here, the sub-directories ```examples``` contains the example sketches (which may or may not be organized in directories, as required). The ```examples.properties``` file is used to describe the Examples contribution, as described in the [next sub-section](https://github.com/processing/processing/wiki/Examples:--An-overview#describing-the-examples-contribution----examplesproperties).  
+Here, the sub-directory ```examples``` contains the example sketches (which may or may not be organized in directories, as required). The ```examples.properties``` file is used to describe the Examples contribution, as described in the [next sub-section](https://github.com/processing/processing/wiki/Examples:--An-overview#describing-the-examples-contribution----examplesproperties).  
   
 ### Describing the Examples Contribution -- examples.properties  
   
