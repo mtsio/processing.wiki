@@ -1,4 +1,4 @@
-Examples are the latest type of contribution to be made available in processing, and will be fully supported from the 3.0a7 release (tentatively). The represent a set of sample processing sketches bundled together than the user can download and install. A few possible uses of an Examples-package would be as follows:
+Example packages are the latest type of contribution to be made available in Processing. They will be fully supported from the 3.0a7 release (tentatively). An example package is a set of sample Processing sketches bundled together that can be downloaded and installed so the user can access them from the Processing Examples window. A few possible uses for an example package are:
   
 * To package together a set of sample processing codes that form a part of a book or website (such as the code examples present in [The Nature of Code](https://github.com/shiffman/The-Nature-of-Code).  
 * To demonstrate the syntax and functionality of that awesome new mode: In addition to the examples shipped with a mode, additional samples on how to use a mode may be packaged into an Examples contribution.  
