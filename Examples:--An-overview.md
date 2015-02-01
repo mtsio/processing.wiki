@@ -2,7 +2,7 @@ Example packages are the latest type of contribution to be made available in Pro
   
 ## Creating an Examples Contribution 
   
-Creating an Examples contribution is extremely straightforward: it simply consists of a set of working processing sketches organized as required into folders. The exact folder structure is  described [below](https://github.com/processing/processing/wiki/Examples:--An-overview#folder-structure).  
+An Examples contribution is a set of working processing sketches organized into folders. The exact folder structure is  described [below](https://github.com/processing/processing/wiki/Examples:--An-overview#folder-structure).  
   
 ### Folder Structure  
   
