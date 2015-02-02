@@ -90,9 +90,9 @@ maxRevision = 227
 compatibleModesList = de.bezier.mode.coffeescript.CoffeeScriptMode, processing.mode.java.JavaMode
 ```
 
-## Advertising Your Library
+## Advertising Your Examples
 
-Starting with Processing 3.0, example packages are a part of the Processing Development Environment (PDE). To support this, you'll need to include a `examples.properties` file with your examples zip and make a few changes to how it's hosted on your server.
+Starting with Processing 3.0, example packages are a part of the Processing Development Environment (PDE). To be included in the list in the PDE, you'll need to include a `examples.properties` file with your examples zip and make a few changes to how it's hosted on your server.
 
 First, you must include the following attributes in `examples.properties`: 
 * `name`
