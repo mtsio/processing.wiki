@@ -92,9 +92,9 @@ compatibleModesList = de.bezier.mode.coffeescript.CoffeeScriptMode, processing.m
 
 ## Advertising Your Library
 
-Starting with Processing 2.0, libraries that are advertised on [Processing's website](http://processing.org/reference/libraries/) also have the option of being advertised through the PDE. To support this, you'll need to include a `library.properties` file with your library and make a few changes to how it's hosted on your server.
+Starting with Processing 3.0, example packages are a part of the Processing Development Environment (PDE). To support this, you'll need to include a `examples.properties` file with your examples zip and make a few changes to how it's hosted on your server.
 
-First, you must include the following attributes in `library.properties`: 
+First, you must include the following attributes in `examples.properties`: 
 * `name`
 * `authorList`
 * `url`
@@ -104,16 +104,16 @@ First, you must include the following attributes in `library.properties`:
 
 You should also set the `minRevision` and `maxRevision` attributes to indicate the Processing revisions compatible with your library. Note that these fields use the [revision](https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.txt) and not the version of Processing (e.g. the revision number for 2.2.1 is 227). Only use `maxRevision` (or `minRevision`), when your library is known to break in a later (or earlier) release. Otherwise, use the default value `0`.
 
-You will need to provide a static link to the latest version of your library, and host a copy of your `library.properties` alongside it. The result on your server should look something like this:
+You will need to provide a static link to the latest version of your library, and host a copy of your `examples.properties` alongside it. The result on your server should look something like this:
 
 ```
-http://www.example.com/awesomelib.zip (The latest version of awesomelib)
-http://www.example.com/awesomelib.txt (A copy of the library.properties file contained in awesomelib.zip)
+http://www.example.com/awesomeExamples.zip (The latest version of awesomeExamples)
+http://www.example.com/awesomeExamples.txt (A copy of the library.properties file contained in awesomeExamples.zip)
 ```
 
-Once everything is in place, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries.
+Once everything is in place, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list.
 
-On our end, we'll only record the location of `awesomelib.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in `zip`. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your library is not being advertised, you should still include the `library.properties` file inside your zip.
+On our end, we'll only record the location of `awesomeExamples.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in `zip`. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates.
 
 ## Releasing An Update
 
