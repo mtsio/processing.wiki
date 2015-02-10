@@ -16,6 +16,11 @@ Anything is fair game and we're especially excited to hear about ideas for libra
 * [Application timeline](http://www.google-melange.com/gsoc/events/google/gsoc2015)
 * [GSOC Student Guide](http://en.flossmanuals.net/GSoCstudentguide/)
 
+## Previous year GSOC reports
+To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+* [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
+* [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
+
 ### p5.js
 
 * Over the past year, we have been developing [p5.js](p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today, for the web. The library is intended to introduce creative coding, introduce web development, and provide a tie between the two. It it important that while this is accessible for beginners, it’s not a sandbox environment and people develop real web development literacy, and the ability to extend and learn new things on their own. The library is not domain specific, it’s useful for general creative coding from drawing, to working with text, images, DOM, etc. An official launch is planned in late spring.
