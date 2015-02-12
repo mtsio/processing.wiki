@@ -23,11 +23,11 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 ### p5.js
 
-* Over the past year, we have been developing [p5.js](p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today, for the web. The library is intended to introduce creative coding, introduce web development, and provide a tie between the two. It it important that while this is accessible for beginners, it’s not a sandbox environment and people develop real web development literacy, and the ability to extend and learn new things on their own. The library is not domain specific, it’s useful for general creative coding from drawing, to working with text, images, DOM, etc. An official launch is planned in late spring.
+* Over the past couple years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development. The beta version of the library went live this past August, and since there has been much excitement and there is much to do!
+
      * Implementing WebGL renderer / shader support (right now only canvas renderer is supported).
-     * Creating an addon module for creating and interfacing with GUI / user input DOM elements (forms, buttons, etc).
-     * Creating an addon module for interfacing with other HTML5 supported mobile features (accelerometer, geolocation, etc).
-     * We are currently in the process of building an IDE, both browser-based and standalone versions. If you are interested in working on this, or dreaming up new features for it, we'd love to hear.
+     * Adding SVG support. (See this [issue](https://github.com/lmccart/p5.js/issues/458) for more info.)
+     * We are currently in the process of building an IDE, both browser-based and standalone versions. You can read current info about it [here](https://github.com/antiboredom/jside). If you are interested in working on this, or dreaming up new features for it, we'd love to hear.
 
 
 ### Libraries
