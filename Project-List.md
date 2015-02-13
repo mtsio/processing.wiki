@@ -16,7 +16,7 @@ Anything is fair game and we're especially excited to hear about ideas for libra
 * [Application timeline](http://www.google-melange.com/gsoc/events/google/gsoc2015)
 * [GSOC Student Guide](http://en.flossmanuals.net/GSoCstudentguide/)
 
-## Previous year GSOC reports
+### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
 * [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
 * [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
