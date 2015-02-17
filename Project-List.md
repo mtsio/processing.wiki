@@ -33,9 +33,8 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 ### Libraries
 
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [https://code.google.com/p/simple-openni/](simpleopenni).
-* Processing needs an Oculus Rift library! Someone has [already started one](http://forum.processing.org/two/discussion/2223/riftit-oculus-rift-for-processing), but says it's in pre-alpha and won't have time to update anytime soon. [ofxOculusRift](https://github.com/obviousjim/ofxOculusRift) has lots of features and could be a good starting point.
-* Many useful 1.x libraries still have not been updated for Processing 2:
+* The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [simpleopenni](https://code.google.com/p/simple-openni/).
+* Many useful 1.x libraries still have not been updated for Processing 2/3:
   * [Traer.Physics](http://murderandcreate.com/physics/)
   * [MSAFluid](http://www.memo.tv/ofxmsafluid/)
   * [toxiclibs](http://toxiclibs.org/)
@@ -48,7 +47,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 ### Processing Development Environment (PDE)
 
 * Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.
+* ~~Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.~~
 
 ### Video
 The video library for Processing 2.0 uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). The library is complete for 2.0 but there is always room for improvement:
@@ -97,11 +96,11 @@ There are a number of smaller projects that could be handled by someone who does
 
 ## Projects in Progress
 
-This section tracks projects that are undergoing development by members of the Processing community as well as students from Google Summer of Code 2012 and 2013.  While these projects have active interest and dedicated developers, please feel free to get in touch if you'd like to help out.
+This section tracks projects that are undergoing development by members of the Processing community as well as students from Google Summer of Code 2012 through 2014.  While these projects have active interest and dedicated developers, please feel free to get in touch if you'd like to help out.
 
 ### PDE
 
-* PDE X ([processing-experimental](https://github.com/processing/processing-experimental)) is an experimental Processing Mode which aims to bring advanced IDE features to the PDE. Initial work was started in 2012 in the form of two GSoC '12 projects: [XQMode](https://github.com/Manindra29/XQMode)(live error checker) and [Debug Mode](https://github.com/martinleopold/DebugMode)(Debugger). In GSoC 2013 these two projects were combined into a single mode and further work was done to introduce features such as intelligent code completion, refactoring, import suggestions and more. It is currently under development.
+* ~~PDE X ([processing-experimental](https://github.com/processing/processing-experimental)) is an experimental Processing Mode which aims to bring advanced IDE features to the PDE. Initial work was started in 2012 in the form of two GSoC '12 projects: [XQMode](https://github.com/Manindra29/XQMode)(live error checker) and [Debug Mode](https://github.com/martinleopold/DebugMode)(Debugger). In GSoC 2013 these two projects were combined into a single mode and further work was done to introduce features such as intelligent code completion, refactoring, import suggestions and more. It is currently under development.~~
 
 ### Video
 
