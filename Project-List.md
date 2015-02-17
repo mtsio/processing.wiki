@@ -2,7 +2,7 @@ This page documents a list of projects and how you can help contribute to the pr
 
 For all projects, it's incredibly important that things are kept as simple and user-friendly as possible. The PDE is not for developers, it's for people who are less familiar with code, and/or just want to get things done. We're far less interested in features to make the environment more powerful for advanced users than we are in features that make it easier to handle tasks that are common for a wide range of our audience.
 
-In addition to this list, we are also tracking specific bugs and enhancements for Processing in the [github issues list](https://github.com/processing/processing/issues?state=open).  In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open).
+In addition to this list, we are also tracking specific bugs and enhancements for Processing in the [github issues list](https://github.com/processing/processing/issues?state=open).  In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp).
 
 ## GSOC 2015!
 
