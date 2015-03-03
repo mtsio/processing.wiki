@@ -3,12 +3,12 @@ This page documents a list of ideas and how you can help contribute to the found
 For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. Our work is not for developers, it's for people who are less familiar with code, and/or just want to get things done. We're far less interested in features to make the environments more powerful for advanced users than we are in features that make it easier to handle tasks that are common for a wide range of our audience.
 
 In addition to this list, we are track specific bugs and enhancements via github issues:
-* [Processing issues](https://github.com/processing/processing/issues)
+* [Processing](https://github.com/processing/processing/issues)
 * [Processing documentation](https://github.com/processing/processing-docs/issues)
 * [p5.js](https://github.com/processing/p5.js/issues)
 * [p5.js documentation](https://github.com/processing/p5.js-website/issues)
 * [processing.py](https://github.com/jdf/processing.py/issues)
-* [processing.py documentation](https://github.com/kazimuth/processing-py-site)
+* [processing.py documentation](https://github.com/kazimuth/processing-py-site/issues)
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
