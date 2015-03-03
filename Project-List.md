@@ -13,7 +13,7 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## Welcome to GSOC 2015!
 
-For our fifth year, Processing is a mentoring organization for GSOC. If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2015) and [submitting to GSOC](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing) (student application period begins March 16, 2015).  Anything is fair game and we're especially excited to hear about ideas for libraries, tools, and modes.  If you are looking for inspiration for your proposal, following are many ideas we're thinking about.
+For our fifth year, Processing is a mentoring organization for GSOC. If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2015) and [submitting to GSOC](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing) (student application period begins March 16, 2015).  Anything is fair game and we're especially excited about this list below.  If you are looking for inspiration for your proposal, check out all of the ideas below.
 
 ### GSOC Key Links:
 * [Application submission](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing) (student submission period begins March 16.)
