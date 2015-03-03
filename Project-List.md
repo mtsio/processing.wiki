@@ -67,7 +67,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 ### Bugs
 
-* Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are web site and reference [https://github.com/processing/processing-web/issues?state=open](issues).  Contributions are always welcome!
+* Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
 * Bug Evaluator: Our [http://forum.processing.org/two/](forum) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
 
 ## Smaller, Isolated Projects and Fixes
