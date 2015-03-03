@@ -20,15 +20,17 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 * [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
 * [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
 
-### p5.js
+## p5.js
 
 * Over the past couple years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development. The beta version of the library went live this past August, and since there has been much excitement and there is much to do!
      * Implementing the WebGL renderer and adding shader support (right now only canvas renderer is supported). The underlying structure for switching between renderers is pretty much there, but the WebGL drawing functions need to be implemented.
      * Adding SVG support: create a system to create, load, and manipulate SVG files in p5.js. (See this [issue](https://github.com/lmccart/p5.js/issues/458) for more info.)
      * We are currently in the process of building an IDE, both browser-based and standalone versions. You can read the current info about it [here](https://github.com/antiboredom/jside). If you are interested in working on this, or dreaming up new features for it, we'd love to hear.
 
-### Processing.py
+## Processing.py
 * ~~Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.~~ The Python Mode is available through the Mode Manager in the PDE, please take a look at [the processing.py repo](https://github.com/jdf/processing.py) if you are interested in helping out there.
+
+## Processing
 
 ### Libraries
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
@@ -68,7 +70,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 * Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
 * Bug Evaluator: Our [http://forum.processing.org/two/](forum) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
 
-## Smaller, Isolated Projects and Fixes
+### Smaller, Isolated Projects and Fixes
 
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp).  Here are a couple to point out here:
 * Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
