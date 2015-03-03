@@ -31,15 +31,12 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 * The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [simpleopenni](https://code.google.com/p/simple-openni/).
-* Many useful 1.x libraries still have not been updated for Processing 2/3:
-  * [Traer.Physics](http://murderandcreate.com/physics/)
+* Some useful 1.x libraries still have not been updated for Processing 2/3:
   * [MSAFluid](http://www.memo.tv/ofxmsafluid/)
   * [toxiclibs](http://toxiclibs.org/)
-  * [UnzipIt](http://libraries.seltar.org/unzipit/)
-  * ~~[gifAnimation](http://www.extrapixel.ch/processing/gifAnimation/)~~
   * [TUIO Client](http://www.tuio.org/?processing)
   * [SurfaceMapper](http://www.ixagon.se/surfacemapper/)
-  * Invent your own idea for a library!
+* Invent your own idea for a library!
 
 ### Processing Development Environment (PDE)
 
