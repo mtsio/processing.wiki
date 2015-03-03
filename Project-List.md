@@ -87,19 +87,4 @@ There are a number of smaller projects that could be handled by someone who does
 ### Other Quickies
 
 * Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
-* ~~Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.~~ The Python Mode is available through the Mode Manager in the PDE.
-
-## Projects in Progress
-
-This section tracks projects that are undergoing development by members of the Processing community as well as students from Google Summer of Code 2012 through 2014.  While these projects have active interest and dedicated developers, please feel free to get in touch if you'd like to help out.
-
-### PDE
-
-* ~~PDE X ([processing-experimental](https://github.com/processing/processing-experimental)) is an experimental Processing Mode which aims to bring advanced IDE features to the PDE. Initial work was started in 2012 in the form of two GSoC '12 projects: [XQMode](https://github.com/Manindra29/XQMode)(live error checker) and [Debug Mode](https://github.com/martinleopold/DebugMode)(Debugger). In GSoC 2013 these two projects were combined into a single mode and further work was done to introduce features such as intelligent code completion, refactoring, import suggestions and more. It is currently under development.~~
-
-### Video
-
-* <del>While there are many contributed libraries for computer vision (including a few for OpenCV), we would like to investigate the feasibility of a better-supported OpenCV library to give Processing built-in features such as face detection, blob detection, etc. At the moment, getting OpenCV to work is a tricky proposition due to cross-platform differences, build instructions, and 32- vs 64-bit problems. It should be possible to make a single library that covers OpenCV and a simple Processing layer to it, but that can be contained in a single library (requiring no additional installation steps), the way we've done with gstreamer.  **This is now under development and we are currently investigating the pros and cons of using [JavaCV](https://code.google.com/p/javacv/) vs the [new OpenCV desktop bindings for Java](http://www.willowgarage.com/blog/2013/02/19/opencv-now-supports-desktop-java)**.</del> The new [OpenCV-Processing library](https://github.com/atduskgreg/opencv-processing) by [Greg Borenstein](https://github.com/atduskgreg) is already usable and available through the Library Manager.
-
-### User interface
-* Someday, somewhere, Processing might include classes for user interface elements as a core library.  Martin Leopold created a new [Graphical User Interface Library](http://martinleopold.com/pui/) for GSOC 2013 and we're interested in continuing this work and further contributions.  
+* ~~Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.~~ The Python Mode is available through the Mode Manager in the PDE, please take a look at [the processing.py repo](https://github.com/jdf/processing.py) if you are interested in helping.
