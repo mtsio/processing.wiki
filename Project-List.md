@@ -27,8 +27,10 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
      * Adding SVG support: create a system to create, load, and manipulate SVG files in p5.js. (See this [issue](https://github.com/lmccart/p5.js/issues/458) for more info.)
      * We are currently in the process of building an IDE, both browser-based and standalone versions. You can read the current info about it [here](https://github.com/antiboredom/jside). If you are interested in working on this, or dreaming up new features for it, we'd love to hear.
 
-### Libraries
+### Processing.py
+* ~~Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.~~ The Python Mode is available through the Mode Manager in the PDE, please take a look at [the processing.py repo](https://github.com/jdf/processing.py) if you are interested in helping out there.
 
+### Libraries
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 * The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [simpleopenni](https://code.google.com/p/simple-openni/).
 * Some useful 1.x libraries still have not been updated for Processing 2/3:
@@ -39,7 +41,6 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 * Invent your own idea for a library!
 
 ### Tools for the Processing Development Environment (PDE)
-
 * We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 
 ### Video
@@ -52,7 +53,6 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
   * From an [old GSoC 2012 thread](http://forum.processing.org/topic/gsoc-2012-processing-video), we could consider the following (relatively) simpler tasks: better error handling (showing descriptive warnings when there are no cameras available, or the selected framerate is not supported), clean-up the GStreamer plugins that are bundled with the video library from those that only support esoteric codecs and functionality that are not needed in Processing, and thus making the library smaller.
     
 ### OpenGL 
-
 * The Shader API in Processing 3.0 will be complete (after implementing [#2963](https://github.com/processing/processing/issues/2963)), so this could be a good time to start compiling shader examples and effects in a centralized location. Also, an advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is also needed.
 * Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful.
 * Working in collaboration with the p5.js team to implement the shader API in a webGL renderer for p5, that ideally can share GLSL shaders seamlessly between Processing 3 and p5.js
@@ -60,27 +60,16 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 * A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
 
 ### Processing for Android
-
 * Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android.
 * Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 
 ### Bugs
-
 * Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
 * Bug Evaluator: Our [http://forum.processing.org/two/](forum) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
 
 ## Smaller, Isolated Projects and Fixes
 
-There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. Any help is appreciated!
-
-### Most Important
-
-* The Auto Format needs some love. A motivated person with a couple free hours could take care of a number of issues, including: [placement of else statements](https://github.com/processing/processing/issues/364), [extra indents](https://github.com/processing/processing/issues/1041), [switch blocks](https://github.com/processing/processing/issues/1042), better maintenance of cursor position, and being able to select a portion of code to be formatted. Someday we'll replace the entire editor, and with it, the formatter, but for now these simple fixes would be huge.
+There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp).  Here are a couple to point out here:
 * Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
-* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems related retina displays and providing fixes. For example, see [issue 2116](https://github.com/processing/processing/issues/2116) and [issue 2117](https://github.com/processing/processing/issues/2117).
-
-### Other Quickies
-
-* Prepare a Debian package for the project. [Issue 114](https://github.com/processing/processing/issues/114) covers the attempts so far.
-* ~~Wrap Jonathan Feinberg's awesome [Python](https://github.com/jdf/processing.py) version of Processing as a proper mode so that it can be run from inside the PDE instead of just the command line.~~ The Python Mode is available through the Mode Manager in the PDE, please take a look at [the processing.py repo](https://github.com/jdf/processing.py) if you are interested in helping.
+* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems related retina displays and providing fixes. For example, see ~~[issue 2116](https://github.com/processing/processing/issues/2116) and~~ [issue 2117](https://github.com/processing/processing/issues/2117).
