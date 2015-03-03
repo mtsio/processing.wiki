@@ -38,10 +38,9 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
   * [SurfaceMapper](http://www.ixagon.se/surfacemapper/)
 * Invent your own idea for a library!
 
-### Processing Development Environment (PDE)
+### Tools for the Processing Development Environment (PDE)
 
-* Tool Chest: We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* ~~Internationalization and localization: We need to do the i18n and l10n work for Processing and its GUI. We need something very, very simple on the i18n side so that it's easy to deal with in code, and easy for people to add new languages. Not terribly difficult work, but just needs to be handled in a way that doesn't change every instance of text in the source code into five lines of confusing mess.~~
+* We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 
 ### Video
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/), [Roland Elek](https://github.com/octachoron) created a [system](https://github.com/octachoron/gir2java) to generate the Java bindings for GStreamer 1.x automatically from the [.gir](https://wiki.gnome.org/action/show/Projects/GObjectIntrospection) files. Although the major hurdle has been solved, some issues still need to be addressed (memory management, higher level API) in order to make the new bindings usable from Processing.  
