@@ -36,7 +36,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
      * Developing the [p5.sound.js](https://github.com/therewasaguy/p5.sound) library further. See the [todo list](https://github.com/therewasaguy/p5.js-sound/blob/master/todo.md) and [issues list](https://github.com/therewasaguy/p5.sound) for ideas.
      * We are currently in the process of building an IDE, both browser-based and standalone versions. You can read the current info about it [here](https://github.com/antiboredom/jside). If you are interested in working on this, or dreaming up new features for it, we'd love to hear. See the [future plans](https://github.com/antiboredom/p5.js-editor#future-plans) section and the [issues list](https://github.com/antiboredom/p5.js-editor/issues) for ideas.
 
-## Processing.py
+## Python Mode
 * [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
 * Python mode is not currently compatible with the 3.0x releases due to recent changes in `PApplet`. This is one major task we are looking for help with.
 
