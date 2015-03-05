@@ -52,7 +52,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 * Invent your own idea for a library!
 
 ### Tools for the Processing Development Environment (PDE)
-* We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](http://wiki.processing.org/w/Create_Tools) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
+* We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](https://github.com/processing/processing/wiki/Tool-Ideas) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki/Tool-Overview).
 
 ### Video
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/), [Roland Elek](https://github.com/octachoron) created a [system](https://github.com/octachoron/gir2java) to generate the Java bindings for GStreamer 1.x automatically from the [.gir](https://wiki.gnome.org/action/show/Projects/GObjectIntrospection) files. Although the major hurdle has been solved, some issues still need to be addressed (memory management, higher level API) in order to make the new bindings usable from Processing.  
