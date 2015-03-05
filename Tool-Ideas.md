@@ -15,6 +15,7 @@
 * Sketching animation tool
 * Transition between drawing in Processing and SVG files
 * Print Ready Tool (Generates code needed to tile or scale a project for PDF and bitmaps)
+
 ### Graphics Tutorial Apps
 * Trigonometry teaching tool (Explain how sin() and cos() relate the the circle and angles)
 * More math education apps
@@ -23,6 +24,7 @@
 * Lighting stage for testing out lights (Place and parameterize different lights within a scene)
 * Geometry filter/distortion
 * Image filter/distortion
+
 ### Environment Tweaks and Improvements
 * [Export to Processing.js](https://github.com/fjenett/processingjstool/wiki)  fjenett / Florian Jenett
 * [Quick reference](https://github.com/fjenett/quickreferencetool/wiki)  fjenett / Florian Jenett
@@ -33,6 +35,7 @@
 * Example viewer
 * IDE Skins
 * Syntax highlighting for Web (Include links to Reference like OpenProcessing)
+
 ### Coding Assistants
 * [Live coding](https://github.com/fjenett/simplelivecoding/wiki)  fjenett / Florian Jenett
 * Oblique Strategies  sansumbrella / David Wicks
