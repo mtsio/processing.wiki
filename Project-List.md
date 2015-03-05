@@ -38,6 +38,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 ## Processing.py
 * [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
+* Python mode is not currently compatible with the 3.0x releases due to recent changes in `PApplet`. This is one major task we are looking for help with.
 
 ## Processing
 
