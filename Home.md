@@ -8,6 +8,8 @@
 * [[Serial Issues|Serial-Issues]]: Troubleshooting the Serial library
 * [[OpenGL Issues|OpenGL-Issues]]: Troubleshooting OpenGL
 
+[[Advanced OpenGL|Advanced-OpenGL]]: How to use low-level OpenGL functions in Processing
+
 [[Supported Platforms|Supported-Platforms]]: Notes from the PRTAQAC
 
 [[Command Line|Command-Line]]: Command line support notes
