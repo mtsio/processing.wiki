@@ -14,10 +14,10 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## Welcome to GSOC 2015!
 
-For our fifth year, Processing is a mentoring organization for GSOC. If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2015) and [submitting to GSOC](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing) (The deadline is March 27, 2015, 7 PM UTC).  Anything is fair game and we're especially excited about this list below.  If you are looking for inspiration for your proposal, check out all of the ideas below.
+For our fifth year, Processing is a mentoring organization for GSOC. If you have an idea for a proposal, let us know by [engaging on the Processing forum](http://forum.processing.org/two/categories/summer-of-code-2015) and [submitting to GSOC](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing) (**Deadline: March 27 at 19:00 UTC**).  Anything is fair game and we're especially excited about this list below.  If you are looking for inspiration for your proposal, check out all of the ideas below.
 
 ### GSOC Key Links:
-* [Application submission](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing).  First register for a student account at [google melange](https://www.google-melange.com/gsoc/homepage/google/gsoc2015).  (Deadline is March 27, 2015, 7 PM UTC)
+* [Application submission](https://www.google-melange.com/gsoc/org2/google/gsoc2015/processing).  First register for a student account at [google melange](https://www.google-melange.com/gsoc/homepage/google/gsoc2015).  (The deadline is March 27 at 19:00 UTC.)
 * [Processing forum for proposal questions and discussion](http://forum.processing.org/two/categories/summer-of-code-2015)
 * [GSOC FAQ](http://www.google-melange.com/gsoc/document/show/gsoc_program/google/gsoc2015/help_page#)
 * [Application timeline](http://www.google-melange.com/gsoc/events/google/gsoc2015)
