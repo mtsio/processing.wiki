@@ -37,7 +37,8 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
      * Creating an addon for other functionality that could be integrated with p5.js. Serial, OSC? Local storage, database?
      * We are currently in the process of building an IDE, both browser-based and standalone versions. You can read the current info about it [here](https://github.com/processing/p5.js-editor). If you are interested in working on this, or dreaming up new features for it, we'd love to hear. See the [future plans](https://github.com/processing/p5.js-editor#future-plans) section and the [issues list](https://github.com/processing/p5.js-editor/issues) for ideas.
      * Adding and improving p5.js documentation and examples.
-     * Fixing [bugs](https://github.com/processing/p5.js/issues).
+     * Fixing [bugs](https://github.com/processing/p5.js/issues)!
+     * Extending the [file I/O](https://github.com/processing/p5.js/issues/40) capabilities of p5.js and thinking about [data objects](https://github.com/processing/p5.js/issues/422).
      * Thinking about community, outreach, and diversity. How can we make contributing and using p5.js more friendly and inclusive? The goal of this project would be to focus on these aspects of p5.js and setup some structure to keep making progress on this even after the summer ends.
 
 ## Python Mode
