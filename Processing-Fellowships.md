@@ -6,6 +6,7 @@ Priorities:
 + Rita library extensions and documentation (short book)
 + Shader editor PDE tool
 + Processing Raspberry PI integration
++ Python and C
 + p5.js 3D wizard
 + p5.js online sketchbook
 
