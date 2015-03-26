@@ -1,6 +1,7 @@
 This is the first pass at a list with two categories:
 
 Priorities:
++ Community and diversity initiatives
 + GUI library for p5.js with CSS
 + Rita library extensions and documentation (short book)
 + Shader editor PDE tool
