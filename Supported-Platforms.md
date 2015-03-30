@@ -1,16 +1,16 @@
 The Processing Development Environment (PDE) is currently tested on:
 
-1.  Mac OS X 10.8
-2.  Windows XP (latest service pack only)
-3.  Windows 7 (32-bit and 64-bit)
-4.  Ubuntu Linux 10.04 (32-bit)
-5.  Ubuntu Linux 12.04 (64-bit)
+1.  Mac OS X 10.10 (and a little 10.9)
+2.  Windows 7 (32-bit and 64-bit)
+3.  Maybe Windows 8.1?
+4.  Ubuntu Linux 12.04 (32-bit)
+5.  Ubuntu Linux 14.04 (64-bit)
 
 These are the operating systems that are on machines at the Processing
 Release Testing And Quality Assurance Center (the PRTAQAC, which bears a
 suspicious resemblance to Ben's apartment).
 
-At the moment, OS X 10.8 gets the most testing because that's what's
+At the moment, OS X 10.10 gets the most testing because that's what's
 used for development. If you run into trouble, you've gotta let us know,
 the PRTAQAC is badly understaffed.
 
