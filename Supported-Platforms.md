@@ -24,10 +24,10 @@ Windows is generally the the best platform for running Java
 applications. It's not because we like Windows (we don't) but that's
 just how it is.
 
-We are not supporting or testing with Windows Vista. We're going
+We are not supporting or testing with Windows Vista. We went
 straight from Windows XP to Windows 7.
 
-Testing with Windows 8 has not started.
+Very little testing happens on Windows 8. When we do, we only use the latest version (8.1).
 
 The 32-bit version of Processing is recommended on Windows.
 
@@ -39,27 +39,21 @@ Mac OS X
 
 Java on Mac OS X has always dragged behind other platforms.
 
--   As of Processing 2.0, OS X 10.8 receives the most testing. If you're
+-   As of Processing 3.0, OS X 10.10 receives the most testing. If you're
     using an earlier version, you should consider upgrading because even
     Apple is aggressively dropping support for earlier versions.
 
--   Mac OS X 10.7.3 or later is required to run Processing. Mac OS X
-    10.8 is recommended. A 64-bit machine is also necessary.
+-   Mac OS X 10.8.3 or later is required to run Processing 3. Mac OS X
+    10.9+ is recommended. A 64-bit machine is also necessary.
 
--   It looks like OS X 10.9 will be released October 22, so support for
-    10.7 may end sometime soon. Mac OS X 10.9 has had only minimal
-    testing and is not supported.
+-   Processing 2 was the last version to support OS X 10.7.
 
--   With Processing 2.1 (and current source code), all support for 10.6
-    has been removed.
-
--   Also starting with Processing 2.1, we are no longer using Apple's
+-   Starting with Processing 2.1, we are no longer using Apple's
     (deprecated) version of Java and have switched to the Oracle
     release. This means:
     -   Processing is only 64-bit on OS X, because Oracle's Java only
         supports 64-bit machines.
     -   There will be bumps in the transition. Help me fix them.
-    -   The earliest version of Oracle's Java that works is 7u40.
     -   The download size is larger, because an entire JRE has to be
         embedded.
 
@@ -238,11 +232,16 @@ Processing download.
 
 ### Java 8
 
-There is no timeframe for Java 8 support. Its benefits are debatable,
-its size is 20% larger (increasing the size of the Processing download),
-it removes Windows XP support (a significant portion of our users), but
-most of all, we don't have extra time to spend on it.
+Processing 3 uses Java 8. 
+Starting April 2015, Oracle will no longer be fixing bugs in Java 7, so we had to make the switch.
 
+We [don't yet support](https://github.com/processing/processing/issues/3054) 
+any of the Java 7 and Java 8 language features. Please help us fix this.
 Advanced users can always make use of Java 8 features from another IDE.
 If you're such a person and you find a problem, please help us by
 [submitting a fix](http://github.com/processing/processing).
+
+
+### Java 9 
+
+Ha! No.
