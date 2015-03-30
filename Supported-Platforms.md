@@ -197,9 +197,9 @@ AmigaOS, BeOS... whatever, do the following:
 
 Processing is designed (and supported) to run on Oracle Java. While
 people have had various degrees of success with running it on ARM based
-devices like the Raspberry Pi(ARM 11) using open-jdk, etc, there's no
-official support for it yet. Also, using an alternative to Oracle Java
-may limit some Processing features.
+devices like the Raspberry Pi(ARM 11) using open-jdk, etc, 
+we have no plans to support it. Using an alternative to Oracle Java
+will break Processing.
 
 #### OpenBSD
 
