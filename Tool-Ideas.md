@@ -41,7 +41,6 @@
 * ~~Oblique Strategies  sansumbrella / David Wicks~~
 * ~~Mangle Selection  fry / Benjamin Fry~~
 * Template maker
-* Class creation "wizard"
 * ~~Variable manager / Console (Constructs map, find and replace)~~ (in 3.0?)
 * ~~Debugging tool (Step through code, Turn on strict mode / training wheels)~~ (in 3.0)
 * Software map (UML)
