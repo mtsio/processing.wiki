@@ -1,5 +1,4 @@
-As of release 2.0b4, command line support is now available for Java
-mode.
+Command line support is now available for Java mode.
 
 -   On Windows and Linux, use the processing-java program that's in the
     download.
@@ -19,7 +18,3 @@ For information about how to use command line mode, type
     you run into trouble, please let us know by posting a bug report.
     Note that even though the compiler can run in headless mode,
     Processing sketches still cannot.
-
--   Android and JavaScript mode are not supported, but [contributions
-    are
-    welcome](http://code.google.com/p/processing/issues/detail?id=1323).
