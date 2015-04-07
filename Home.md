@@ -1,4 +1,4 @@
-### FAQ and Technical Information!
+### FAQ and Technical Information
 
 [[FAQ|FAQ]]: Frequently asked questions
 
