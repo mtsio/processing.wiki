@@ -27,6 +27,8 @@
 
 [[Build Instructions|Build-Instructions]]: How to build Processing on your favorite platform
 
+[[Style Guidelines|Style-Guidelines]]: Code style guidelines, rules, and occasionally explanations
+
 [[Repositories|Repositories]]: Explaining how and why the Processing source is spread across several repositories
 
 [[Library Overview|Library-Overview]]: How to create a Processing library
