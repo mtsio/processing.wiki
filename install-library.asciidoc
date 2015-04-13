@@ -1,1 +1,0 @@
-Libraries must be installed in a folder named 'libraries' inside the 'sketchbook' folder.
