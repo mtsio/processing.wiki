@@ -82,7 +82,7 @@ going to run full screen, which can simplify things a little.
 Full Screen Exclusive Mode (FSEM) has been removed in 2.0. It was prone
 to causing bugs and we instead added code (from Hansi Raber, thank you!)
 to hide the menu bar on Mac OS X so that full screen could be achieved
-without FSEM. If you don't know what this means, you can
+without FSEM. 
 
 #### Disabling Full Screen Mode
 
