@@ -9,6 +9,7 @@ Priorities:
 + Python and C
 + p5.js 3D wizard
 + p5.js online sketchbook
++ Processing Tool to affect syntax highlighting that uses the same format as http://colorsublime.com/
 
 Secondary:
 + Processing.py web work
