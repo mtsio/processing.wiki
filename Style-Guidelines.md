@@ -57,7 +57,7 @@ No blank line after the function definition or before the closing brace.
 
 When adding parameters to a function, add to the end. Don't change order, even if it feels more intuitive for that variation. Only increase the number, don't have alternate forms with the same basic number of arguments.
 
-## Spaces
+## Spacing
 
 * Always a space after `if`. Use `if (blah)` not `if(blah)`. Example if/else block:
     if (blah) {
@@ -79,6 +79,35 @@ if (this) {
   // blah blah blah
 }
 ```
+* No spaces inside parens. 
+`if( blah )  // BAD`
+`if ( blah ){  // BADDER`
+`if (blah) {  // good`
+
+* Use a space after the paren and before the curly brace: 
+`if (blah) {` 
+not 
+`if (blah){`
+
+* An empty block should be `{ }` not `{}` or
+```
+if (emptyBlock) {
+}
+```
+...unless there's a `//` comment to be made inside the empty block:
+```
+if (emptyBlock) {
+  // a useful comment here about why this case is skipped
+}
+```
+
+* Use spaces before/after commas:
+`someFunction(apple,bear,cat); //bad`
+`someFunction(apple, bear, cat);  // correct`
+
+* Use spaces before/after use of +
+`String s = "this is an " + "excessive use " + "of quotes to demonstrate concatenation.";`
+
 
 ## Comments
 
@@ -110,24 +139,6 @@ static final int STATUS_EMPTY = 100;
 static final int STATUS_COMPILER_ERR = 200;
 ...etc
 ```
-
-No spaces inside parens. i.e. do not use `if( blah )` or `if ( blah ){`
-
-Use a space after the paren and before the curly brace: `if (blah) { not if (blah){`
-
-An empty block should be { } not {} or
-```
-if (emptyblock) {
-}
-```
-...unless there's a `//` comment to be made inside the empty block. (But even that is questionable.)
-
-Use spaces before/after commas:
-`someFunction(apple,bear,cat); //bad`
-`someFunction(apple, bear, cat);  // correct`
-
-Use spaces before/after use of +
-`String s = “this is an “ + “excessive use “ + “of quotes to demonstrate concatenation.”;`
 
 If importing many items inside a single package, consider using *. Please don’t expand the imports in source that you’re editing. 
 
