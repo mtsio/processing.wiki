@@ -1,4 +1,4 @@
-Example packages are the latest type of contribution to be made available in Processing. They will be fully supported from the 3.0a7 release (tentatively). An example package is a set of sample Processing sketches bundled together that can be downloaded and installed so the user can access them from the Processing Examples window. A group of examples for a book, class, website, etc. can be grouped and formatted to make use of this new feature.
+Example packages are the latest type of contribution to be made available in Processing. They will be supported at some point during the 3.0 alpha releases. An example package is a set of sample Processing sketches bundled together that can be downloaded and installed so the user can access them from the Processing Examples window. A group of examples for a book, class, website, etc. can be grouped and formatted to make use of this new feature.
   
 ## Creating an Examples Contribution 
   
