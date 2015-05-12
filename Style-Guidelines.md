@@ -88,6 +88,8 @@ if (this) {
 
 * Try to use `//` comments inside functions, to make it easier to remove a whole block via `/* */`
 
+* When making an obscure fix related to an issue on Github, include the URL to the issue. Don't just put #3257 or something like that, use the URL. The extra letters in the comment won't make the PDE run slower, but will make it easier for someone returning to the code to look up the issue.
+
 
 ## Layout
 
