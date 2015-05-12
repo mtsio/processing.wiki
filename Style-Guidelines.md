@@ -14,10 +14,22 @@ Avoid the chaining madness that has afflicted Java programming of late, where do
 
 ## Brace yourself
 
-The rare exception is the occasional ‘continue’ statement at the top of a for-loop.
+Always use braces:
+```
+for (int i = 0; i < 10; i++) {
+  println(i);
+}
+```
+never this:
+```
+for (int i = 0; i < 10; i++) 
+  println(i);
+```
+Not using braces is too prone to causing subtle errors when merging code from multiple people.
+
+The rare exception is the occasional ‘continue’ statement at the top of a for-loop, or sometimes a single line `if (somethingOrOther) return;` if it just doesn't make sense to have a lot of extras. 
 
 Starting brace goes on same line, end brace goes on its own. An else statement should look like `} else {`
-
 
 ## Blank lines
 
@@ -27,12 +39,14 @@ One blank line after the package declaration.
 
 Two blank lines between the imports and the class definition.
 
+No blank line after the function definition or before the closing brace.
+
 
 ## Fiddly things
 
 * Use `String[] lines` instead of `String lines[]`
 
-* Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately.
+* Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately, i.e. `return (something == null) ? 0 : Integer.parseInt(something)`
 
 * Place || &&  etc on the end, not the start, of the line. This keeps variables lined up with one another. (This is different from Oracle style)
 
