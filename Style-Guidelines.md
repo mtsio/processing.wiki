@@ -6,57 +6,6 @@ This is an attempt and codifying the formatting of the source. It's mostly a col
 
 Always spaces, two of them. Never tabs.
 
-## New lines
-
-Keep code under 80 columns. Break up statements if you must. There are some exceptions (the `PreferencesFrame` class, for instance) where breaking things up is even uglier, so the 80 column limit is occasionally ignored.
-
-Avoid the chaining madness that has afflicted Java programming of late, where dots are placed at the end (or even beginning) of multi-line indented monstrosities.
-
-## Brace yourself
-
-Always use braces:
-```
-for (int i = 0; i < 10; i++) {
-  println(i);
-}
-```
-never this:
-```
-for (int i = 0; i < 10; i++) 
-  println(i);
-```
-Not using braces is too prone to causing subtle errors when merging code from multiple people.
-
-The rare exception is the occasional ‘continue’ statement at the top of a for-loop, or sometimes a single line `if (somethingOrOther) return;` if it just doesn't make sense to have a lot of extras. 
-
-Starting brace goes on same line, end brace goes on its own. An else statement should look like `} else {`
-
-## Blank lines
-
-Use two blank lines between function blocks. 
-
-One blank line after the package declaration. 
-
-Two blank lines between the imports and the class definition.
-
-No blank line after the function definition or before the closing brace.
-
-
-## Fiddly things
-
-* Use `String[] lines` instead of `String lines[]`
-
-* Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately, i.e. `return (something == null) ? 0 : Integer.parseInt(something)`
-
-* Place || &&  etc on the end, not the start, of the line. This keeps variables lined up with one another. (This is different from Oracle style)
-
-* `static` goes first (before `public` et al) (This is different from Oracle style)
-
-
-## Functions 
-
-When adding parameters to a function, add to the end. Don't change order, even if it feels more intuitive for that variation. Only increase the number, don't have alternate forms with the same basic number of arguments.
-
 ## Spacing
 
 * Always a space after `if`. Use `if (blah)` not `if(blah)`. Example if/else block:
@@ -109,6 +58,52 @@ if (emptyBlock) {
 `String s = "this is an " + "excessive use " + "of quotes to demonstrate concatenation.";`
 
 
+## Brace yourself
+
+Always use braces:
+```
+for (int i = 0; i < 10; i++) {
+  println(i);
+}
+```
+never this:
+```
+for (int i = 0; i < 10; i++) 
+  println(i);
+```
+Not using braces is too prone to causing subtle errors when merging code from multiple people.
+
+The rare exception is the occasional ‘continue’ statement at the top of a for-loop, or sometimes a single line `if (somethingOrOther) return;` if it just doesn't make sense to have a lot of extras. 
+
+Starting brace goes on same line, end brace goes on its own. An else statement should look like `} else {`
+
+## Blank lines
+
+Use two blank lines between function blocks. 
+
+One blank line after the package declaration. 
+
+Two blank lines between the imports and the class definition.
+
+No blank line after the function definition or before the closing brace.
+
+
+## Fiddly things
+
+* Use `String[] lines` instead of `String lines[]`
+
+* Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately, i.e. `return (something == null) ? 0 : Integer.parseInt(something)`
+
+* Place || &&  etc on the end, not the start, of the line. This keeps variables lined up with one another. (This is different from Oracle style)
+
+* `static` goes first (before `public` et al) (This is different from Oracle style)
+
+
+## Functions 
+
+When adding parameters to a function, add to the end. Don't change order, even if it feels more intuitive for that variation. Only increase the number, don't have alternate forms with the same basic number of arguments.
+
+
 ## Comments
 
 * Always one space after the `//` in single line comments
@@ -118,6 +113,13 @@ if (emptyBlock) {
 * Try to use `//` comments inside functions, to make it easier to remove a whole block via `/* */`
 
 * When making an obscure fix related to an issue on Github, include the URL to the issue. Don't just put #3257 or something like that, use the URL. The extra letters in the comment won't make the PDE run slower, but will make it easier for someone returning to the code to look up the issue.
+
+## New lines
+
+* Keep code under 80 columns. Break up statements if you must. 
+** There are some exceptions (the `PreferencesFrame` class, for instance) where breaking things up is even uglier, so the 80 column limit is occasionally ignored.
+
+* Avoid the chaining madness that has afflicted Java programming of late, where dots are placed at the end (or even beginning) of multi-line indented poetry.
 
 
 ## Layout
