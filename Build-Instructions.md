@@ -13,7 +13,10 @@ Let's try the easy route first:
  * Ant 1.8 or later is required.
 
 * Clone the [source repository](http://github.com/processing/processing) from Github. 
- * On the command line, `git clone https://github.com/processing/processing.git` 
+ * On the command line, 
+```
+git clone https://github.com/processing/processing.git
+``` 
  * You can probably use [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development.
 
 * When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded. 
