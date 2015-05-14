@@ -13,7 +13,7 @@ Let's try the easy route first:
  * Ant 1.8 or later is required.
 
 * Clone the [source repository](http://github.com/processing/processing) from Github. 
- * On the command line, 
+ * On the command line, enter:
 ```
 git clone https://github.com/processing/processing.git
 ``` 
@@ -72,25 +72,27 @@ Happily, each of the platforms we support is different. That means we do extra w
 
 * The Mac build requires a specific version of Java. Here's the setting inside `build.xml`:
 ```
-<property name="jdk.update.macosx" value="67" />
+  <property name="jdk.version" value="8" />
+  <property name="jdk.update" value="45" />
+  <property name="jdk.build" value="14" />
 ```
-That means it'll go looking for JDK 7u67 on your system. You can change that value to something higher than 67 (or lower, as long as it's higher than 40), if that's what you're using. Keep in mind that there may be incompatibilities.
-* Java 7u40 is the first version that works with Processing. Earlier versions of Java 7 on OS X were complete garbage, and will not work properly.
-* Apple's Java 6 no longer works, and the full JDK 7 is required (unlike Windows or Linux, where a JRE is enough).
+That means it'll go looking for JDK 8u45 on your system. You can change that value to something higher than 45, if that's what you're using. Keep in mind that there may be incompatibilities.
+* In Processing 3, we moved to Java 8, because support for Java 7 ended in April 2015.
+* Apple's Java 6 no longer works, and the full JDK 8 is required (unlike Windows or Linux, where a JRE is enough).
 * Installing Xcode is recommended. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
 * We use a modified version of Oracle's appbundler project to bundle the Processing application (and as a skeleton for exported applications). You can browse the code [here](https://github.com/processing/processing/tree/master/build/macosx/appbundler). 
  * The appbundler.jar file created by that build process is included in the Processing source, so that it's not necessary to have a full Xcode tools installation just to build Processing. 
- * To build appbundler, you'll need a full Xcode installation. You'll also need the OS X 10.8 SDK installed so that the necessary header files are present. (Older or newer versions will not work.)
+ * To build appbundler, you'll need a full Xcode installation. You'll also need the OS X 10.10 SDK installed so that the necessary header files are present. (Older or newer versions will not work.)
 
 ### Windows Notes 
 
 * As of Processing 2.1, a full JDK is no longer required on Windows. Only the JRE is necessary.
-* The trickiest thing on Windows is usually adding `ant` to the PATH and installing the right 32-bit or 64-bit Java that will work from the Command Prompt or whatever shell you're using. See above.
+* The trickiest thing on Windows is usually adding `ant` to the PATH and installing the right 32-bit or 64-bit Java that will work from the Command Prompt or whatever shell you're using. To test, type `java` in the Command Prompt (or whatever shell you're using) and see if it picks up your JRE installation. If it doesn't, then you may be using a 32-bit shell and a 64-bit JRE, or vice versa.
 
 ### Linux Notes
 
 * As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
-* Use Oracle's Java. We don't test with OpenJDK, and over the years it has been unlikely to work. Please just download the version of Java from Oracle. You may think that Oracle is evil incarnate and that the name is an acronym for “One Rich Asshole Called Larry Ellison”. However, this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
+* Use Oracle's Java. We don't test with OpenJDK, and over the years it's been problematic. Please just download the version of Java from Oracle. You may think that Oracle is evil incarnate and that the name is an acronym for “One Rich Asshole Called Larry Ellison”. However, this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
 
 ### Other Notes
 
@@ -115,10 +117,10 @@ And then click Next.
 
 ### Notes
 
-  * You'll need to set an ANDROID_LIB classpath variable (Preferences → Java → Build Path → Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
+  * When building the Android project, you'll also need to set an ANDROID_LIB classpath variable (Preferences → Java → Build Path → Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
 
-  * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace.
+  * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace. This is an incomplete implementation of the style guidelines, but it's a start. (Anyone want to perfect this?)
 
-  * Be sure to the execution environment is set to Java 1.6, since that's what's used for the PDE. Java 7 code is used inside appbundler, but for the moment, nowhere else.
+  * Be sure the Eclipse execution environment is set to Java 1.7, since that's what's used for the PDE. 
 
   * Make sure your working directory is set to `processing/build/<platform>/work` if you want to run Processing from Eclipse for debugging.
