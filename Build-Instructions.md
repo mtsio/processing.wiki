@@ -42,7 +42,7 @@ Oh well, here are more details for what may have gone wrong.
 
 * Make sure that `ant` is available. Do the same steps as with `java`, above. 
 
-* When running ant, the warnings about `JAVA_HOME` not being set can be ignored. It's not necessary to set `JAVA_HOME` to build Processing. (Before Processing 2.1, it was necessary. No longer.)
+* When running ant, the warnings about `unable to locate tools.jar` and mentions of `JAVA_HOME` not being set can be ignored. It's not necessary to set `JAVA_HOME` to build Processing. (Before Processing 2.1, it was necessary. No longer.)
 
 * You may want to start fresh every once in a while by typing `ant clean`. Then `ant build` or `ant run` to do a new build from scratch.
 
