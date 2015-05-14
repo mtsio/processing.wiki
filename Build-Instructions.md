@@ -76,9 +76,8 @@ Happily, each of the platforms we support is different. That means we do extra w
   <property name="jdk.update" value="45" />
   <property name="jdk.build" value="14" />
 ```
-That means it'll go looking for JDK 8u45 on your system. You can change that value to something higher than 45, if that's what you're using. Keep in mind that there may be incompatibilities.
-* In Processing 3, we moved to Java 8, because support for Java 7 ended in April 2015.
-* Apple's Java 6 no longer works, and the full JDK 8 is required (unlike Windows or Linux, where a JRE is enough).
+That means it'll go looking for JDK 8u45 on your system. You can change that value to something higher than 45, if that's what you're using. Keep in mind that there may be incompatibilities. I'll leave the `jdk.build` entry as a little puzzle to figure out on your own for those determined to use their own JDK.
+* A full JDK 8 is required (unlike Windows or Linux, where a JRE is enough). In Processing 3, we moved to Java 8, because support for Java 7 ended in April 2015. Apple's Java 6 no longer works. 
 * Installing Xcode is recommended. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
 * We use a modified version of Oracle's appbundler project to bundle the Processing application (and as a skeleton for exported applications). You can browse the code [here](https://github.com/processing/processing/tree/master/build/macosx/appbundler). 
  * The appbundler.jar file created by that build process is included in the Processing source, so that it's not necessary to have a full Xcode tools installation just to build Processing. 
