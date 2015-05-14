@@ -12,13 +12,13 @@ Let's try the easy route first:
 * Install [Apache Ant](http://ant.apache.org/), using their instructions.
  * Ant 1.8 or later is required.
 
-* Clone the [processing git repository](http://github.com/processing/processing). 
+* Clone the [source repository](http://github.com/processing/processing) from Github. 
  * On the command line, `git clone https://github.com/processing/processing.git` 
- * From a GUI client, the URL is `https://github.com/processing/processing.git`. [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) should work, however these aren't tested and we only use the command line for development.
+ * You can probably use [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development.
 
-* When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded.
+* When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded. 
 
-* In Processing 3, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside processing to build processing with examples.
+* In Processing 3, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside the processing folder if you want to use the examples.
 
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
 ```
@@ -33,7 +33,12 @@ To get the latest updates, just run `git pull` from the command line (or GUI cli
 
 Oh well, here are more details for what may have gone wrong. 
 
-* If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems.
+* If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems. 
+
+* Similarly, using `ant clean` will fix many of the weirdest build errors.
+
+* The build process on Windows and Linux will download its own JRE from Oracle so that it's using the correct/tested version. We only support one version of Java for each release. This helps minimize the ridiculous number of variables we already have to test against. 
+
 * Make sure that `java` is available. From any terminal/console/command prompt, and type `java` and see what happens. If it says something like `command not found`, then it may be the case that
  * Java may not be installed (did you _really_ skip the first line of the instructions above?)
  * The wrong version of Java is installed (32-bit instead of 64-bit, or vice-versa)
@@ -44,7 +49,7 @@ Oh well, here are more details for what may have gone wrong.
 
 * When running ant, the warnings about `unable to locate tools.jar` and mentions of `JAVA_HOME` not being set can be ignored. It's not necessary to set `JAVA_HOME` to build Processing. (Before Processing 2.1, it was necessary. No longer.)
 
-* You may want to start fresh every once in a while by typing `ant clean`. Then `ant build` or `ant run` to do a new build from scratch.
+* You may want to start fresh every once in a while by typing `ant clean`. Then `ant run` will do a new build from scratch.
 
 
 ## A faster download
@@ -54,7 +59,7 @@ If you're using Git 1.9 or above, you can optionally “shallow clone” reposit
 ````
 git clone https://github.com/processing/processing.git --depth 1
 ````
-Remember that the above command will fetch the history of just the latest commit instead of all the commits. A shallow clone is helpful if you're planning to submit a quick patch. Git 1.9 is relatively new, so you'll probably need to update your git installation before using this option.
+The above command will fetch the history of just the latest commit instead of all the commits of the last 14 years. A shallow clone is helpful if you're planning to submit a quick patch. Git 1.9 is relatively new, so you'll probably need to update your git installation before using this option.
 
 ## Platform Specific Notes
 
