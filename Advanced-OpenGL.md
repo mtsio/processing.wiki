@@ -305,5 +305,5 @@ void copyMatrices() {
 Processing 3.x
 --------------
 
-All of the above should apply for Processing 3.x up to the 3.0a5 release. After that release, we replaced JOGL by [LWJGL](http://legacy.lwjgl.org/) as the underlying OpenGL bindings, so things will work quite differently. I will update this page once the next release in the 3.x series is out.
+All of the above should apply for Processing 3.x up to the 3.0a5 release but also after 3.0a8 release. (For releases 3.0a6 to 3.0a7 we replaced JOGL by [LWJGL](http://legacy.lwjgl.org/). To be updated...
 
